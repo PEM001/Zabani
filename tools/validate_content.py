@@ -87,6 +87,7 @@ def main() -> int:
 
     records: list[tuple[Path, dict[str, Any]]] = []
     ids: dict[str, Path] = {}
+    senses_by_entry: dict[str, set[str]] = {}
 
     for path in sorted(DATA_DIR.rglob("*.json")):
         try:
@@ -122,6 +123,12 @@ def main() -> int:
             else:
                 ids[entity_id] = path
         records.append((path, document))
+        if entity_type == "vocabulary_entry":
+            senses_by_entry[entity_id] = {
+                sense.get("sense_id")
+                for sense in document.get("primary", {}).get("senses", [])
+                if isinstance(sense, dict) and isinstance(sense.get("sense_id"), str)
+            }
 
     # Resolve explicit entity references across the canonical data tree.
     for path, document in records:
@@ -131,6 +138,16 @@ def main() -> int:
                 errors.append(
                     f"{path.relative_to(ROOT)}: unresolved reference "
                     f"{ref.get('entity_type')}:{target_id}"
+                )
+
+    for path, document in records:
+        for sense_ref in walk_sense_refs(document):
+            entry_id = sense_ref["entry_id"]
+            sense_id = sense_ref["sense_id"]
+            if entry_id not in senses_by_entry or sense_id not in senses_by_entry[entry_id]:
+                errors.append(
+                    f"{path.relative_to(ROOT)}: unresolved sense reference "
+                    f"{entry_id}:{sense_id}"
                 )
 
     if errors:
@@ -144,6 +161,16 @@ def main() -> int:
         f"{len(records)} content record(s), {len(ids)} unique ID(s)."
     )
     return 0
+
+def walk_sense_refs(value: Any):
+    if isinstance(value, dict):
+        if isinstance(value.get("entry_id"), str) and isinstance(value.get("sense_id"), str):
+            yield value
+        for child in value.values():
+            yield from walk_sense_refs(child)
+    elif isinstance(value, list):
+        for child in value:
+            yield from walk_sense_refs(child)
 
 def walk_entity_refs(value: Any):
     if isinstance(value, dict):
