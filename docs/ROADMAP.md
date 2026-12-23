@@ -12,7 +12,7 @@ This is the implementation sequence for the canonical content platform. Items ar
 - [x] Relationship and media asset schemas.\n- [x] Grammar, common-mistake, exercise, library-item, learning-structure and word-form schemas.
 - [x] Content coverage, provenance and editorial workflow.
 - [x] Initial validator and GitHub Actions workflow.
-- [x] Five structural pilot entries: break, car, leg, go, information.
+- [x] Five structural pilot entries: break, car, leg, go, information.\n- [x] Four linked sentence examples with translations, token offsets, sense links and basic sentence analysis.\n- [x] Four linked expression records: break the ice, cost an arm and a leg, take a break, go on.
 - [x] Execute CI validation and correct any schema/record issues.
 - [x] Add automated checks for schema validity, format fields, unique IDs and local reference integrity.\n- [ ] Add migration fixtures and deeper editorial/source-policy tests.
 - [ ] Review pilot records with reliable dictionary/corpus sources before publication.
