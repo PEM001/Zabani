@@ -1,0 +1,158 @@
+{
+  "id": "voc-en-break-0001",
+  "entity_type": "vocabulary_entry",
+  "schema_version": "1.0.0",
+  "content_version": 1,
+  "lifecycle_status": "draft",
+  "created_at": "2026-12-23T00:00:00Z",
+  "updated_at": "2026-12-23T00:00:00Z",
+  "language_context": {
+    "target_language": "en",
+    "supported_explanation_languages": [
+      "fa-IR"
+    ]
+  },
+  "provenance": {
+    "created_by": "Zabani editorial seed",
+    "sources": [],
+    "review": {
+      "review_status": "not_reviewed",
+      "notes": "Pilot record; factual and linguistic review required before publication."
+    }
+  },
+  "coverage": {
+    "educational": {
+      "status": "in_progress",
+      "notes": "Initial structural pilot; full educational dossier not yet authored."
+    },
+    "research": {
+      "status": "not_researched",
+      "notes": "Corpus statistics, etymology and specialist claims are not populated."
+    },
+    "publication_readiness": {
+      "status": "not_started",
+      "notes": "Draft pilot only; not approved for learner-facing release."
+    }
+  },
+  "primary": {
+    "headword": "break",
+    "normalized_headword": "break",
+    "entry_kind": "lexeme",
+    "senses": [
+      {
+        "sense_id": "sen-break-verb-001",
+        "display_order": 1,
+        "part_of_speech": [
+          "verb"
+        ],
+        "definition": "To separate something into pieces, or to damage it so that it no longer works.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "شکستن؛ خراب کردن"
+          }
+        ],
+        "countability": "not_applicable",
+        "transitivity": "transitive"
+      },
+      {
+        "sense_id": "sen-break-verb-002",
+        "display_order": 2,
+        "part_of_speech": [
+          "verb"
+        ],
+        "definition": "To stop doing something for a short time, or to interrupt an activity.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "وقفه انداختن؛ متوقف کردن"
+          }
+        ],
+        "countability": "not_applicable",
+        "transitivity": "both"
+      },
+      {
+        "sense_id": "sen-break-noun-001",
+        "display_order": 3,
+        "part_of_speech": [
+          "noun"
+        ],
+        "definition": "A short period of rest between activities.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "استراحت؛ وقفه"
+          }
+        ],
+        "countability": "countable"
+      },
+      {
+        "sense_id": "sen-break-verb-003",
+        "display_order": 4,
+        "part_of_speech": [
+          "verb"
+        ],
+        "definition": "To fail to obey a rule, promise, or law.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "نقض کردن؛ زیر پا گذاشتن"
+          }
+        ],
+        "countability": "not_applicable",
+        "transitivity": "transitive"
+      }
+    ]
+  },
+  "details": {
+    "word_forms": [
+      {
+        "form": "break",
+        "form_type": "base",
+        "is_irregular": false
+      },
+      {
+        "form": "breaks",
+        "form_type": "third_person_singular",
+        "is_irregular": false
+      },
+      {
+        "form": "broke",
+        "form_type": "past",
+        "is_irregular": true
+      },
+      {
+        "form": "broken",
+        "form_type": "past_participle",
+        "is_irregular": true
+      },
+      {
+        "form": "breaking",
+        "form_type": "present_participle",
+        "is_irregular": false
+      }
+    ],
+    "pronunciations": [
+      {
+        "notation": "IPA",
+        "value": "/breɪk/",
+        "locale": "en-US",
+        "accent": "General American"
+      },
+      {
+        "notation": "IPA",
+        "value": "/breɪk/",
+        "locale": "en-GB",
+        "accent": "Standard Southern British"
+      }
+    ],
+    "expression_refs": [],
+    "phrasal_verb_refs": [],
+    "collocation_refs": []
+  },
+  "supplementary": {
+    "editorial_notes": [
+      "Pilot senses are illustrative, not exhaustive."
+    ]
+  }
+}
