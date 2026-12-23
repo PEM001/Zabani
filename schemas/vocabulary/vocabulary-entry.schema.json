@@ -1,0 +1,805 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://zabani.app/schemas/vocabulary/vocabulary-entry.schema.json",
+  "title": "Zabani Vocabulary Entry",
+  "description": "Canonical lexical entry. Senses, forms, examples, expressions and relations remain individually identifiable and may be external entities.",
+  "allOf": [
+    {
+      "$ref": "../common/content-envelope.schema.json"
+    }
+  ],
+  "properties": {
+    "entity_type": {
+      "const": "vocabulary_entry"
+    },
+    "primary": {
+      "type": "object",
+      "required": [
+        "headword",
+        "normalized_headword",
+        "senses"
+      ],
+      "properties": {
+        "headword": {
+          "type": "string",
+          "minLength": 1
+        },
+        "normalized_headword": {
+          "type": "string",
+          "minLength": 1
+        },
+        "transliteration": {
+          "type": "string"
+        },
+        "script": {
+          "type": "string"
+        },
+        "entry_kind": {
+          "enum": [
+            "lexeme",
+            "homograph_lexeme",
+            "multiword_lexeme",
+            "proper_name",
+            "abbreviation",
+            "other"
+          ]
+        },
+        "senses": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/sense"
+          }
+        },
+        "preferred_spelling_form_id": {
+          "type": "string"
+        },
+        "search_forms": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        }
+      },
+      "additionalProperties": false
+    },
+    "details": {
+      "type": "object",
+      "properties": {
+        "spelling_variants": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/spellingVariant"
+          }
+        },
+        "word_forms": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/wordFormRef"
+          }
+        },
+        "pronunciations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/pronunciation"
+          }
+        },
+        "expression_refs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/entityRef"
+          }
+        },
+        "phrasal_verb_refs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/entityRef"
+          }
+        },
+        "collocation_refs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/entityRef"
+          }
+        },
+        "semantic_relation_refs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/entityRef"
+          }
+        },
+        "homophone_confusable_refs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/entityRef"
+          }
+        },
+        "common_mistake_refs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/entityRef"
+          }
+        },
+        "etymology": {
+          "$ref": "#/$defs/researchNote"
+        },
+        "historical_usage": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/researchNote"
+          }
+        },
+        "capitalization": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "form": {
+                "type": "string"
+              },
+              "rule": {
+                "type": "string"
+              },
+              "context": {
+                "type": "string"
+              },
+              "source_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "required": [
+              "form",
+              "rule"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "word_behavior_patterns": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "pattern"
+            ],
+            "properties": {
+              "pattern": {
+                "type": "string"
+              },
+              "explanation": {
+                "type": "string"
+              },
+              "sense_id": {
+                "type": "string"
+              },
+              "examples": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/entityRef"
+                }
+              }
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "supplementary": {
+      "type": "object",
+      "properties": {
+        "cultural_usage": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/usageNote"
+          }
+        },
+        "sensitive_usage": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/usageNote"
+          }
+        },
+        "historical_notes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/researchNote"
+          }
+        },
+        "semantic_network_refs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/entityRef"
+          }
+        },
+        "corpus_statistics": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/corpusStatistic"
+          }
+        },
+        "editorial_notes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "$defs": {
+    "entityRef": {
+      "type": "object",
+      "required": [
+        "entity_type",
+        "id"
+      ],
+      "properties": {
+        "entity_type": {
+          "type": "string"
+        },
+        "id": {
+          "type": "string"
+        },
+        "content_version": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "localizedText": {
+      "type": "object",
+      "required": [
+        "language",
+        "text"
+      ],
+      "properties": {
+        "language": {
+          "type": "string"
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "register": {
+          "type": "string"
+        },
+        "notes": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "sense": {
+      "type": "object",
+      "required": [
+        "sense_id",
+        "display_order",
+        "part_of_speech",
+        "definition",
+        "translations"
+      ],
+      "properties": {
+        "sense_id": {
+          "type": "string",
+          "minLength": 8
+        },
+        "display_order": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "part_of_speech": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "enum": [
+              "noun",
+              "verb",
+              "adjective",
+              "adverb",
+              "pronoun",
+              "preposition",
+              "conjunction",
+              "determiner",
+              "interjection",
+              "auxiliary_verb",
+              "modal_verb",
+              "article",
+              "other"
+            ]
+          },
+          "uniqueItems": true
+        },
+        "definition": {
+          "type": "string",
+          "minLength": 1
+        },
+        "translations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/localizedText"
+          }
+        },
+        "definition_localizations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/localizedText"
+          }
+        },
+        "usage_labels": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "register": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "formal",
+              "neutral",
+              "informal",
+              "slang",
+              "vulgar",
+              "literary",
+              "archaic",
+              "technical",
+              "other"
+            ]
+          },
+          "uniqueItems": true
+        },
+        "domains": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "regions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "countability": {
+          "enum": [
+            "countable",
+            "uncountable",
+            "both",
+            "not_applicable",
+            "unknown"
+          ]
+        },
+        "comparability": {
+          "enum": [
+            "comparable",
+            "non_comparable",
+            "partially_comparable",
+            "not_applicable",
+            "unknown"
+          ]
+        },
+        "transitivity": {
+          "enum": [
+            "transitive",
+            "intransitive",
+            "both",
+            "not_applicable",
+            "unknown"
+          ]
+        },
+        "frequency": {
+          "$ref": "#/$defs/frequency"
+        },
+        "educational_priority": {
+          "enum": [
+            "essential",
+            "high",
+            "medium",
+            "low",
+            "specialist",
+            "unknown"
+          ]
+        },
+        "cefr_relevance": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "A1",
+              "A2",
+              "B1",
+              "B2",
+              "C1",
+              "C2"
+            ]
+          },
+          "uniqueItems": true
+        },
+        "example_policy": {
+          "type": "object",
+          "properties": {
+            "target_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "actual_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "coverage_status": {
+              "enum": [
+                "complete",
+                "in_progress",
+                "pending_review",
+                "not_started",
+                "not_applicable",
+                "not_researched",
+                "unavailable",
+                "rejected"
+              ]
+            },
+            "distribution": {
+              "type": "object",
+              "properties": {
+                "A1": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "A2": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "B1": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "B2": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "C1": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "C2": {
+                  "type": "integer",
+                  "minimum": 0
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "additionalProperties": false
+        },
+        "example_refs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/entityRef"
+          }
+        },
+        "grammar_concept_refs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/entityRef"
+          }
+        },
+        "common_mistake_refs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/entityRef"
+          }
+        },
+        "source_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "notes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "frequency": {
+      "type": "object",
+      "properties": {
+        "rank": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "score": {
+          "type": "number",
+          "minimum": 0
+        },
+        "corpus_name": {
+          "type": "string"
+        },
+        "corpus_version": {
+          "type": "string"
+        },
+        "register": {
+          "type": "string"
+        },
+        "region": {
+          "type": "string"
+        },
+        "methodology": {
+          "type": "string"
+        },
+        "source_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "status": {
+          "enum": [
+            "verified",
+            "estimated",
+            "not_researched",
+            "unavailable"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "spellingVariant": {
+      "type": "object",
+      "required": [
+        "form",
+        "variant_type"
+      ],
+      "properties": {
+        "form": {
+          "type": "string"
+        },
+        "variant_type": {
+          "enum": [
+            "regional",
+            "historical",
+            "orthographic",
+            "hyphenation",
+            "spacing",
+            "capitalization",
+            "other"
+          ]
+        },
+        "region": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string"
+        },
+        "notes": {
+          "type": "string"
+        },
+        "source_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "wordFormRef": {
+      "type": "object",
+      "required": [
+        "form",
+        "form_type"
+      ],
+      "properties": {
+        "form": {
+          "type": "string"
+        },
+        "form_type": {
+          "enum": [
+            "singular",
+            "plural",
+            "base",
+            "third_person_singular",
+            "past",
+            "past_participle",
+            "present_participle",
+            "comparative",
+            "superlative",
+            "possessive",
+            "other"
+          ]
+        },
+        "rule_id": {
+          "type": "string"
+        },
+        "is_irregular": {
+          "type": "boolean"
+        },
+        "pronunciation_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "notes": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "pronunciation": {
+      "type": "object",
+      "required": [
+        "notation",
+        "value"
+      ],
+      "properties": {
+        "notation": {
+          "enum": [
+            "IPA",
+            "phonemic",
+            "phonetic",
+            "respelling",
+            "other"
+          ]
+        },
+        "value": {
+          "type": "string"
+        },
+        "locale": {
+          "type": "string"
+        },
+        "accent": {
+          "type": "string"
+        },
+        "stress_pattern": {
+          "type": "string"
+        },
+        "audio_asset_id": {
+          "type": "string"
+        },
+        "source_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "notes": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "researchNote": {
+      "type": "object",
+      "required": [
+        "text",
+        "status"
+      ],
+      "properties": {
+        "text": {
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "verified",
+            "partially_verified",
+            "not_researched",
+            "disputed",
+            "unavailable"
+          ]
+        },
+        "source_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "notes": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "usageNote": {
+      "type": "object",
+      "required": [
+        "text",
+        "usage_type"
+      ],
+      "properties": {
+        "text": {
+          "type": "string"
+        },
+        "usage_type": {
+          "enum": [
+            "cultural",
+            "sensitive",
+            "offensive",
+            "taboo",
+            "vulgar",
+            "disrespectful",
+            "context_restricted",
+            "other"
+          ]
+        },
+        "region": {
+          "type": "string"
+        },
+        "context": {
+          "type": "string"
+        },
+        "severity": {
+          "enum": [
+            "low",
+            "medium",
+            "high",
+            "critical"
+          ]
+        },
+        "source_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "corpusStatistic": {
+      "type": "object",
+      "required": [
+        "metric",
+        "value",
+        "corpus",
+        "source_ids"
+      ],
+      "properties": {
+        "metric": {
+          "type": "string"
+        },
+        "value": {
+          "type": "number"
+        },
+        "unit": {
+          "type": "string"
+        },
+        "corpus": {
+          "type": "string"
+        },
+        "corpus_version": {
+          "type": "string"
+        },
+        "genre": {
+          "type": "string"
+        },
+        "region": {
+          "type": "string"
+        },
+        "methodology": {
+          "type": "string"
+        },
+        "source_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}
