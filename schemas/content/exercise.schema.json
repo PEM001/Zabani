@@ -1,0 +1,349 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://zabani.app/schemas/content/exercise.schema.json",
+  "title": "Zabani Exercise or Assessment Item",
+  "allOf": [
+    {
+      "$ref": "../common/content-envelope.schema.json"
+    }
+  ],
+  "properties": {
+    "entity_type": {
+      "enum": [
+        "exercise_set",
+        "exercise_question",
+        "assessment"
+      ]
+    },
+    "primary": {
+      "type": "object",
+      "required": [
+        "exercise_type",
+        "prompt"
+      ],
+      "properties": {
+        "exercise_type": {
+          "enum": [
+            "multiple_choice",
+            "multiple_select",
+            "fill_blank",
+            "scrambled_words",
+            "listening_reconstruction",
+            "dictation",
+            "singular_plural",
+            "sentence_order",
+            "matching",
+            "sound_to_word",
+            "picture_recognition",
+            "pronunciation_choice",
+            "error_detection",
+            "sentence_transformation",
+            "translation",
+            "written_response",
+            "speaking",
+            "dialogue_order",
+            "other"
+          ]
+        },
+        "prompt": {
+          "type": "object",
+          "required": [
+            "text"
+          ],
+          "properties": {
+            "text": {
+              "type": "string"
+            },
+            "localizations": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "language",
+                  "text"
+                ],
+                "properties": {
+                  "language": {
+                    "type": "string"
+                  },
+                  "text": {
+                    "type": "string"
+                  }
+                },
+                "additionalProperties": false
+              }
+            },
+            "media_refs": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/entityRef"
+              }
+            }
+          },
+          "additionalProperties": false
+        },
+        "options": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "option_id",
+              "text"
+            ],
+            "properties": {
+              "option_id": {
+                "type": "string"
+              },
+              "text": {
+                "type": "string"
+              },
+              "media_refs": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/entityRef"
+                }
+              },
+              "is_correct": {
+                "type": "boolean"
+              },
+              "feedback": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "language",
+                    "text"
+                  ],
+                  "properties": {
+                    "language": {
+                      "type": "string"
+                    },
+                    "text": {
+                      "type": "string"
+                    }
+                  },
+                  "additionalProperties": false
+                }
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "answer_specification": {
+          "type": "object",
+          "properties": {
+            "answer_type": {
+              "enum": [
+                "option_ids",
+                "text",
+                "ordered_tokens",
+                "audio_recording",
+                "matching_pairs",
+                "structured_response"
+              ]
+            },
+            "accepted_answers": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "correct_option_ids": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "matching_pairs": {
+              "type": "array",
+              "items": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "minItems": 2,
+                "maxItems": 2
+              }
+            }
+          },
+          "additionalProperties": false
+        },
+        "general_feedback": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "language",
+              "text"
+            ],
+            "properties": {
+              "language": {
+                "type": "string"
+              },
+              "text": {
+                "type": "string"
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "cefr": {
+          "enum": [
+            "A1",
+            "A2",
+            "B1",
+            "B2",
+            "C1",
+            "C2",
+            "unknown"
+          ]
+        },
+        "difficulty": {
+          "enum": [
+            "very_easy",
+            "easy",
+            "moderate",
+            "challenging",
+            "advanced",
+            "unknown"
+          ]
+        },
+        "points": {
+          "type": "number",
+          "minimum": 0
+        },
+        "time_limit_seconds": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "content_refs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/entityRef"
+          }
+        },
+        "source_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "details": {
+      "type": "object",
+      "properties": {
+        "hint": {
+          "type": "string"
+        },
+        "solution_explanation": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "language",
+              "text"
+            ],
+            "properties": {
+              "language": {
+                "type": "string"
+              },
+              "text": {
+                "type": "string"
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "wrong_answer_diagnostics": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "answer_key",
+              "reason"
+            ],
+            "properties": {
+              "answer_key": {
+                "type": "string"
+              },
+              "reason": {
+                "type": "string"
+              },
+              "remediation_refs": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/entityRef"
+                }
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "attempt_policy": {
+          "type": "object",
+          "properties": {
+            "max_attempts": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "retry_allowed": {
+              "type": "boolean"
+            },
+            "reveal_answer_after_attempts": {
+              "type": "integer",
+              "minimum": 1
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "supplementary": {
+      "type": "object",
+      "properties": {
+        "rubric": {
+          "type": "object"
+        },
+        "accessibility_notes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "editorial_notes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "$defs": {
+    "entityRef": {
+      "type": "object",
+      "required": [
+        "entity_type",
+        "id"
+      ],
+      "properties": {
+        "entity_type": {
+          "type": "string"
+        },
+        "id": {
+          "type": "string"
+        },
+        "content_version": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "unevaluatedProperties": false
+}
