@@ -1,0 +1,88 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://zabani.app/schemas/common/relationship.schema.json",
+  "title": "Zabani Content Relationship",
+  "type": "object",
+  "required": [
+    "id",
+    "source",
+    "target",
+    "relation_type"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 8
+    },
+    "source": {
+      "$ref": "#/$defs/entityRef"
+    },
+    "target": {
+      "$ref": "#/$defs/entityRef"
+    },
+    "relation_type": {
+      "type": "string",
+      "minLength": 2
+    },
+    "directionality": {
+      "enum": [
+        "directed",
+        "symmetric"
+      ]
+    },
+    "context": {
+      "type": "string"
+    },
+    "source_sense_id": {
+      "type": "string"
+    },
+    "target_sense_id": {
+      "type": "string"
+    },
+    "valid_for_locale": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "provenance": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "confidence": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "$defs": {
+    "entityRef": {
+      "type": "object",
+      "required": [
+        "entity_type",
+        "id"
+      ],
+      "properties": {
+        "entity_type": {
+          "type": "string"
+        },
+        "id": {
+          "type": "string"
+        },
+        "content_version": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}
