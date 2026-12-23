@@ -1,0 +1,257 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://zabani.app/schemas/content/expression.schema.json",
+  "title": "Zabani Expression",
+  "description": "Independent record for idioms, collocations, phrasal verbs, proverbs and fixed expressions.",
+  "allOf": [
+    {
+      "$ref": "../common/content-envelope.schema.json"
+    }
+  ],
+  "properties": {
+    "entity_type": {
+      "enum": [
+        "idiom",
+        "common_expression",
+        "collocation",
+        "phrasal_verb",
+        "proverb",
+        "fixed_phrase",
+        "conversational_expression"
+      ]
+    },
+    "primary": {
+      "type": "object",
+      "required": [
+        "expression",
+        "expression_type",
+        "meaning"
+      ],
+      "properties": {
+        "expression": {
+          "type": "string",
+          "minLength": 1
+        },
+        "normalized_expression": {
+          "type": "string"
+        },
+        "expression_type": {
+          "enum": [
+            "idiom",
+            "common_expression",
+            "collocation",
+            "phrasal_verb",
+            "proverb",
+            "fixed_phrase",
+            "conversational_expression"
+          ]
+        },
+        "meaning": {
+          "type": "string",
+          "minLength": 1
+        },
+        "literal_meaning": {
+          "type": "string"
+        },
+        "translations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "language",
+              "text"
+            ],
+            "properties": {
+              "language": {
+                "type": "string"
+              },
+              "text": {
+                "type": "string"
+              },
+              "notes": {
+                "type": "string"
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "component_refs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/entityRef"
+          }
+        },
+        "sense_refs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/entityRef"
+          }
+        },
+        "cefr": {
+          "enum": [
+            "A1",
+            "A2",
+            "B1",
+            "B2",
+            "C1",
+            "C2",
+            "unknown"
+          ]
+        },
+        "register": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "regions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "usage_contexts": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "transitivity": {
+          "enum": [
+            "transitive",
+            "intransitive",
+            "both",
+            "not_applicable",
+            "unknown"
+          ]
+        },
+        "separability": {
+          "enum": [
+            "separable",
+            "inseparable",
+            "not_applicable",
+            "unknown"
+          ]
+        },
+        "examples": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/entityRef"
+          }
+        },
+        "source_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "details": {
+      "type": "object",
+      "properties": {
+        "grammar_pattern": {
+          "type": "string"
+        },
+        "variants": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "usage_notes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "common_errors": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "pronunciation_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "supplementary": {
+      "type": "object",
+      "properties": {
+        "cultural_notes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "historical_notes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "frequency_evidence": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "corpus",
+              "metric",
+              "value",
+              "source_ids"
+            ],
+            "properties": {
+              "corpus": {
+                "type": "string"
+              },
+              "metric": {
+                "type": "string"
+              },
+              "value": {
+                "type": "number"
+              },
+              "source_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "minItems": 1
+              }
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "$defs": {
+    "entityRef": {
+      "type": "object",
+      "required": [
+        "entity_type",
+        "id"
+      ],
+      "properties": {
+        "entity_type": {
+          "type": "string"
+        },
+        "id": {
+          "type": "string"
+        },
+        "content_version": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "unevaluatedProperties": false
+}
