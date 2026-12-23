@@ -1,0 +1,311 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://zabani.app/schemas/content/example.schema.json",
+  "title": "Zabani Example Sentence",
+  "allOf": [
+    {
+      "$ref": "../common/content-envelope.schema.json"
+    }
+  ],
+  "properties": {
+    "entity_type": {
+      "const": "example"
+    },
+    "primary": {
+      "type": "object",
+      "required": [
+        "text",
+        "target_language"
+      ],
+      "properties": {
+        "text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "target_language": {
+          "type": "string"
+        },
+        "translations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "language",
+              "text"
+            ],
+            "properties": {
+              "language": {
+                "type": "string"
+              },
+              "text": {
+                "type": "string"
+              },
+              "translation_style": {
+                "enum": [
+                  "literal",
+                  "natural",
+                  "learner_friendly",
+                  "formal",
+                  "other"
+                ]
+              },
+              "notes": {
+                "type": "string"
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "cefr": {
+          "enum": [
+            "A1",
+            "A2",
+            "B1",
+            "B2",
+            "C1",
+            "C2",
+            "unknown"
+          ]
+        },
+        "difficulty": {
+          "enum": [
+            "very_easy",
+            "easy",
+            "moderate",
+            "challenging",
+            "advanced",
+            "unknown"
+          ]
+        },
+        "register": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "sense_refs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/entityRef"
+          }
+        },
+        "grammar_concept_refs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/entityRef"
+          }
+        },
+        "source_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "details": {
+      "type": "object",
+      "properties": {
+        "tokens": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "token_id",
+              "surface",
+              "sequence"
+            ],
+            "properties": {
+              "token_id": {
+                "type": "string"
+              },
+              "surface": {
+                "type": "string"
+              },
+              "normalized": {
+                "type": "string"
+              },
+              "sequence": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "start_offset": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "end_offset": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "token_kind": {
+                "enum": [
+                  "word",
+                  "punctuation",
+                  "contraction",
+                  "number",
+                  "symbol",
+                  "multiword",
+                  "other"
+                ]
+              },
+              "vocabulary_ref": {
+                "$ref": "#/$defs/entityRef"
+              },
+              "sense_ref": {
+                "$ref": "#/$defs/entityRef"
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "sentence_analysis": {
+          "type": "object",
+          "properties": {
+            "sentence_type": {
+              "type": "string"
+            },
+            "clause_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "components": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "role",
+                  "text"
+                ],
+                "properties": {
+                  "role": {
+                    "type": "string"
+                  },
+                  "text": {
+                    "type": "string"
+                  },
+                  "token_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "explanation": {
+                    "type": "string"
+                  }
+                },
+                "additionalProperties": false
+              }
+            },
+            "syntax_tree": {
+              "type": "object"
+            }
+          },
+          "additionalProperties": false
+        },
+        "pronunciations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "locale",
+              "ipa"
+            ],
+            "properties": {
+              "locale": {
+                "type": "string"
+              },
+              "ipa": {
+                "type": "string"
+              },
+              "audio_asset_id": {
+                "type": "string"
+              },
+              "notes": {
+                "type": "string"
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "audio_asset_refs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/entityRef"
+          }
+        },
+        "teaching_notes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "language": {
+                "type": "string"
+              },
+              "text": {
+                "type": "string"
+              },
+              "note_type": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "language",
+              "text"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "exercise_refs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/entityRef"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "supplementary": {
+      "type": "object",
+      "properties": {
+        "alternative_versions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "context_notes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "$defs": {
+    "entityRef": {
+      "type": "object",
+      "required": [
+        "entity_type",
+        "id"
+      ],
+      "properties": {
+        "entity_type": {
+          "type": "string"
+        },
+        "id": {
+          "type": "string"
+        },
+        "content_version": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "unevaluatedProperties": false
+}
