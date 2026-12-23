@@ -1,0 +1,217 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://zabani.app/schemas/content/library-item.schema.json",
+  "title": "Zabani Library Item",
+  "allOf": [
+    {
+      "$ref": "../common/content-envelope.schema.json"
+    }
+  ],
+  "properties": {
+    "entity_type": {
+      "enum": [
+        "book",
+        "story",
+        "article",
+        "podcast",
+        "film",
+        "video",
+        "transcript",
+        "free_text"
+      ]
+    },
+    "primary": {
+      "type": "object",
+      "required": [
+        "title",
+        "item_type"
+      ],
+      "properties": {
+        "title": {
+          "type": "string"
+        },
+        "item_type": {
+          "enum": [
+            "book",
+            "story",
+            "article",
+            "podcast",
+            "film",
+            "video",
+            "transcript",
+            "free_text"
+          ]
+        },
+        "description": {
+          "type": "string"
+        },
+        "authors": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "publisher": {
+          "type": "string"
+        },
+        "original_language": {
+          "type": "string"
+        },
+        "publication_date": {
+          "type": "string",
+          "format": "date"
+        },
+        "cefr": {
+          "enum": [
+            "A1",
+            "A2",
+            "B1",
+            "B2",
+            "C1",
+            "C2",
+            "unknown"
+          ]
+        },
+        "genres": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "chapter_refs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/entityRef"
+          }
+        },
+        "segment_refs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/entityRef"
+          }
+        },
+        "media_refs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/entityRef"
+          }
+        },
+        "source_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "details": {
+      "type": "object",
+      "properties": {
+        "translations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "language",
+              "title"
+            ],
+            "properties": {
+              "language": {
+                "type": "string"
+              },
+              "title": {
+                "type": "string"
+              },
+              "translator": {
+                "type": "string"
+              },
+              "translation_style": {
+                "type": "string"
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "rights": {
+          "type": "object",
+          "properties": {
+            "rights_status": {
+              "enum": [
+                "owned",
+                "licensed",
+                "public_domain",
+                "permission_required",
+                "unknown"
+              ]
+            },
+            "license": {
+              "type": "string"
+            },
+            "territories": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "notes": {
+              "type": "string"
+            }
+          },
+          "additionalProperties": false
+        },
+        "metadata": {
+          "type": "object"
+        },
+        "learning_notes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "supplementary": {
+      "type": "object",
+      "properties": {
+        "historical_context": {
+          "type": "string"
+        },
+        "cultural_context": {
+          "type": "string"
+        },
+        "related_content_refs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/entityRef"
+          }
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "$defs": {
+    "entityRef": {
+      "type": "object",
+      "required": [
+        "entity_type",
+        "id"
+      ],
+      "properties": {
+        "entity_type": {
+          "type": "string"
+        },
+        "id": {
+          "type": "string"
+        },
+        "content_version": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "unevaluatedProperties": false
+}
