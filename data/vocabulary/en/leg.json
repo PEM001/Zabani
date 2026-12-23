@@ -113,7 +113,12 @@
         "accent": "Standard Southern British"
       }
     ],
-    "expression_refs": []
+    "expression_refs": [
+      {
+        "entity_type": "idiom",
+        "id": "exp-en-cost-arm-leg-0001"
+      }
+    ]
   },
   "supplementary": {
     "editorial_notes": [
