@@ -9,12 +9,12 @@ This is the implementation sequence for the canonical content platform. Items ar
 - [x] Vocabulary entry and sense schema.
 - [x] Reusable example/sentence schema.
 - [x] Expression schema for idioms, collocations, phrasal verbs and fixed phrases.
-- [x] Relationship and media asset schemas.
+- [x] Relationship and media asset schemas.\n- [x] Grammar, common-mistake, exercise, library-item, learning-structure and word-form schemas.
 - [x] Content coverage, provenance and editorial workflow.
 - [x] Initial validator and GitHub Actions workflow.
 - [x] Five structural pilot entries: break, car, leg, go, information.
-- [ ] Execute CI validation and correct any schema/record issues.
-- [ ] Add automated tests for reference integrity, language tags, duplicate IDs and migrations.
+- [x] Execute CI validation and correct any schema/record issues.
+- [x] Add automated checks for schema validity, format fields, unique IDs and local reference integrity.\n- [ ] Add migration fixtures and deeper editorial/source-policy tests.
 - [ ] Review pilot records with reliable dictionary/corpus sources before publication.
 
 ## Core language content
