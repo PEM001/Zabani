@@ -1,0 +1,259 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://zabani.app/schemas/common/content-envelope.schema.json",
+  "title": "Zabani Universal Content Envelope",
+  "description": "Shared metadata contract for independently addressable public learning-content entities.",
+  "type": "object",
+  "required": [
+    "id",
+    "entity_type",
+    "schema_version",
+    "content_version",
+    "lifecycle_status",
+    "created_at",
+    "updated_at",
+    "language_context",
+    "primary",
+    "details",
+    "supplementary"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 8,
+      "description": "Immutable opaque ID; never derive it from a word or translation."
+    },
+    "entity_type": {
+      "type": "string",
+      "minLength": 2
+    },
+    "schema_version": {
+      "type": "string",
+      "pattern": "^\\\\d+\\\\.\\\\d+\\\\.\\\\d+$"
+    },
+    "content_version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "lifecycle_status": {
+      "enum": [
+        "draft",
+        "in_review",
+        "approved",
+        "published",
+        "retired"
+      ]
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "language_context": {
+      "type": "object",
+      "required": [
+        "target_language"
+      ],
+      "properties": {
+        "target_language": {
+          "type": "string",
+          "minLength": 2,
+          "description": "BCP 47 language tag."
+        },
+        "target_locale": {
+          "type": "string"
+        },
+        "supported_explanation_languages": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        }
+      },
+      "additionalProperties": false
+    },
+    "provenance": {
+      "type": "object",
+      "properties": {
+        "created_by": {
+          "type": "string"
+        },
+        "edited_by": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/sourceReference"
+          }
+        },
+        "review": {
+          "type": "object",
+          "properties": {
+            "review_status": {
+              "enum": [
+                "not_reviewed",
+                "in_review",
+                "approved",
+                "rejected",
+                "needs_revision"
+              ]
+            },
+            "reviewed_by": {
+              "type": "string"
+            },
+            "reviewed_at": {
+              "type": "string",
+              "format": "date-time"
+            },
+            "notes": {
+              "type": "string"
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "coverage": {
+      "$ref": "#/$defs/coverage"
+    },
+    "primary": {
+      "type": "object"
+    },
+    "details": {
+      "type": "object"
+    },
+    "supplementary": {
+      "type": "object"
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "extensions": {
+      "type": "object",
+      "description": "Namespaced, forward-compatible extensions; do not put core fields here."
+    }
+  },
+  "$defs": {
+    "sourceReference": {
+      "type": "object",
+      "required": [
+        "source_id",
+        "source_type"
+      ],
+      "properties": {
+        "source_id": {
+          "type": "string"
+        },
+        "source_type": {
+          "enum": [
+            "dictionary",
+            "corpus",
+            "grammar_reference",
+            "academic_publication",
+            "publisher",
+            "official_organization",
+            "website",
+            "editorial_research",
+            "other"
+          ]
+        },
+        "title": {
+          "type": "string"
+        },
+        "author_or_publisher": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "publication_date": {
+          "type": "string",
+          "format": "date"
+        },
+        "accessed_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "locator": {
+          "type": "string"
+        },
+        "methodology": {
+          "type": "string"
+        },
+        "notes": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "coverageDimension": {
+      "type": "object",
+      "required": [
+        "status"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "complete",
+            "in_progress",
+            "pending_review",
+            "not_started",
+            "not_applicable",
+            "not_researched",
+            "unavailable",
+            "rejected"
+          ]
+        },
+        "score": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "assessed_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "notes": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "coverage": {
+      "type": "object",
+      "properties": {
+        "educational": {
+          "$ref": "#/$defs/coverageDimension"
+        },
+        "research": {
+          "$ref": "#/$defs/coverageDimension"
+        },
+        "publication_readiness": {
+          "$ref": "#/$defs/coverageDimension"
+        },
+        "sections": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/coverageDimension"
+          }
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}
