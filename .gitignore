@@ -1,0 +1,22 @@
+# Generated application databases and release bundles
+/dist/
+/build/
+/*.db
+/*.sqlite
+/*.sqlite3
+*.db-wal
+*.db-shm
+
+# Local tooling and temporary files
+/.venv/
+/venv/
+/node_modules/
+/.cache/
+/.tmp/
+/.DS_Store
+Thumbs.db
+
+# Secrets and local environment
+.env
+.env.*
+!.env.example
