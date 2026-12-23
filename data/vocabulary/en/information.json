@@ -53,7 +53,13 @@
           }
         ],
         "countability": "uncountable",
-        "educational_priority": "essential"
+        "educational_priority": "essential",
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-information-a2-0001"
+          }
+        ]
       }
     ]
   },
