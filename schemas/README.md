@@ -20,6 +20,12 @@ All contracts use JSON Schema Draft 2020-12. The canonical schemas are versioned
 - `vocabulary/vocabulary-entry.schema.json` — lexical entry and sense model.
 - `content/example.schema.json` — example sentence, tokens and syntax analysis.
 - `content/expression.schema.json` — idioms, collocations, phrasal verbs and fixed expressions.
+- `content/grammar-concept.schema.json` — grammar rules, patterns and references.
+- `content/common-mistake.schema.json` — error/correction pairs and explanations.
+- `content/exercise.schema.json` — reusable exercise and assessment items.
+- `content/library-item.schema.json` — books, stories, articles, podcasts, films and transcripts.
+- `content/learning-structure.schema.json` — programs, paths, lessons and sections.
+- `content/word-form.schema.json` — inflected forms and reusable inflection rules.
 
 ## Validation layers
 
