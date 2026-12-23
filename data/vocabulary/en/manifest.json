@@ -1,0 +1,44 @@
+{
+  "manifest_version": "1.0.0",
+  "target_language": "en",
+  "schema_version": "1.0.0",
+  "dataset_status": "pilot",
+  "generated_at": "2026-12-23T00:00:00Z",
+  "description": "Five pilot lexical entries used to exercise the initial vocabulary model. These are draft records, not a complete or publication-approved dictionary dataset.",
+  "entries": [
+    {
+      "id": "voc-en-break-0001",
+      "path": "break.json",
+      "headword": "break",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-car-0001",
+      "path": "car.json",
+      "headword": "car",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-go-0001",
+      "path": "go.json",
+      "headword": "go",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-information-0001",
+      "path": "information.json",
+      "headword": "information",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-leg-0001",
+      "path": "leg.json",
+      "headword": "leg",
+      "status": "draft"
+    }
+  ],
+  "notes": [
+    "This manifest is a pilot inventory, not a frequency ranking.",
+    "All entries require further research, source attribution, expanded senses/examples and editorial review before publication."
+  ]
+}
