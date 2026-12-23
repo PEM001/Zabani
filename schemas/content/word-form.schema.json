@@ -1,0 +1,127 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://zabani.app/schemas/content/word-form.schema.json",
+  "title": "Zabani Word Form or Inflection Rule",
+  "allOf": [
+    {
+      "$ref": "../common/content-envelope.schema.json"
+    }
+  ],
+  "properties": {
+    "entity_type": {
+      "enum": [
+        "word_form",
+        "inflection_rule"
+      ]
+    },
+    "primary": {
+      "type": "object",
+      "required": [
+        "form_kind",
+        "form"
+      ],
+      "properties": {
+        "form_kind": {
+          "enum": [
+            "singular",
+            "plural",
+            "base",
+            "third_person_singular",
+            "past",
+            "past_participle",
+            "present_participle",
+            "comparative",
+            "superlative",
+            "possessive",
+            "spelling_variant",
+            "inflection_rule"
+          ]
+        },
+        "form": {
+          "type": "string"
+        },
+        "lemma_ref": {
+          "type": "object",
+          "required": [
+            "entity_type",
+            "id"
+          ],
+          "properties": {
+            "entity_type": {
+              "const": "vocabulary_entry"
+            },
+            "id": {
+              "type": "string"
+            }
+          },
+          "additionalProperties": false
+        },
+        "rule_ref": {
+          "type": "string"
+        },
+        "is_irregular": {
+          "type": "boolean"
+        },
+        "rule_description": {
+          "type": "string"
+        },
+        "applicability": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "exceptions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "pronunciation_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "source_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "details": {
+      "type": "object",
+      "properties": {
+        "regional_variant": {
+          "type": "string"
+        },
+        "orthographic_variant": {
+          "type": "string"
+        },
+        "notes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "supplementary": {
+      "type": "object",
+      "properties": {
+        "examples": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "unevaluatedProperties": false
+}
