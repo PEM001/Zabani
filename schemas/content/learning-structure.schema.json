@@ -1,0 +1,179 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://zabani.app/schemas/content/learning-structure.schema.json",
+  "title": "Zabani Learning Program, Path, Lesson or Section",
+  "allOf": [
+    {
+      "$ref": "../common/content-envelope.schema.json"
+    }
+  ],
+  "properties": {
+    "entity_type": {
+      "enum": [
+        "learning_program",
+        "learning_path",
+        "lesson",
+        "lesson_section"
+      ]
+    },
+    "primary": {
+      "type": "object",
+      "required": [
+        "title",
+        "structure_type"
+      ],
+      "properties": {
+        "title": {
+          "type": "string"
+        },
+        "structure_type": {
+          "enum": [
+            "learning_program",
+            "learning_path",
+            "lesson",
+            "lesson_section"
+          ]
+        },
+        "description": {
+          "type": "string"
+        },
+        "target_language": {
+          "type": "string"
+        },
+        "target_cefr": {
+          "enum": [
+            "A1",
+            "A2",
+            "B1",
+            "B2",
+            "C1",
+            "C2",
+            "mixed",
+            "unknown"
+          ]
+        },
+        "sequence": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "is_optional": {
+          "type": "boolean"
+        },
+        "section_type": {
+          "enum": [
+            "vocabulary",
+            "conversation",
+            "grammar",
+            "speaking",
+            "listening",
+            "review",
+            "assessment",
+            "reading",
+            "writing",
+            "other"
+          ]
+        },
+        "content_refs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/entityRef"
+          }
+        },
+        "prerequisite_refs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/entityRef"
+          }
+        },
+        "child_refs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/entityRef"
+          }
+        },
+        "assessment_refs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/entityRef"
+          }
+        },
+        "estimated_duration_minutes": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "source_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "details": {
+      "type": "object",
+      "properties": {
+        "learning_objectives": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "completion_rules": {
+          "type": "object"
+        },
+        "scoring_policy": {
+          "type": "object"
+        },
+        "version_notes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "supplementary": {
+      "type": "object",
+      "properties": {
+        "recommended_for": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "teacher_notes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "$defs": {
+    "entityRef": {
+      "type": "object",
+      "required": [
+        "entity_type",
+        "id"
+      ],
+      "properties": {
+        "entity_type": {
+          "type": "string"
+        },
+        "id": {
+          "type": "string"
+        },
+        "content_version": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "unevaluatedProperties": false
+}
