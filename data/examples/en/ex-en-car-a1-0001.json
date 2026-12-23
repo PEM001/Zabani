@@ -1,0 +1,141 @@
+{
+  "id": "ex-en-car-a1-0001",
+  "entity_type": "example",
+  "schema_version": "1.0.0",
+  "content_version": 1,
+  "lifecycle_status": "draft",
+  "created_at": "2026-12-23T00:00:00Z",
+  "updated_at": "2026-12-23T00:00:00Z",
+  "language_context": {
+    "target_language": "en",
+    "supported_explanation_languages": [
+      "fa-IR"
+    ]
+  },
+  "provenance": {
+    "created_by": "Zabani editorial seed",
+    "sources": [],
+    "review": {
+      "review_status": "not_reviewed",
+      "notes": "Pilot content; review and source enrichment required."
+    }
+  },
+  "coverage": {
+    "educational": {
+      "status": "in_progress"
+    },
+    "research": {
+      "status": "not_researched"
+    },
+    "publication_readiness": {
+      "status": "not_started"
+    }
+  },
+  "primary": {
+    "text": "I have a car.",
+    "target_language": "en",
+    "translations": [
+      {
+        "language": "fa-IR",
+        "text": "من یک ماشین دارم.",
+        "translation_style": "natural"
+      }
+    ],
+    "cefr": "A1",
+    "difficulty": "very_easy",
+    "sense_refs": [
+      {
+        "entry_id": "voc-en-car-0001",
+        "sense_id": "sen-car-noun-001"
+      }
+    ]
+  },
+  "details": {
+    "tokens": [
+      {
+        "token_id": "tok-car-1-1",
+        "surface": "I",
+        "normalized": "i",
+        "sequence": 0,
+        "start_offset": 0,
+        "end_offset": 1,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-car-1-2",
+        "surface": "have",
+        "normalized": "have",
+        "sequence": 1,
+        "start_offset": 2,
+        "end_offset": 6,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-car-1-3",
+        "surface": "a",
+        "normalized": "a",
+        "sequence": 2,
+        "start_offset": 7,
+        "end_offset": 8,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-car-1-4",
+        "surface": "car",
+        "normalized": "car",
+        "sequence": 3,
+        "start_offset": 9,
+        "end_offset": 12,
+        "token_kind": "word",
+        "vocabulary_ref": {
+          "entity_type": "vocabulary_entry",
+          "id": "voc-en-car-0001"
+        },
+        "sense_ref": {
+          "entry_id": "voc-en-car-0001",
+          "sense_id": "sen-car-noun-001"
+        }
+      },
+      {
+        "token_id": "tok-car-1-5",
+        "surface": ".",
+        "sequence": 4,
+        "start_offset": 12,
+        "end_offset": 13,
+        "token_kind": "punctuation"
+      }
+    ],
+    "sentence_analysis": {
+      "sentence_type": "declarative",
+      "clause_count": 1,
+      "components": [
+        {
+          "role": "subject",
+          "text": "I",
+          "token_ids": [
+            "tok-car-1-1"
+          ],
+          "explanation": "The person doing the action."
+        },
+        {
+          "role": "verb",
+          "text": "have",
+          "token_ids": [
+            "tok-car-1-2"
+          ],
+          "explanation": "A verb expressing possession."
+        },
+        {
+          "role": "direct_object",
+          "text": "a car",
+          "token_ids": [
+            "tok-car-1-3",
+            "tok-car-1-4"
+          ],
+          "explanation": "The thing possessed."
+        }
+      ]
+    }
+  },
+  "supplementary": {}
+}
