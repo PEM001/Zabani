@@ -87,7 +87,7 @@
         "sense_refs": {
           "type": "array",
           "items": {
-            "$ref": "#/$defs/entityRef"
+            "$ref": "#/$defs/senseRef"
           }
         },
         "grammar_concept_refs": {
@@ -154,7 +154,7 @@
                 "$ref": "#/$defs/entityRef"
               },
               "sense_ref": {
-                "$ref": "#/$defs/entityRef"
+                "$ref": "#/$defs/senseRef"
               }
             },
             "additionalProperties": false
@@ -297,6 +297,26 @@
           "type": "string"
         },
         "id": {
+          "type": "string"
+        },
+        "content_version": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "senseRef": {
+      "type": "object",
+      "required": [
+        "entry_id",
+        "sense_id"
+      ],
+      "properties": {
+        "entry_id": {
+          "type": "string"
+        },
+        "sense_id": {
           "type": "string"
         },
         "content_version": {
