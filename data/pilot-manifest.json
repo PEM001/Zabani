@@ -1,0 +1,87 @@
+{
+  "manifest_version": "1.0.0",
+  "dataset_status": "pilot",
+  "target_languages": [
+    "en"
+  ],
+  "created_at": "2026-12-23T00:00:00Z",
+  "record_counts": {
+    "vocabulary_entry": 5,
+    "example": 4,
+    "idiom": 2,
+    "common_expression": 1,
+    "phrasal_verb": 1
+  },
+  "records": [
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-break-0001",
+      "path": "vocabulary/en/break.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-car-0001",
+      "path": "vocabulary/en/car.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-go-0001",
+      "path": "vocabulary/en/go.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-information-0001",
+      "path": "vocabulary/en/information.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-leg-0001",
+      "path": "vocabulary/en/leg.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-car-a1-0001",
+      "path": "examples/en/ex-en-car-a1-0001.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-go-a1-0001",
+      "path": "examples/en/ex-en-go-a1-0001.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-break-a2-0001",
+      "path": "examples/en/ex-en-break-a2-0001.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-information-a2-0001",
+      "path": "examples/en/ex-en-information-a2-0001.json"
+    },
+    {
+      "entity_type": "idiom",
+      "id": "exp-en-break-the-ice-0001",
+      "path": "expressions/en/idiom-break-the-ice.json"
+    },
+    {
+      "entity_type": "idiom",
+      "id": "exp-en-cost-arm-leg-0001",
+      "path": "expressions/en/idiom-cost-an-arm-and-a-leg.json"
+    },
+    {
+      "entity_type": "common_expression",
+      "id": "exp-en-take-break-0001",
+      "path": "expressions/en/common-expression-take-a-break.json"
+    },
+    {
+      "entity_type": "phrasal_verb",
+      "id": "exp-en-go-on-0001",
+      "path": "expressions/en/phrasal-verb-go-on.json"
+    }
+  ],
+  "notes": [
+    "This is a structural pilot, not a complete dictionary or course.",
+    "All records are drafts and must undergo source-based editorial review before publication.",
+    "The pilot is intended to test cross-entity and sense-level references."
+  ]
+}
