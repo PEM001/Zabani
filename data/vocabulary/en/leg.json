@@ -1,0 +1,123 @@
+{
+  "id": "voc-en-leg-0001",
+  "entity_type": "vocabulary_entry",
+  "schema_version": "1.0.0",
+  "content_version": 1,
+  "lifecycle_status": "draft",
+  "created_at": "2026-12-23T00:00:00Z",
+  "updated_at": "2026-12-23T00:00:00Z",
+  "language_context": {
+    "target_language": "en",
+    "supported_explanation_languages": [
+      "fa-IR"
+    ]
+  },
+  "provenance": {
+    "created_by": "Zabani editorial seed",
+    "sources": [],
+    "review": {
+      "review_status": "not_reviewed",
+      "notes": "Pilot record; factual and linguistic review required before publication."
+    }
+  },
+  "coverage": {
+    "educational": {
+      "status": "in_progress",
+      "notes": "Initial structural pilot; full educational dossier not yet authored."
+    },
+    "research": {
+      "status": "not_researched",
+      "notes": "Corpus statistics, etymology and specialist claims are not populated."
+    },
+    "publication_readiness": {
+      "status": "not_started",
+      "notes": "Draft pilot only; not approved for learner-facing release."
+    }
+  },
+  "primary": {
+    "headword": "leg",
+    "normalized_headword": "leg",
+    "entry_kind": "lexeme",
+    "senses": [
+      {
+        "sense_id": "sen-leg-noun-001",
+        "display_order": 1,
+        "part_of_speech": [
+          "noun"
+        ],
+        "definition": "One of the two lower limbs of a person, or one of the limbs of an animal, used for standing and walking.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "پا؛ اندام حرکتی"
+          }
+        ],
+        "countability": "countable"
+      },
+      {
+        "sense_id": "sen-leg-noun-002",
+        "display_order": 2,
+        "part_of_speech": [
+          "noun"
+        ],
+        "definition": "One of the parts that support a table, chair, or other piece of furniture.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "پایهٔ میز یا صندلی"
+          }
+        ],
+        "countability": "countable"
+      },
+      {
+        "sense_id": "sen-leg-noun-003",
+        "display_order": 3,
+        "part_of_speech": [
+          "noun"
+        ],
+        "definition": "A section of a journey or race between two points.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "مرحله‌ای از سفر یا مسابقه"
+          }
+        ],
+        "countability": "countable"
+      }
+    ]
+  },
+  "details": {
+    "word_forms": [
+      {
+        "form": "leg",
+        "form_type": "singular",
+        "is_irregular": false
+      },
+      {
+        "form": "legs",
+        "form_type": "plural",
+        "is_irregular": false
+      }
+    ],
+    "pronunciations": [
+      {
+        "notation": "IPA",
+        "value": "/leɡ/",
+        "locale": "en-US",
+        "accent": "General American"
+      },
+      {
+        "notation": "IPA",
+        "value": "/leɡ/",
+        "locale": "en-GB",
+        "accent": "Standard Southern British"
+      }
+    ],
+    "expression_refs": []
+  },
+  "supplementary": {
+    "editorial_notes": [
+      "Idioms such as 'cost an arm and a leg' belong in independent expression records linked to this entry."
+    ]
+  }
+}
