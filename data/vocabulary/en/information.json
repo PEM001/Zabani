@@ -1,0 +1,95 @@
+{
+  "id": "voc-en-information-0001",
+  "entity_type": "vocabulary_entry",
+  "schema_version": "1.0.0",
+  "content_version": 1,
+  "lifecycle_status": "draft",
+  "created_at": "2026-12-23T00:00:00Z",
+  "updated_at": "2026-12-23T00:00:00Z",
+  "language_context": {
+    "target_language": "en",
+    "supported_explanation_languages": [
+      "fa-IR"
+    ]
+  },
+  "provenance": {
+    "created_by": "Zabani editorial seed",
+    "sources": [],
+    "review": {
+      "review_status": "not_reviewed",
+      "notes": "Pilot record; factual and linguistic review required before publication."
+    }
+  },
+  "coverage": {
+    "educational": {
+      "status": "in_progress",
+      "notes": "Initial structural pilot; full educational dossier not yet authored."
+    },
+    "research": {
+      "status": "not_researched",
+      "notes": "Corpus statistics, etymology and specialist claims are not populated."
+    },
+    "publication_readiness": {
+      "status": "not_started",
+      "notes": "Draft pilot only; not approved for learner-facing release."
+    }
+  },
+  "primary": {
+    "headword": "information",
+    "normalized_headword": "information",
+    "entry_kind": "lexeme",
+    "senses": [
+      {
+        "sense_id": "sen-information-noun-001",
+        "display_order": 1,
+        "part_of_speech": [
+          "noun"
+        ],
+        "definition": "Facts or details about a person, situation, or event; knowledge communicated or received.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "اطلاعات؛ آگاهی"
+          }
+        ],
+        "countability": "uncountable",
+        "educational_priority": "essential"
+      }
+    ]
+  },
+  "details": {
+    "pronunciations": [
+      {
+        "notation": "IPA",
+        "value": "/ˌɪnfərˈmeɪʃən/",
+        "locale": "en-US",
+        "accent": "General American"
+      },
+      {
+        "notation": "IPA",
+        "value": "/ˌɪnfəˈmeɪʃən/",
+        "locale": "en-GB",
+        "accent": "Standard Southern British"
+      }
+    ],
+    "word_behavior_patterns": [
+      {
+        "pattern": "some information",
+        "explanation": "Information is normally uncountable in this sense."
+      },
+      {
+        "pattern": "a piece of information",
+        "explanation": "Use a piece of to refer to one item or fact."
+      },
+      {
+        "pattern": "a lot of information",
+        "explanation": "Use a lot of with the uncountable noun."
+      }
+    ]
+  },
+  "supplementary": {
+    "editorial_notes": [
+      "Do not form a regular plural 'informations' for the ordinary general meaning."
+    ]
+  }
+}
