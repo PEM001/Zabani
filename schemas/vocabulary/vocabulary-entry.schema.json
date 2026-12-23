@@ -801,5 +801,5 @@
       "additionalProperties": false
     }
   },
-  "additionalProperties": false
+  "unevaluatedProperties": false
 }
