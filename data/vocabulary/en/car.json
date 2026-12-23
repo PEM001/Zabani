@@ -53,7 +53,13 @@
           }
         ],
         "countability": "countable",
-        "educational_priority": "essential"
+        "educational_priority": "essential",
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-car-a1-0001"
+          }
+        ]
       },
       {
         "sense_id": "sen-car-noun-002",
