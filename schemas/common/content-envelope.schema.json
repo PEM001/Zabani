@@ -29,7 +29,7 @@
     },
     "schema_version": {
       "type": "string",
-      "pattern": "^\\\\d+\\\\.\\\\d+\\\\.\\\\d+$"
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
     },
     "content_version": {
       "type": "integer",
