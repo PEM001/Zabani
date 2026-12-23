@@ -1,0 +1,72 @@
+{
+  "id": "exp-en-break-the-ice-0001",
+  "entity_type": "idiom",
+  "schema_version": "1.0.0",
+  "content_version": 1,
+  "lifecycle_status": "draft",
+  "created_at": "2026-12-23T00:00:00Z",
+  "updated_at": "2026-12-23T00:00:00Z",
+  "language_context": {
+    "target_language": "en",
+    "supported_explanation_languages": [
+      "fa-IR"
+    ]
+  },
+  "provenance": {
+    "created_by": "Zabani editorial seed",
+    "sources": [],
+    "review": {
+      "review_status": "not_reviewed",
+      "notes": "Pilot content; review and source enrichment required."
+    }
+  },
+  "coverage": {
+    "educational": {
+      "status": "in_progress"
+    },
+    "research": {
+      "status": "not_researched"
+    },
+    "publication_readiness": {
+      "status": "not_started"
+    }
+  },
+  "primary": {
+    "expression": "break the ice",
+    "normalized_expression": "break the ice",
+    "expression_type": "idiom",
+    "meaning": "To make people feel more relaxed and comfortable when they first meet or when a conversation feels awkward.",
+    "translations": [
+      {
+        "language": "fa-IR",
+        "text": "یخ جمع را شکستن؛ سر صحبت را باز کردن"
+      }
+    ],
+    "component_refs": [
+      {
+        "entity_type": "vocabulary_entry",
+        "id": "voc-en-break-0001"
+      }
+    ],
+    "cefr": "B2",
+    "register": [
+      "neutral"
+    ],
+    "regions": [
+      "en"
+    ],
+    "usage_contexts": [
+      "social situations",
+      "introductions",
+      "group conversations"
+    ],
+    "source_ids": []
+  },
+  "details": {
+    "grammar_pattern": "break + the ice",
+    "usage_notes": [
+      "Often used when describing an action that makes an initial social interaction easier."
+    ]
+  },
+  "supplementary": {}
+}
