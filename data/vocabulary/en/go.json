@@ -1,0 +1,168 @@
+{
+  "id": "voc-en-go-0001",
+  "entity_type": "vocabulary_entry",
+  "schema_version": "1.0.0",
+  "content_version": 1,
+  "lifecycle_status": "draft",
+  "created_at": "2026-12-23T00:00:00Z",
+  "updated_at": "2026-12-23T00:00:00Z",
+  "language_context": {
+    "target_language": "en",
+    "supported_explanation_languages": [
+      "fa-IR"
+    ]
+  },
+  "provenance": {
+    "created_by": "Zabani editorial seed",
+    "sources": [],
+    "review": {
+      "review_status": "not_reviewed",
+      "notes": "Pilot record; factual and linguistic review required before publication."
+    }
+  },
+  "coverage": {
+    "educational": {
+      "status": "in_progress",
+      "notes": "Initial structural pilot; full educational dossier not yet authored."
+    },
+    "research": {
+      "status": "not_researched",
+      "notes": "Corpus statistics, etymology and specialist claims are not populated."
+    },
+    "publication_readiness": {
+      "status": "not_started",
+      "notes": "Draft pilot only; not approved for learner-facing release."
+    }
+  },
+  "primary": {
+    "headword": "go",
+    "normalized_headword": "go",
+    "entry_kind": "lexeme",
+    "senses": [
+      {
+        "sense_id": "sen-go-verb-001",
+        "display_order": 1,
+        "part_of_speech": [
+          "verb"
+        ],
+        "definition": "To move or travel from one place to another.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "رفتن؛ حرکت کردن"
+          }
+        ],
+        "transitivity": "intransitive",
+        "educational_priority": "essential"
+      },
+      {
+        "sense_id": "sen-go-verb-002",
+        "display_order": 2,
+        "part_of_speech": [
+          "verb"
+        ],
+        "definition": "To leave a place.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "ترک کردن؛ رفتن"
+          }
+        ],
+        "transitivity": "intransitive"
+      },
+      {
+        "sense_id": "sen-go-verb-003",
+        "display_order": 3,
+        "part_of_speech": [
+          "verb"
+        ],
+        "definition": "To attend or visit a place or event.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "به جایی رفتن؛ شرکت کردن"
+          }
+        ],
+        "transitivity": "intransitive"
+      },
+      {
+        "sense_id": "sen-go-verb-004",
+        "display_order": 4,
+        "part_of_speech": [
+          "verb"
+        ],
+        "definition": "To function or operate in a particular way.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "کار کردن؛ عمل کردن"
+          }
+        ],
+        "transitivity": "intransitive"
+      },
+      {
+        "sense_id": "sen-go-noun-001",
+        "display_order": 5,
+        "part_of_speech": [
+          "noun"
+        ],
+        "definition": "An attempt or turn in a game or activity.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "تلاش؛ نوبت"
+          }
+        ],
+        "countability": "countable"
+      }
+    ]
+  },
+  "details": {
+    "word_forms": [
+      {
+        "form": "go",
+        "form_type": "base",
+        "is_irregular": false
+      },
+      {
+        "form": "goes",
+        "form_type": "third_person_singular",
+        "is_irregular": false
+      },
+      {
+        "form": "went",
+        "form_type": "past",
+        "is_irregular": true
+      },
+      {
+        "form": "gone",
+        "form_type": "past_participle",
+        "is_irregular": true
+      },
+      {
+        "form": "going",
+        "form_type": "present_participle",
+        "is_irregular": false
+      }
+    ],
+    "pronunciations": [
+      {
+        "notation": "IPA",
+        "value": "/ɡoʊ/",
+        "locale": "en-US",
+        "accent": "General American"
+      },
+      {
+        "notation": "IPA",
+        "value": "/ɡəʊ/",
+        "locale": "en-GB",
+        "accent": "Standard Southern British"
+      }
+    ]
+  },
+  "supplementary": {
+    "editorial_notes": [
+      "Phrasal verbs such as go on, go out and go off are separate entities with sense-specific links."
+    ]
+  }
+}
