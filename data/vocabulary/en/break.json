@@ -84,7 +84,13 @@
             "text": "استراحت؛ وقفه"
           }
         ],
-        "countability": "countable"
+        "countability": "countable",
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-break-a2-0001"
+          }
+        ]
       },
       {
         "sense_id": "sen-break-verb-003",
@@ -146,7 +152,16 @@
         "accent": "Standard Southern British"
       }
     ],
-    "expression_refs": [],
+    "expression_refs": [
+      {
+        "entity_type": "idiom",
+        "id": "exp-en-break-the-ice-0001"
+      },
+      {
+        "entity_type": "common_expression",
+        "id": "exp-en-take-break-0001"
+      }
+    ],
     "phrasal_verb_refs": [],
     "collocation_refs": []
   },
