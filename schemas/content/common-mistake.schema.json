@@ -1,0 +1,188 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://zabani.app/schemas/content/common-mistake.schema.json",
+  "title": "Zabani Common Mistake",
+  "allOf": [
+    {
+      "$ref": "../common/content-envelope.schema.json"
+    }
+  ],
+  "properties": {
+    "entity_type": {
+      "const": "common_mistake"
+    },
+    "primary": {
+      "type": "object",
+      "required": [
+        "mistake_type",
+        "incorrect_form",
+        "correct_form",
+        "explanation"
+      ],
+      "properties": {
+        "mistake_type": {
+          "enum": [
+            "grammatically_incorrect",
+            "unnatural",
+            "contextually_inappropriate",
+            "nonstandard",
+            "spelling_error",
+            "pronunciation_error",
+            "other"
+          ]
+        },
+        "incorrect_form": {
+          "type": "string"
+        },
+        "correct_form": {
+          "type": "string"
+        },
+        "explanation": {
+          "type": "string"
+        },
+        "incorrect_translation": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "language",
+              "text"
+            ],
+            "properties": {
+              "language": {
+                "type": "string"
+              },
+              "text": {
+                "type": "string"
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "correct_translation": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "language",
+              "text"
+            ],
+            "properties": {
+              "language": {
+                "type": "string"
+              },
+              "text": {
+                "type": "string"
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "error_reason": {
+          "type": "string"
+        },
+        "correction_reason": {
+          "type": "string"
+        },
+        "rule_refs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/entityRef"
+          }
+        },
+        "vocabulary_refs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/entityRef"
+          }
+        },
+        "cefr": {
+          "enum": [
+            "A1",
+            "A2",
+            "B1",
+            "B2",
+            "C1",
+            "C2",
+            "unknown"
+          ]
+        },
+        "source_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "details": {
+      "type": "object",
+      "properties": {
+        "formula": {
+          "type": "string"
+        },
+        "exceptions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "additional_examples": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/entityRef"
+          }
+        },
+        "regional_notes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "supplementary": {
+      "type": "object",
+      "properties": {
+        "related_mistake_refs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/entityRef"
+          }
+        },
+        "teaching_tips": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "$defs": {
+    "entityRef": {
+      "type": "object",
+      "required": [
+        "entity_type",
+        "id"
+      ],
+      "properties": {
+        "entity_type": {
+          "type": "string"
+        },
+        "id": {
+          "type": "string"
+        },
+        "content_version": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "unevaluatedProperties": false
+}
