@@ -1,0 +1,66 @@
+{
+  "id": "ex-en-information-a2-0002",
+  "entity_type": "example",
+  "schema_version": "1.0.0",
+  "content_version": 1,
+  "lifecycle_status": "draft",
+  "created_at": "2026-12-24T00:00:00Z",
+  "updated_at": "2026-12-24T00:00:00Z",
+  "language_context": {
+    "target_language": "en",
+    "supported_explanation_languages": [
+      "fa-IR"
+    ]
+  },
+  "provenance": {
+    "created_by": "Zabani editorial team",
+    "sources": [],
+    "review": {
+      "review_status": "not_reviewed",
+      "notes": "Original Zabani example informed by Cambridge sense and grammar research; translation and CEFR assignment require independent review."
+    }
+  },
+  "coverage": {
+    "educational": {
+      "status": "in_progress"
+    },
+    "research": {
+      "status": "not_researched"
+    },
+    "publication_readiness": {
+      "status": "not_started"
+    }
+  },
+  "primary": {
+    "text": "Could you give me some information about the evening classes?",
+    "target_language": "en",
+    "translations": [
+      {
+        "language": "fa-IR",
+        "text": "ممکن است کمی اطلاعات دربارهٔ کلاس‌های عصر به من بدهید؟",
+        "translation_style": "natural"
+      }
+    ],
+    "cefr": "A2",
+    "difficulty": "easy",
+    "register": [
+      "neutral"
+    ],
+    "sense_refs": [
+      {
+        "entry_id": "voc-en-information-0001",
+        "sense_id": "sen-information-noun-001"
+      }
+    ]
+  },
+  "details": {
+    "teaching_notes": [
+      {
+        "language": "fa-IR",
+        "text": "الگوی کاربردی: information about + topic. واژهٔ information در انگلیسی معیار غیرقابل‌شمارش است.",
+        "note_type": "grammar"
+      }
+    ]
+  },
+  "supplementary": {}
+}

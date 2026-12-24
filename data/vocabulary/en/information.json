@@ -2,10 +2,10 @@
   "id": "voc-en-information-0001",
   "entity_type": "vocabulary_entry",
   "schema_version": "1.0.0",
-  "content_version": 1,
+  "content_version": 2,
   "lifecycle_status": "draft",
   "created_at": "2026-12-23T00:00:00Z",
-  "updated_at": "2026-12-23T00:00:00Z",
+  "updated_at": "2026-12-24T00:00:00Z",
   "language_context": {
     "target_language": "en",
     "supported_explanation_languages": [
@@ -14,24 +14,43 @@
   },
   "provenance": {
     "created_by": "Zabani editorial seed",
-    "sources": [],
+    "sources": [
+      {
+        "source_id": "cambridge-information-dictionary",
+        "source_type": "dictionary",
+        "title": "INFORMATION | English meaning - Cambridge Dictionary",
+        "author_or_publisher": "Cambridge University Press & Assessment",
+        "url": "https://dictionary.cambridge.org/dictionary/english/information",
+        "accessed_at": "2026-12-24T00:00:00Z",
+        "notes": "Consulted for the core uncountable noun, patterns with about/on, piece/bit of information, informal info, and collocations. Cambridge English Grammar Today consulted for countability restrictions."
+      },
+      {
+        "source_id": "cambridge-information-grammar",
+        "source_type": "grammar_reference",
+        "title": "Information | English Grammar Today",
+        "author_or_publisher": "Cambridge University Press & Assessment",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/information",
+        "accessed_at": "2026-12-24T00:00:00Z",
+        "notes": "Confirms that information is uncountable, is not used with a/an or as informations, and is counted with piece(s) of information."
+      }
+    ],
     "review": {
       "review_status": "not_reviewed",
-      "notes": "Pilot record; factual and linguistic review required before publication."
+      "notes": "Cambridge Dictionary and Cambridge Grammar Today consulted. Draft definitions, Persian translations and original Zabani examples require independent review."
     }
   },
   "coverage": {
     "educational": {
       "status": "in_progress",
-      "notes": "Initial structural pilot; full educational dossier not yet authored."
+      "notes": "Core uncountable noun, pronunciation, usage patterns, countability warning and six translated examples drafted; extended collocations, exercises and audio remain."
     },
     "research": {
-      "status": "not_researched",
-      "notes": "Corpus statistics, etymology and specialist claims are not populated."
+      "status": "in_progress",
+      "notes": "Dictionary and grammar references consulted; corpus frequency, etymology and specialist domain coverage remain unresearched."
     },
     "publication_readiness": {
       "status": "not_started",
-      "notes": "Draft pilot only; not approved for learner-facing release."
+      "notes": "Not approved for publication; independent editorial review remains."
     }
   },
   "primary": {
@@ -45,11 +64,11 @@
         "part_of_speech": [
           "noun"
         ],
-        "definition": "Facts or details about a person, situation, or event; knowledge communicated or received.",
+        "definition": "Facts, details, or knowledge about a person, situation, event, or subject that are communicated, discovered, or received.",
         "translations": [
           {
             "language": "fa-IR",
-            "text": "اطلاعات؛ آگاهی"
+            "text": "اطلاعات؛ آگاهی؛ داده‌ها"
           }
         ],
         "countability": "uncountable",
@@ -58,8 +77,45 @@
           {
             "entity_type": "example",
             "id": "ex-en-information-a2-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-information-a2-0002"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-information-a2-0003"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-information-b1-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-information-b1-0002"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-information-b2-0001"
           }
-        ]
+        ],
+        "cefr_relevance": [
+          "A2",
+          "B1"
+        ],
+        "example_policy": {
+          "target_count": 20,
+          "actual_count": 6,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 0,
+            "A2": 2,
+            "B1": 2,
+            "B2": 2,
+            "C1": 0,
+            "C2": 0
+          }
+        }
       }
     ]
   },
@@ -67,35 +123,404 @@
     "pronunciations": [
       {
         "notation": "IPA",
-        "value": "/ˌɪnfərˈmeɪʃən/",
-        "locale": "en-US",
-        "accent": "General American"
+        "value": "/ˌɪn.fəˈmeɪ.ʃən/",
+        "locale": "en-GB",
+        "accent": "Standard British English"
       },
       {
         "notation": "IPA",
-        "value": "/ˌɪnfəˈmeɪʃən/",
-        "locale": "en-GB",
-        "accent": "Standard Southern British"
+        "value": "/ˌɪn.fɚˈmeɪ.ʃən/",
+        "locale": "en-US",
+        "accent": "General American"
       }
     ],
     "word_behavior_patterns": [
       {
-        "pattern": "some information",
-        "explanation": "Information is normally uncountable in this sense."
+        "pattern": "information about + person/topic",
+        "explanation": "The common pattern for specifying the subject of the information.",
+        "sense_id": "sen-information-noun-001",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-information-a2-0002"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-information-b1-0002"
+          }
+        ]
       },
       {
-        "pattern": "a piece of information",
-        "explanation": "Use a piece of to refer to one item or fact."
+        "pattern": "information on + topic",
+        "explanation": "A common, somewhat more formal alternative to information about.",
+        "sense_id": "sen-information-noun-001",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-information-a2-0003"
+          }
+        ]
       },
       {
-        "pattern": "a lot of information",
-        "explanation": "Use a lot of with the uncountable noun."
+        "pattern": "a piece/bit of information",
+        "explanation": "Use piece or bit to count individual facts; do not use a/an directly with information.",
+        "sense_id": "sen-information-noun-001",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-information-b1-0001"
+          }
+        ]
+      },
+      {
+        "pattern": "some/much/a lot of information",
+        "explanation": "Use quantifiers suitable for an uncountable noun.",
+        "sense_id": "sen-information-noun-001",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-information-a2-0002"
+          }
+        ]
       }
     ]
   },
   "supplementary": {
     "editorial_notes": [
-      "Do not form a regular plural 'informations' for the ordinary general meaning."
+      "Information is uncountable in standard English: do not write an information or informations when referring to facts in general.",
+      "Use a piece of information or a bit of information to count one fact.",
+      "Info is an informal shortened form; it is not a plural form of information.",
+      "No corpus frequency rank or etymological claim is asserted."
+    ]
+  },
+  "vocabulary_dossier": {
+    "dossier_version": "1.0.0",
+    "groups": [
+      {
+        "group_id": "identity_spelling",
+        "title": "Identity & Spelling",
+        "purpose": "Headword and standard spelling verified in Cambridge Dictionary.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Headword and standard spelling verified in Cambridge Dictionary."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "meanings_senses",
+        "title": "Meanings & Senses",
+        "purpose": "Core noun sense covers facts, details and communicated knowledge.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Core noun sense covers facts, details and communicated knowledge."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "translations",
+        "title": "Translations",
+        "purpose": "Persian glosses supplied; contextual equivalents require review.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Persian glosses supplied; contextual equivalents require review."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "pronunciation",
+        "title": "Pronunciation",
+        "purpose": "UK and US IPA recorded from Cambridge; audio remains.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "UK and US IPA recorded from Cambridge; audio remains."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "word_forms_inflections",
+        "title": "Word Forms & Inflections",
+        "purpose": "Uncountable noun has no ordinary plural; informal info is a shortened form, not an inflection.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Uncountable noun has no ordinary plural; informal info is a shortened form, not an inflection."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "grammar_word_patterns",
+        "title": "Grammar & Word Patterns",
+        "purpose": "information about/on, piece of information and quantifier patterns recorded.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "information about/on, piece of information and quantifier patterns recorded."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "examples_sentence_structure",
+        "title": "Examples & Sentence Structure",
+        "purpose": "Six translated examples linked to the core sense; further CEFR coverage remains.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Six translated examples linked to the core sense; further CEFR coverage remains."
+          }
+        ],
+        "content_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-information-a2-0002"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-information-a2-0003"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-information-b1-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-information-b1-0002"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-information-b2-0001"
+          }
+        ]
+      },
+      {
+        "group_id": "expressions_idioms",
+        "title": "Expressions & Idioms",
+        "purpose": "Too much information identified; expression entity and contextual notes remain.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Too much information identified; expression entity and contextual notes remain."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "phrasal_verbs",
+        "title": "Phrasal Verbs",
+        "purpose": "No core phrasal verb inventory established; not forced.",
+        "status": "not_applicable",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "not_applicable",
+            "explanation": "No core phrasal verb inventory established; not forced."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "collocations",
+        "title": "Collocations",
+        "purpose": "Accurate, useful, detailed, personal and background information identified; separate collocation records remain.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Accurate, useful, detailed, personal and background information identified; separate collocation records remain."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "word_formation_compounds",
+        "title": "Word Formation & Compounds",
+        "purpose": "Informal short form info identified; compounds and derivatives need research.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Informal short form info identified; compounds and derivatives need research."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "semantic_relations",
+        "title": "Semantic Relations",
+        "purpose": "Data, facts, details, knowledge and news overlap but are not exact synonyms.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Data, facts, details, knowledge and news overlap but are not exact synonyms."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "homophones_confusables",
+        "title": "Homophones & Confusables",
+        "purpose": "No high-priority homophone identified; information/data distinction needs review.",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "not_researched",
+            "explanation": "No high-priority homophone identified; information/data distinction needs review."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "usage_register",
+        "title": "Usage & Register",
+        "purpose": "Info is informal; information is neutral and suitable for formal contexts.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Info is informal; information is neutral and suitable for formal contexts."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "regional_usage",
+        "title": "Regional Usage",
+        "purpose": "No major UK/US meaning contrast asserted; pronunciation variants recorded.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "No major UK/US meaning contrast asserted; pronunciation variants recorded."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "domain_specific_usage",
+        "title": "Domain-Specific Usage",
+        "purpose": "Business, travel and research contexts identified; specialist terminology remains.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Business, travel and research contexts identified; specialist terminology remains."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "etymology_history",
+        "title": "Etymology & History",
+        "purpose": "Not researched; no unsupported etymology added.",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "not_researched",
+            "explanation": "Not researched; no unsupported etymology added."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "culture_sensitive_usage",
+        "title": "Culture & Sensitive Usage",
+        "purpose": "Privacy and personal-information contexts require contextual review.",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "not_researched",
+            "explanation": "Privacy and personal-information contexts require contextual review."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "common_mistakes",
+        "title": "Common Mistakes",
+        "purpose": "No an information, informations or many information; use a piece of information/much information.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "No an information, informations or many information; use a piece of information/much information."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "learning_support",
+        "title": "Learning Support",
+        "purpose": "Countability warning, patterns and translations drafted; exercises/audio remain.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Countability warning, patterns and translations drafted; exercises/audio remain."
+          }
+        ],
+        "content_refs": []
+      }
+    ],
+    "overall_notes": [
+      "Source-informed draft; not complete or approved for publication.",
+      "Cambridge Dictionary and Cambridge Grammar Today consulted; corpus frequency, full collocation inventory, etymology and independent editorial review remain outstanding."
     ]
   }
 }
