@@ -7,10 +7,10 @@
   "created_at": "2026-12-23T00:00:00Z",
   "record_counts": {
     "vocabulary_entry": 5,
-    "example": 46,
+    "example": 50,
     "idiom": 2,
     "common_expression": 1,
-    "phrasal_verb": 1,
+    "phrasal_verb": 5,
     "collocation": 12,
     "common_mistake": 4,
     "grammar_concept": 3
@@ -385,6 +385,46 @@
       "entity_type": "grammar_concept",
       "id": "gram-en-car-transport-0001",
       "path": "grammar/en/gram-en-car-transport-0001.json"
+    },
+    {
+      "entity_type": "phrasal_verb",
+      "id": "exp-en-car-phrasal-get-in-0001",
+      "path": "expressions/en/exp-en-car-phrasal-get-in-0001.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-car-phrasal-get-in-0001",
+      "path": "examples/en/ex-en-car-phrasal-get-in-0001.json"
+    },
+    {
+      "entity_type": "phrasal_verb",
+      "id": "exp-en-car-phrasal-get-out-of-0001",
+      "path": "expressions/en/exp-en-car-phrasal-get-out-of-0001.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-car-phrasal-get-out-of-0001",
+      "path": "examples/en/ex-en-car-phrasal-get-out-of-0001.json"
+    },
+    {
+      "entity_type": "phrasal_verb",
+      "id": "exp-en-car-phrasal-break-down-0001",
+      "path": "expressions/en/exp-en-car-phrasal-break-down-0001.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-car-phrasal-break-down-0001",
+      "path": "examples/en/ex-en-car-phrasal-break-down-0001.json"
+    },
+    {
+      "entity_type": "phrasal_verb",
+      "id": "exp-en-car-phrasal-pull-over-0001",
+      "path": "expressions/en/exp-en-car-phrasal-pull-over-0001.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-car-phrasal-pull-over-0001",
+      "path": "examples/en/ex-en-car-phrasal-pull-over-0001.json"
     }
   ],
   "notes": [
