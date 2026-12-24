@@ -1,0 +1,73 @@
+name: Persian translation pilot
+
+on:
+  workflow_dispatch:
+    inputs:
+      max_tasks:
+        description: "Maximum new sense translations (start with 25)"
+        required: true
+        default: "25"
+        type: string
+      requests_per_minute:
+        description: "Provider request rate limit"
+        required: true
+        default: "10"
+        type: string
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  translate-pilot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Require API secret
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: |
+          if [ -z "$OPENAI_API_KEY" ]; then
+            echo "::error::Repository Actions secret OPENAI_API_KEY is not configured."
+            exit 1
+          fi
+      - name: Download reviewed source queue artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: zabani-persian-translation-queue
+          run-id: 51541619297
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: build/translation-queue
+      - name: Run resumable translation pilot
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          ZABANI_LLM_MODEL: ${{ vars.ZABANI_LLM_MODEL || 'gpt-4.1-mini' }}
+        run: |
+          python tools/translate_persian_batch.py \
+            --queue build/translation-queue/persian-translation-tasks.jsonl \
+            --output build/translation-output/machine-drafts.jsonl \
+            --max-tasks "${{ inputs.max_tasks }}" \
+            --requests-per-minute "${{ inputs.requests_per_minute }}" \
+            --checkpoint-every 5
+      - name: Validate pilot submissions
+        if: always() && hashFiles('build/translation-output/machine-drafts.jsonl') != ''
+        run: |
+          python tools/validate_persian_translations.py \
+            --queue build/translation-queue/persian-translation-tasks.jsonl \
+            --submissions build/translation-output/machine-drafts.jsonl \
+            --output build/translation-output/validated-review-drafts.jsonl \
+            --report build/translation-output/validation-report.json
+      - name: Upload review-only translation outputs
+        if: always() && hashFiles('build/translation-output/**') != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: zabani-persian-translation-pilot-${{ github.run_id }}
+          path: build/translation-output/
+          if-no-files-found: warn
+          retention-days: 30
