@@ -32,13 +32,13 @@
     }
   },
   "primary": {
-    "text": "I have a woman.",
+    "text": "The woman works at the hospital.",
     "target_language": "en",
     "translations": [
       {
         "language": "fa-IR",
-        "text": "من یک زن دارم.",
-        "translation_style": "learner_friendly"
+        "text": "آن زن در بیمارستان کار می‌کند.",
+        "translation_style": "natural"
       }
     ],
     "cefr": "A1",
