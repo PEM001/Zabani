@@ -32,13 +32,13 @@
     }
   },
   "primary": {
-    "text": "I have a street.",
+    "text": "Our street is quiet at night.",
     "target_language": "en",
     "translations": [
       {
         "language": "fa-IR",
-        "text": "من یک خیابان دارم.",
-        "translation_style": "learner_friendly"
+        "text": "خیابان ما شب‌ها آرام است.",
+        "translation_style": "natural"
       }
     ],
     "cefr": "A1",
