@@ -1,0 +1,88 @@
+{
+  "id": "ex-en-live-deep-05",
+  "entity_type": "example",
+  "schema_version": "1.0.0",
+  "content_version": 1,
+  "lifecycle_status": "draft",
+  "created_at": "2026-12-24T09:00:00Z",
+  "updated_at": "2026-12-24T09:00:00Z",
+  "language_context": {
+    "target_language": "en",
+    "supported_explanation_languages": [
+      "fa-IR"
+    ]
+  },
+  "provenance": {
+    "created_by": "Zabani editorial",
+    "sources": [
+      {
+        "source_id": "src-cambridge-live-2026",
+        "source_type": "dictionary",
+        "title": "Cambridge Dictionary: live",
+        "author_or_publisher": "Cambridge University Press",
+        "url": "https://dictionary.cambridge.org/dictionary/english/live",
+        "accessed_at": "2026-12-24T09:00:00Z"
+      },
+      {
+        "source_id": "src-cambridge-live-learner-2026",
+        "source_type": "learner_dictionary",
+        "title": "Cambridge Learner's Dictionary: live",
+        "author_or_publisher": "Cambridge University Press",
+        "url": "https://dictionary.cambridge.org/dictionary/learner-english/live",
+        "accessed_at": "2026-12-24T09:00:00Z"
+      },
+      {
+        "source_id": "src-cambridge-live-up-to-2026",
+        "source_type": "dictionary",
+        "title": "Cambridge Dictionary: live up to something",
+        "author_or_publisher": "Cambridge University Press",
+        "url": "https://dictionary.cambridge.org/dictionary/english/live-up-to",
+        "accessed_at": "2026-12-24T09:00:00Z"
+      }
+    ],
+    "review": {
+      "review_status": "not_reviewed",
+      "notes": "Original Zabani example informed by cited dictionary sources; independent review remains pending."
+    }
+  },
+  "coverage": {
+    "educational": {
+      "status": "in_progress"
+    },
+    "research": {
+      "status": "in_progress"
+    },
+    "publication_readiness": {
+      "status": "not_started"
+    }
+  },
+  "primary": {
+    "text": "The family lived on a very small income.",
+    "target_language": "en",
+    "translations": [
+      {
+        "language": "fa-IR",
+        "text": "این خانواده با درآمد بسیار کمی زندگی می‌کردند.",
+        "translation_style": "natural"
+      }
+    ],
+    "cefr": "B1",
+    "difficulty": "challenging",
+    "register": [
+      "neutral"
+    ],
+    "sense_refs": [
+      {
+        "entry_id": "voc-en-live-0001",
+        "sense_id": "sen-live-003"
+      }
+    ],
+    "source_ids": [
+      "src-cambridge-live-2026",
+      "src-cambridge-live-learner-2026",
+      "src-cambridge-live-up-to-2026"
+    ]
+  },
+  "details": {},
+  "supplementary": {}
+}
