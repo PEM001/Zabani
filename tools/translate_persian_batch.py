@@ -89,7 +89,7 @@ def repair_jsonl_tail(path: Path) -> None:
         handle.seek(0, os.SEEK_END)
         size = handle.tell()
         handle.seek(-1, os.SEEK_END)
-        if handle.read(1) == b"\\n":
+        if handle.read(1) == b"\n":
             return
         position = size
         while position > 0:
@@ -97,7 +97,7 @@ def repair_jsonl_tail(path: Path) -> None:
             position -= step
             handle.seek(position)
             chunk = handle.read(step)
-            newline = chunk.rfind(b"\\n")
+            newline = chunk.rfind(b"\n")
             if newline >= 0:
                 handle.truncate(position + newline + 1)
                 handle.flush()
