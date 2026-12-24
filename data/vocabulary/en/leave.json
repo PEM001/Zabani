@@ -2,7 +2,7 @@
   "id": "voc-en-leave-0001",
   "entity_type": "vocabulary_entry",
   "schema_version": "1.0.0",
-  "content_version": 2,
+  "content_version": 3,
   "lifecycle_status": "draft",
   "created_at": "2026-12-24T00:00:00Z",
   "updated_at": "2026-12-24T09:00:00Z",
@@ -118,7 +118,7 @@
         "translations": [
           {
             "language": "fa-IR",
-            "text": "جا گذاشتن؛置 گذاشتن؛ همراه نبردن"
+            "text": "جا گذاشتن؛ همراه نبردن"
           }
         ],
         "register": [
