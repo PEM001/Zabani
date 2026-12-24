@@ -32,13 +32,13 @@
     }
   },
   "primary": {
-    "text": "I have a bread.",
+    "text": "We need some bread for breakfast.",
     "target_language": "en",
     "translations": [
       {
         "language": "fa-IR",
-        "text": "من یک نان دارم.",
-        "translation_style": "learner_friendly"
+        "text": "برای صبحانه کمی نان لازم داریم.",
+        "translation_style": "natural"
       }
     ],
     "cefr": "A1",
