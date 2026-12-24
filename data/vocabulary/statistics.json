@@ -40,13 +40,13 @@
   },
   "coverage_by_section": {
     "educational": {
-      "in_progress": 5
+      "in_progress": 25
     },
     "publication_readiness": {
-      "not_started": 5
+      "not_started": 25
     },
     "research": {
-      "not_researched": 5
+      "not_researched": 25
     }
   },
   "note": "Counts describe repository records; they do not imply research verification or publication readiness."
