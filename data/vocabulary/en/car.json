@@ -2,10 +2,10 @@
   "id": "voc-en-car-0001",
   "entity_type": "vocabulary_entry",
   "schema_version": "1.0.0",
-  "content_version": 1,
+  "content_version": 2,
   "lifecycle_status": "draft",
   "created_at": "2026-12-23T00:00:00Z",
-  "updated_at": "2026-12-23T00:00:00Z",
+  "updated_at": "2026-12-24T00:00:00Z",
   "language_context": {
     "target_language": "en",
     "supported_explanation_languages": [
@@ -23,11 +23,11 @@
   "coverage": {
     "educational": {
       "status": "in_progress",
-      "notes": "Initial structural pilot; full educational dossier not yet authored."
+      "notes": "The 20-group dossier is now defined and attached. Core sense, pronunciation and count-noun guidance are drafted; linked examples, expressions, research and specialist sections remain incomplete."
     },
     "research": {
       "status": "not_researched",
-      "notes": "Corpus statistics, etymology and specialist claims are not populated."
+      "notes": "No corpus, etymological or specialist source evidence has yet been attached. No frequency rank or historical claim is asserted."
     },
     "publication_readiness": {
       "status": "not_started",
@@ -59,6 +59,24 @@
             "entity_type": "example",
             "id": "ex-en-car-a1-0001"
           }
+        ],
+        "example_policy": {
+          "target_count": 30,
+          "actual_count": 1,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 1,
+            "A2": 0,
+            "B1": 0,
+            "B2": 0,
+            "C1": 0,
+            "C2": 0
+          }
+        },
+        "notes": [
+          "The default and most familiar meaning in everyday English is a road motor vehicle.",
+          "Use count-noun forms: a car, the car, one car, two cars.",
+          "The exact definition should not imply that every car has a particular fuel type or transmission."
         ]
       },
       {
@@ -74,7 +92,23 @@
             "text": "واگن قطار"
           }
         ],
-        "countability": "countable"
+        "countability": "countable",
+        "example_policy": {
+          "target_count": 8,
+          "actual_count": 0,
+          "coverage_status": "not_started",
+          "distribution": {
+            "A1": 0,
+            "A2": 0,
+            "B1": 0,
+            "B2": 0,
+            "C1": 0,
+            "C2": 0
+          }
+        },
+        "notes": [
+          "A railway vehicle or carriage; this sense is especially associated with North American usage in many railway contexts. Regional terminology requires source review."
+        ]
       },
       {
         "sense_id": "sen-car-noun-003",
@@ -89,7 +123,23 @@
             "text": "کابین آسانسور"
           }
         ],
-        "countability": "countable"
+        "countability": "countable",
+        "example_policy": {
+          "target_count": 5,
+          "actual_count": 0,
+          "coverage_status": "not_started",
+          "distribution": {
+            "A1": 0,
+            "A2": 0,
+            "B1": 0,
+            "B2": 0,
+            "C1": 0,
+            "C2": 0
+          }
+        },
+        "notes": [
+          "An elevator compartment that transports passengers or goods; this is a technical/building-transport use and is less common in everyday learner conversation."
+        ]
       }
     ]
   },
@@ -138,7 +188,712 @@
   },
   "supplementary": {
     "editorial_notes": [
-      "The countability label is attached to each sense, not globally to the headword."
+      "The countability label is attached to each sense, not globally to the headword.",
+      "Vocabulary dossier v1 defines all 20 reference groups. Section status reflects actual content readiness; a populated overview does not mean the section is complete.",
+      "Example targets are tracked per sense. The main road-vehicle sense targets 30 examples, five per CEFR level; only one pilot example currently exists."
+    ]
+  },
+  "vocabulary_dossier": {
+    "dossier_version": "1.0.0",
+    "groups": [
+      {
+        "group_id": "identity_spelling",
+        "title": "Identity & Spelling",
+        "purpose": "Establish the lexical identity, canonical spelling, search forms and orthographic behavior of car.",
+        "status": "in_progress",
+        "explanation": "The headword is car. Its ordinary plural is cars. No alternate spelling is currently asserted.",
+        "subtopics": [
+          {
+            "subtopic_id": "canonical_headword",
+            "title": "canonical headword",
+            "status": "in_progress"
+          },
+          {
+            "subtopic_id": "normalization",
+            "title": "normalization",
+            "status": "in_progress"
+          },
+          {
+            "subtopic_id": "capitalization",
+            "title": "capitalization",
+            "status": "in_progress"
+          },
+          {
+            "subtopic_id": "plural_spelling",
+            "title": "plural spelling",
+            "status": "in_progress"
+          }
+        ],
+        "content_refs": [],
+        "source_ids": [],
+        "editorial_notes": [
+          "This section is a structured editorial dossier. Empty content_refs mean no independent content record has been authored yet; do not treat the explanatory overview as a completed section."
+        ]
+      },
+      {
+        "group_id": "meanings_senses",
+        "title": "Meanings & Senses",
+        "purpose": "Explain each distinct sense, its boundaries, typical context and sense-specific grammar.",
+        "status": "in_progress",
+        "explanation": "Three noun senses are currently represented: road motor vehicle, railway carriage/section, and elevator compartment. Each sense needs its own examples and fuller learner-facing explanation.",
+        "subtopics": [
+          {
+            "subtopic_id": "road_vehicle",
+            "title": "road vehicle",
+            "status": "in_progress"
+          },
+          {
+            "subtopic_id": "railway_carriage",
+            "title": "railway carriage",
+            "status": "in_progress"
+          },
+          {
+            "subtopic_id": "elevator_compartment",
+            "title": "elevator compartment",
+            "status": "in_progress"
+          },
+          {
+            "subtopic_id": "sense_distinctions",
+            "title": "sense distinctions",
+            "status": "in_progress"
+          }
+        ],
+        "content_refs": [],
+        "source_ids": [],
+        "editorial_notes": [
+          "This section is a structured editorial dossier. Empty content_refs mean no independent content record has been authored yet; do not treat the explanatory overview as a completed section."
+        ]
+      },
+      {
+        "group_id": "translations",
+        "title": "Translations",
+        "purpose": "Provide natural translations and explanatory equivalents per sense and locale.",
+        "status": "in_progress",
+        "explanation": "Persian equivalents currently recorded: خودرو/ماشین; واگن قطار; کابین آسانسور. Translation nuance, context and alternatives still need editorial review.",
+        "subtopics": [
+          {
+            "subtopic_id": "fa_ir_sense_translations",
+            "title": "fa ir sense translations",
+            "status": "in_progress"
+          },
+          {
+            "subtopic_id": "translation_register",
+            "title": "translation register",
+            "status": "in_progress"
+          },
+          {
+            "subtopic_id": "contextual_equivalents",
+            "title": "contextual equivalents",
+            "status": "in_progress"
+          }
+        ],
+        "content_refs": [],
+        "source_ids": [],
+        "editorial_notes": [
+          "This section is a structured editorial dossier. Empty content_refs mean no independent content record has been authored yet; do not treat the explanatory overview as a completed section."
+        ]
+      },
+      {
+        "group_id": "pronunciation",
+        "title": "Pronunciation",
+        "purpose": "Describe phonemic forms, stress, accent variation and pronunciation resources.",
+        "status": "in_progress",
+        "explanation": "IPA placeholders currently represent General American /kɑːr/ and Standard Southern British /kɑː/. Audio, phonetic detail and source verification remain outstanding.",
+        "subtopics": [
+          {
+            "subtopic_id": "ipa_us",
+            "title": "ipa us",
+            "status": "in_progress"
+          },
+          {
+            "subtopic_id": "ipa_uk",
+            "title": "ipa uk",
+            "status": "in_progress"
+          },
+          {
+            "subtopic_id": "stress",
+            "title": "stress",
+            "status": "in_progress"
+          },
+          {
+            "subtopic_id": "audio",
+            "title": "audio",
+            "status": "in_progress"
+          },
+          {
+            "subtopic_id": "learner_pronunciation_guide",
+            "title": "learner pronunciation guide",
+            "status": "in_progress"
+          }
+        ],
+        "content_refs": [],
+        "source_ids": [],
+        "editorial_notes": [
+          "This section is a structured editorial dossier. Empty content_refs mean no independent content record has been authored yet; do not treat the explanatory overview as a completed section."
+        ]
+      },
+      {
+        "group_id": "word_forms_inflections",
+        "title": "Word Forms & Inflections",
+        "purpose": "Record grammatical forms, inflection rules and searchable inflected forms.",
+        "status": "in_progress",
+        "explanation": "The regular singular car and plural cars are recorded. Possessive forms and phrase-level patterns can be added where useful.",
+        "subtopics": [
+          {
+            "subtopic_id": "singular",
+            "title": "singular",
+            "status": "in_progress"
+          },
+          {
+            "subtopic_id": "plural",
+            "title": "plural",
+            "status": "in_progress"
+          },
+          {
+            "subtopic_id": "possessive",
+            "title": "possessive",
+            "status": "in_progress"
+          },
+          {
+            "subtopic_id": "search_forms",
+            "title": "search forms",
+            "status": "in_progress"
+          }
+        ],
+        "content_refs": [],
+        "source_ids": [],
+        "editorial_notes": [
+          "This section is a structured editorial dossier. Empty content_refs mean no independent content record has been authored yet; do not treat the explanatory overview as a completed section."
+        ]
+      },
+      {
+        "group_id": "grammar_word_patterns",
+        "title": "Grammar & Word Patterns",
+        "purpose": "Explain countability, determiners, number, prepositions, noun modifiers and syntactic patterns.",
+        "status": "in_progress",
+        "explanation": "Car is a countable noun in the listed senses. Common patterns include a car, the car, by car, car park, car door and car journey; article use differs between noun phrases and transport expressions.",
+        "subtopics": [
+          {
+            "subtopic_id": "countability",
+            "title": "countability",
+            "status": "in_progress"
+          },
+          {
+            "subtopic_id": "articles",
+            "title": "articles",
+            "status": "in_progress"
+          },
+          {
+            "subtopic_id": "by_car",
+            "title": "by car",
+            "status": "in_progress"
+          },
+          {
+            "subtopic_id": "noun_modifiers",
+            "title": "noun modifiers",
+            "status": "in_progress"
+          },
+          {
+            "subtopic_id": "prepositions",
+            "title": "prepositions",
+            "status": "in_progress"
+          }
+        ],
+        "content_refs": [],
+        "source_ids": [],
+        "editorial_notes": [
+          "This section is a structured editorial dossier. Empty content_refs mean no independent content record has been authored yet; do not treat the explanatory overview as a completed section."
+        ]
+      },
+      {
+        "group_id": "examples_sentence_structure",
+        "title": "Examples & Sentence Structure",
+        "purpose": "Build sense-linked, level-graded examples with translation, token links and sentence analysis.",
+        "status": "in_progress",
+        "explanation": "The road-vehicle sense has one linked pilot example and a target of 30 examples: five at each CEFR level A1–C2. The railway and elevator senses have separate targets of eight and five examples. Targets are editorial goals, not claims of completed content.",
+        "subtopics": [
+          {
+            "subtopic_id": "sense_001_examples_a1_c2",
+            "title": "sense 001 examples a1 c2",
+            "status": "in_progress"
+          },
+          {
+            "subtopic_id": "sense_002_examples",
+            "title": "sense 002 examples",
+            "status": "in_progress"
+          },
+          {
+            "subtopic_id": "sense_003_examples",
+            "title": "sense 003 examples",
+            "status": "in_progress"
+          },
+          {
+            "subtopic_id": "sentence_analysis",
+            "title": "sentence analysis",
+            "status": "in_progress"
+          },
+          {
+            "subtopic_id": "token_links",
+            "title": "token links",
+            "status": "in_progress"
+          }
+        ],
+        "content_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-car-a1-0001"
+          }
+        ],
+        "source_ids": [],
+        "target_metrics": {
+          "main_sense_example_target": 30,
+          "main_sense_example_actual": 1,
+          "main_sense_per_cefr_target": 5
+        },
+        "actual_metrics": {
+          "main_sense_A1": 1,
+          "main_sense_A2": 0,
+          "main_sense_B1": 0,
+          "main_sense_B2": 0,
+          "main_sense_C1": 0,
+          "main_sense_C2": 0
+        },
+        "editorial_notes": [
+          "This section is a structured editorial dossier. Empty content_refs mean no independent content record has been authored yet; do not treat the explanatory overview as a completed section."
+        ]
+      },
+      {
+        "group_id": "expressions_idioms",
+        "title": "Expressions & Idioms",
+        "purpose": "Collect fixed expressions and idioms containing car, with meanings, register and usage examples.",
+        "status": "not_started",
+        "explanation": "No car-specific idiom or fixed-expression entity has yet been authored. Candidate expressions must be checked for naturalness and frequency before inclusion.",
+        "subtopics": [
+          {
+            "subtopic_id": "idioms",
+            "title": "idioms",
+            "status": "not_started"
+          },
+          {
+            "subtopic_id": "fixed_phrases",
+            "title": "fixed phrases",
+            "status": "not_started"
+          },
+          {
+            "subtopic_id": "conversational_expressions",
+            "title": "conversational expressions",
+            "status": "not_started"
+          },
+          {
+            "subtopic_id": "proverbs",
+            "title": "proverbs",
+            "status": "not_started"
+          }
+        ],
+        "content_refs": [],
+        "source_ids": [],
+        "editorial_notes": [
+          "This section is a structured editorial dossier. Empty content_refs mean no independent content record has been authored yet; do not treat the explanatory overview as a completed section."
+        ]
+      },
+      {
+        "group_id": "phrasal_verbs",
+        "title": "Phrasal Verbs",
+        "purpose": "Connect relevant phrasal verbs and verb-particle constructions to car-related meanings and contexts.",
+        "status": "in_progress",
+        "explanation": "Relevant constructions may include get in, get out of, pull over and break down, but each must be represented as its own lexical/content entity and linked only where semantically appropriate.",
+        "subtopics": [
+          {
+            "subtopic_id": "get_in",
+            "title": "get in",
+            "status": "in_progress"
+          },
+          {
+            "subtopic_id": "get_out_of",
+            "title": "get out of",
+            "status": "in_progress"
+          },
+          {
+            "subtopic_id": "pull_over",
+            "title": "pull over",
+            "status": "in_progress"
+          },
+          {
+            "subtopic_id": "break_down",
+            "title": "break down",
+            "status": "in_progress"
+          }
+        ],
+        "content_refs": [],
+        "source_ids": [],
+        "editorial_notes": [
+          "This section is a structured editorial dossier. Empty content_refs mean no independent content record has been authored yet; do not treat the explanatory overview as a completed section."
+        ]
+      },
+      {
+        "group_id": "collocations",
+        "title": "Collocations",
+        "purpose": "Record natural combinations with verbs, adjectives and nouns, with sense and register distinctions.",
+        "status": "in_progress",
+        "explanation": "Useful candidate combinations include drive a car, park a car, rent a car, car accident, car keys, car park and electric car. Each combination needs an independent reviewed record before publication.",
+        "subtopics": [
+          {
+            "subtopic_id": "verb_collocations",
+            "title": "verb collocations",
+            "status": "in_progress"
+          },
+          {
+            "subtopic_id": "adjective_noun",
+            "title": "adjective noun",
+            "status": "in_progress"
+          },
+          {
+            "subtopic_id": "noun_noun_compounds",
+            "title": "noun noun compounds",
+            "status": "in_progress"
+          }
+        ],
+        "content_refs": [],
+        "source_ids": [],
+        "editorial_notes": [
+          "This section is a structured editorial dossier. Empty content_refs mean no independent content record has been authored yet; do not treat the explanatory overview as a completed section."
+        ]
+      },
+      {
+        "group_id": "word_formation_compounds",
+        "title": "Word Formation & Compounds",
+        "purpose": "Explain compounds, derivational relationships and spelling/spacing conventions.",
+        "status": "in_progress",
+        "explanation": "Potential compounds include car park, car door, car seat, car wash, carpool and car-free. Regional spelling and lexicalization should be recorded per item.",
+        "subtopics": [
+          {
+            "subtopic_id": "closed_compounds",
+            "title": "closed compounds",
+            "status": "in_progress"
+          },
+          {
+            "subtopic_id": "open_compounds",
+            "title": "open compounds",
+            "status": "in_progress"
+          },
+          {
+            "subtopic_id": "hyphenated_forms",
+            "title": "hyphenated forms",
+            "status": "in_progress"
+          },
+          {
+            "subtopic_id": "derivations",
+            "title": "derivations",
+            "status": "in_progress"
+          }
+        ],
+        "content_refs": [],
+        "source_ids": [],
+        "editorial_notes": [
+          "This section is a structured editorial dossier. Empty content_refs mean no independent content record has been authored yet; do not treat the explanatory overview as a completed section."
+        ]
+      },
+      {
+        "group_id": "semantic_relations",
+        "title": "Semantic Relations",
+        "purpose": "Map synonyms, near-synonyms, hypernyms, hyponyms and related concepts with distinctions.",
+        "status": "in_progress",
+        "explanation": "Vehicle is a broader category. Automobile is a close synonym, often more formal or technical; motorcar is more characteristic of British usage. These distinctions require sense-aware records.",
+        "subtopics": [
+          {
+            "subtopic_id": "hypernym_vehicle",
+            "title": "hypernym vehicle",
+            "status": "in_progress"
+          },
+          {
+            "subtopic_id": "near_synonym_automobile",
+            "title": "near synonym automobile",
+            "status": "in_progress"
+          },
+          {
+            "subtopic_id": "regional_synonym_motorcar",
+            "title": "regional synonym motorcar",
+            "status": "in_progress"
+          },
+          {
+            "subtopic_id": "related_transport",
+            "title": "related transport",
+            "status": "in_progress"
+          }
+        ],
+        "content_refs": [],
+        "source_ids": [],
+        "editorial_notes": [
+          "This section is a structured editorial dossier. Empty content_refs mean no independent content record has been authored yet; do not treat the explanatory overview as a completed section."
+        ]
+      },
+      {
+        "group_id": "homophones_confusables",
+        "title": "Homophones & Confusables",
+        "purpose": "Identify sound-alike or easily confused forms and explain how learners distinguish them.",
+        "status": "not_started",
+        "explanation": "No confirmed high-priority homophone pair has been attached. Confusables should be added only when there is a meaningful learner risk.",
+        "subtopics": [
+          {
+            "subtopic_id": "homophones",
+            "title": "homophones",
+            "status": "not_started"
+          },
+          {
+            "subtopic_id": "spelling_confusables",
+            "title": "spelling confusables",
+            "status": "not_started"
+          },
+          {
+            "subtopic_id": "semantic_confusables",
+            "title": "semantic confusables",
+            "status": "not_started"
+          }
+        ],
+        "content_refs": [],
+        "source_ids": [],
+        "editorial_notes": [
+          "This section is a structured editorial dossier. Empty content_refs mean no independent content record has been authored yet; do not treat the explanatory overview as a completed section."
+        ]
+      },
+      {
+        "group_id": "usage_register",
+        "title": "Usage & Register",
+        "purpose": "Describe frequency-sensitive everyday use, formality, spoken/written preferences and grammar in context.",
+        "status": "in_progress",
+        "explanation": "Car is a neutral everyday noun in its road-vehicle sense. Automobile is often more formal; vehicle is broader and may include non-car transport.",
+        "subtopics": [
+          {
+            "subtopic_id": "neutral_register",
+            "title": "neutral register",
+            "status": "in_progress"
+          },
+          {
+            "subtopic_id": "formal_alternatives",
+            "title": "formal alternatives",
+            "status": "in_progress"
+          },
+          {
+            "subtopic_id": "spoken_usage",
+            "title": "spoken usage",
+            "status": "in_progress"
+          },
+          {
+            "subtopic_id": "written_usage",
+            "title": "written usage",
+            "status": "in_progress"
+          }
+        ],
+        "content_refs": [],
+        "source_ids": [],
+        "editorial_notes": [
+          "This section is a structured editorial dossier. Empty content_refs mean no independent content record has been authored yet; do not treat the explanatory overview as a completed section."
+        ]
+      },
+      {
+        "group_id": "regional_usage",
+        "title": "Regional Usage",
+        "purpose": "Compare regional vocabulary, meanings, pronunciation and collocations.",
+        "status": "in_progress",
+        "explanation": "The word car is widely used in both US and UK English. Railway terminology and related compounds can vary regionally; individual claims need evidence.",
+        "subtopics": [
+          {
+            "subtopic_id": "us_english",
+            "title": "us english",
+            "status": "in_progress"
+          },
+          {
+            "subtopic_id": "uk_english",
+            "title": "uk english",
+            "status": "in_progress"
+          },
+          {
+            "subtopic_id": "railway_terminology",
+            "title": "railway terminology",
+            "status": "in_progress"
+          },
+          {
+            "subtopic_id": "regional_compounds",
+            "title": "regional compounds",
+            "status": "in_progress"
+          }
+        ],
+        "content_refs": [],
+        "source_ids": [],
+        "editorial_notes": [
+          "This section is a structured editorial dossier. Empty content_refs mean no independent content record has been authored yet; do not treat the explanatory overview as a completed section."
+        ]
+      },
+      {
+        "group_id": "domain_specific_usage",
+        "title": "Domain-Specific Usage",
+        "purpose": "Cover technical and professional meanings in transport, engineering, railways and building systems.",
+        "status": "in_progress",
+        "explanation": "The railway and elevator senses are domain-linked. Automotive subdomains may include bodywork, powertrain, safety and vehicle ownership; specialist definitions require subject-matter review.",
+        "subtopics": [
+          {
+            "subtopic_id": "automotive",
+            "title": "automotive",
+            "status": "in_progress"
+          },
+          {
+            "subtopic_id": "rail_transport",
+            "title": "rail transport",
+            "status": "in_progress"
+          },
+          {
+            "subtopic_id": "elevator_engineering",
+            "title": "elevator engineering",
+            "status": "in_progress"
+          },
+          {
+            "subtopic_id": "vehicle_safety",
+            "title": "vehicle safety",
+            "status": "in_progress"
+          }
+        ],
+        "content_refs": [],
+        "source_ids": [],
+        "editorial_notes": [
+          "This section is a structured editorial dossier. Empty content_refs mean no independent content record has been authored yet; do not treat the explanatory overview as a completed section."
+        ]
+      },
+      {
+        "group_id": "etymology_history",
+        "title": "Etymology & Historical Usage",
+        "purpose": "Document the origin, historical development and dated changes in meaning with evidence.",
+        "status": "not_researched",
+        "explanation": "Etymology and historical development have deliberately not been asserted. Add them only after consulting reliable etymological and historical sources.",
+        "subtopics": [
+          {
+            "subtopic_id": "origin",
+            "title": "origin",
+            "status": "not_researched"
+          },
+          {
+            "subtopic_id": "historical_senses",
+            "title": "historical senses",
+            "status": "not_researched"
+          },
+          {
+            "subtopic_id": "dated_attestations",
+            "title": "dated attestations",
+            "status": "not_researched"
+          },
+          {
+            "subtopic_id": "obsolete_usage",
+            "title": "obsolete usage",
+            "status": "not_researched"
+          }
+        ],
+        "content_refs": [],
+        "source_ids": [],
+        "editorial_notes": [
+          "This section is a structured editorial dossier. Empty content_refs mean no independent content record has been authored yet; do not treat the explanatory overview as a completed section."
+        ]
+      },
+      {
+        "group_id": "culture_sensitive_usage",
+        "title": "Culture & Sensitive Usage",
+        "purpose": "Explain cultural associations, social context and potentially sensitive uses without overgeneralization.",
+        "status": "not_started",
+        "explanation": "No culture-specific or sensitive claim is currently recorded. Future notes should be region- and context-specific, not presented as universal.",
+        "subtopics": [
+          {
+            "subtopic_id": "ownership_culture",
+            "title": "ownership culture",
+            "status": "not_started"
+          },
+          {
+            "subtopic_id": "mobility_and_accessibility",
+            "title": "mobility and accessibility",
+            "status": "not_started"
+          },
+          {
+            "subtopic_id": "sensitive_contexts",
+            "title": "sensitive contexts",
+            "status": "not_started"
+          }
+        ],
+        "content_refs": [],
+        "source_ids": [],
+        "editorial_notes": [
+          "This section is a structured editorial dossier. Empty content_refs mean no independent content record has been authored yet; do not treat the explanatory overview as a completed section."
+        ]
+      },
+      {
+        "group_id": "common_mistakes",
+        "title": "Common Mistakes",
+        "purpose": "Capture predictable learner errors, explain why they occur and provide corrected examples.",
+        "status": "in_progress",
+        "explanation": "Potential teaching points include countable-noun article use (I bought a car), plural marking (two cars), and the article-free transport phrase by car. Error records need paired incorrect/correct examples and reviewed explanations.",
+        "subtopics": [
+          {
+            "subtopic_id": "article_omission",
+            "title": "article omission",
+            "status": "in_progress"
+          },
+          {
+            "subtopic_id": "plural_marking",
+            "title": "plural marking",
+            "status": "in_progress"
+          },
+          {
+            "subtopic_id": "by_car_pattern",
+            "title": "by car pattern",
+            "status": "in_progress"
+          },
+          {
+            "subtopic_id": "car_vs_vehicle",
+            "title": "car vs vehicle",
+            "status": "in_progress"
+          }
+        ],
+        "content_refs": [],
+        "source_ids": [],
+        "editorial_notes": [
+          "This section is a structured editorial dossier. Empty content_refs mean no independent content record has been authored yet; do not treat the explanatory overview as a completed section."
+        ]
+      },
+      {
+        "group_id": "learning_support",
+        "title": "Learning Support",
+        "purpose": "Provide memory aids, level guidance, review prompts and links to exercises and learning paths.",
+        "status": "in_progress",
+        "explanation": "The road-vehicle sense is a high-priority everyday noun suitable for early learning. Practice should distinguish car from broader vehicle and contrast by car with in a car.",
+        "subtopics": [
+          {
+            "subtopic_id": "cefr_guidance",
+            "title": "cefr guidance",
+            "status": "in_progress"
+          },
+          {
+            "subtopic_id": "memory_cues",
+            "title": "memory cues",
+            "status": "in_progress"
+          },
+          {
+            "subtopic_id": "contrastive_practice",
+            "title": "contrastive practice",
+            "status": "in_progress"
+          },
+          {
+            "subtopic_id": "exercise_refs",
+            "title": "exercise refs",
+            "status": "in_progress"
+          },
+          {
+            "subtopic_id": "review_prompts",
+            "title": "review prompts",
+            "status": "in_progress"
+          }
+        ],
+        "content_refs": [],
+        "source_ids": [],
+        "editorial_notes": [
+          "This section is a structured editorial dossier. Empty content_refs mean no independent content record has been authored yet; do not treat the explanatory overview as a completed section."
+        ]
+      }
     ]
   }
 }
