@@ -98,3 +98,19 @@ The smoke-test edition is explicitly recorded as `simplewiktionary`, with its ow
 ### Large-dataset grouping and working storage
 
 The review-package builder uses a temporary, disk-backed SQLite database rather than retaining the entire candidate corpus and all grouped packages in memory. It ingests JSONL in batches, groups one lexical identity at a time, writes completed packages to the work database, and streams the final packages in deterministic priority order. By default the database is temporary and removed after a successful run. Use `--work-db /path/to/work.sqlite3` when an operator needs to retain the intermediate database for inspection; the path must not already exist. Keep sufficient free disk space for the candidate JSONL, SQLite working database and grouped output. This improves memory scalability but is not a checkpoint/resume mechanism, and it does not make the full-dataset import or license review complete automatically.
+
+
+### Checkpoint and resume for large source dumps
+
+For long imports, persist a checkpoint beside the candidate JSONL:
+
+```bash
+python tools/import_wiktextract.py \
+  --input /data/enwiktionary.jsonl.gz \
+  --output build/staging/wiktextract-candidates.jsonl \
+  --edition enwiktionary \
+  --checkpoint build/staging/wiktextract-import.checkpoint.json \
+  --checkpoint-every 10000
+```
+
+If the process is interrupted, rerun the same command with `--resume`. The importer validates the source file identity (resolved path, byte size and modification timestamp), edition, word filter and candidate limit against the checkpoint. It truncates any output written after the last durable checkpoint, then replays the already-scanned input rows and continues appending, preventing duplicate committed candidates. For gzip inputs, replay requires decompressing and scanning from the beginning up to the saved row; this is crash recovery, not constant-time random access. Use an immutable source snapshot and preserve both the source file and checkpoint during a run. A completed checkpoint cannot be resumed; start a new output/checkpoint pair for a fresh import. Checkpointing does not authorize canonical promotion or bypass source-license review.
