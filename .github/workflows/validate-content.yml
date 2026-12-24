@@ -113,6 +113,70 @@ jobs:
           if-no-files-found: error
           retention-days: 14
 
+  wiktextract-en-first-200k:
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Report runner capacity
+        run: |
+          df -h /
+          free -h
+      - name: Download full English-edition source snapshot
+        run: |
+          mkdir -p build/staging
+          curl --fail --location --retry 5 --retry-delay 10 \
+            https://kaikki.org/dictionary/raw-wiktextract-data.jsonl.gz \
+            --output build/staging/enwiktionary-raw.jsonl.gz
+          gzip -t build/staging/enwiktionary-raw.jsonl.gz
+          sha256sum build/staging/enwiktionary-raw.jsonl.gz | tee build/staging/source.sha256
+      - name: Import first 200000 source-backed English candidates
+        run: |
+          python tools/import_wiktextract.py \
+            --input build/staging/enwiktionary-raw.jsonl.gz \
+            --output build/staging/enwiktionary-candidates.jsonl \
+            --edition enwiktionary \
+            --limit 200000 \
+            --checkpoint build/staging/import.checkpoint.json \
+            --checkpoint-every 10000
+      - name: Group lexical identities and prepare review queue
+        run: |
+          python tools/prepare_wiktextract_review.py \
+            --input build/staging/enwiktionary-candidates.jsonl \
+            --output build/staging/enwiktionary-review-packages.jsonl \
+            --summary build/staging/review-summary.json
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          p = Path("build/staging/review-summary.json")
+          d = json.loads(p.read_text(encoding="utf-8"))
+          d["source_snapshot"] = "Kaikki.org English Wiktionary raw Wiktextract extract"
+          d["source_url"] = "https://kaikki.org/dictionary/raw-wiktextract-data.jsonl.gz"
+          d["source_sha256_file"] = "source.sha256"
+          d["batch_policy"] = "first_200000_accepted_english_candidate_rows"
+          d["promotion_policy"] = "review_only; no canonical records created"
+          p.write_text(json.dumps(d, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+          print(json.dumps(d, ensure_ascii=False))
+          PY
+      - name: Upload first 200k review batch and reproducibility metadata
+        uses: actions/upload-artifact@v4
+        with:
+          name: wiktextract-en-first-200k-review-batch
+          path: |
+            build/staging/enwiktionary-candidates.jsonl
+            build/staging/enwiktionary-review-packages.jsonl
+            build/staging/review-summary.json
+            build/staging/import.checkpoint.json
+            build/staging/source.sha256
+          if-no-files-found: error
+          retention-days: 14
+
   wiktextract-en-bulk:
     if: github.event_name == 'workflow_dispatch' && inputs.run_full_english_import
     runs-on: ubuntu-latest
