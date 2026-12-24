@@ -1,7 +1,7 @@
 {
   "registry_version": "1.0.0",
-  "generated_at": "2026-12-24T00:00:00Z",
-  "normalization": "Unicode NFKC + casefold + whitespace normalization",
+  "normalization": "Unicode NFKC, casefold, and collapsed whitespace",
+  "identity_policy": "Same language + normalized headword + lexical_identity_key is a duplicate. Use a distinct, editorially justified lexical_identity_key only for genuinely independent homographs.",
   "entries": [
     {
       "entry_id": "voc-en-break-0001",
@@ -15,7 +15,13 @@
       "production_status": "draft",
       "priority_tier": "unassigned",
       "content_path": "data/vocabulary/en/break.json",
-      "sense_count": 4
+      "sense_count": 4,
+      "word_form_count": 5,
+      "coverage_status": {
+        "educational": "in_progress",
+        "research": "not_researched",
+        "publication_readiness": "not_started"
+      }
     },
     {
       "entry_id": "voc-en-car-0001",
@@ -29,7 +35,13 @@
       "production_status": "draft",
       "priority_tier": "unassigned",
       "content_path": "data/vocabulary/en/car.json",
-      "sense_count": 3
+      "sense_count": 3,
+      "word_form_count": 2,
+      "coverage_status": {
+        "educational": "in_progress",
+        "research": "not_researched",
+        "publication_readiness": "not_started"
+      }
     },
     {
       "entry_id": "voc-en-go-0001",
@@ -43,7 +55,13 @@
       "production_status": "draft",
       "priority_tier": "unassigned",
       "content_path": "data/vocabulary/en/go.json",
-      "sense_count": 5
+      "sense_count": 5,
+      "word_form_count": 5,
+      "coverage_status": {
+        "educational": "in_progress",
+        "research": "not_researched",
+        "publication_readiness": "not_started"
+      }
     },
     {
       "entry_id": "voc-en-information-0001",
@@ -57,7 +75,13 @@
       "production_status": "draft",
       "priority_tier": "unassigned",
       "content_path": "data/vocabulary/en/information.json",
-      "sense_count": 1
+      "sense_count": 1,
+      "word_form_count": 0,
+      "coverage_status": {
+        "educational": "in_progress",
+        "research": "not_researched",
+        "publication_readiness": "not_started"
+      }
     },
     {
       "entry_id": "voc-en-leg-0001",
@@ -71,7 +95,13 @@
       "production_status": "draft",
       "priority_tier": "unassigned",
       "content_path": "data/vocabulary/en/leg.json",
-      "sense_count": 3
+      "sense_count": 3,
+      "word_form_count": 2,
+      "coverage_status": {
+        "educational": "in_progress",
+        "research": "not_researched",
+        "publication_readiness": "not_started"
+      }
     }
   ]
 }
