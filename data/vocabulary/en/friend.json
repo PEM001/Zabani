@@ -2,7 +2,7 @@
   "id": "voc-en-friend-0001",
   "entity_type": "vocabulary_entry",
   "schema_version": "1.0.0",
-  "content_version": 1,
+  "content_version": 2,
   "lifecycle_status": "draft",
   "created_at": "2026-12-24T00:00:00Z",
   "updated_at": "2026-12-24T00:00:00Z",
@@ -23,7 +23,7 @@
   "coverage": {
     "educational": {
       "status": "in_progress",
-      "notes": "Core sense, Persian gloss, part of speech and linked example supplied; full dossier content remains incomplete."
+      "notes": "Expanded with a refined sense definition, inflectional forms, IPA entries, usage pattern and three linked translated examples. Further senses, research and review remain open."
     },
     "research": {
       "status": "not_researched",
@@ -45,7 +45,7 @@
         "part_of_speech": [
           "noun"
         ],
-        "definition": "A common noun referring to دوست.",
+        "definition": "A person whom you know well and like, and with whom you have a bond of mutual affection or trust.",
         "translations": [
           {
             "language": "fa-IR",
@@ -64,12 +64,12 @@
           "A2"
         ],
         "example_policy": {
-          "target_count": 20,
-          "actual_count": 1,
+          "target_count": 8,
+          "actual_count": 3,
           "coverage_status": "in_progress",
           "distribution": {
-            "A1": 1,
-            "A2": 0,
+            "A1": 2,
+            "A2": 1,
             "B1": 0,
             "B2": 0,
             "C1": 0,
@@ -80,15 +80,75 @@
           {
             "entity_type": "example",
             "id": "ex-en-friend-a1-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-friend-a1-0002"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-friend-a2-0003"
           }
         ]
       }
     ]
   },
-  "details": {},
+  "details": {
+    "word_forms": [
+      {
+        "form": "friend",
+        "form_type": "singular",
+        "is_irregular": false
+      },
+      {
+        "form": "friends",
+        "form_type": "plural",
+        "is_irregular": false
+      },
+      {
+        "form": "friend's",
+        "form_type": "possessive",
+        "is_irregular": false
+      }
+    ],
+    "pronunciations": [
+      {
+        "notation": "IPA",
+        "value": "/frend/",
+        "locale": "en-US",
+        "accent": "General American"
+      },
+      {
+        "notation": "IPA",
+        "value": "/frend/",
+        "locale": "en-GB",
+        "accent": "Standard British English"
+      }
+    ],
+    "word_behavior_patterns": [
+      {
+        "pattern": "a friend of + person",
+        "explanation": "Use of to identify the person a friend is connected to.",
+        "sense_id": "sen-friend-001",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-friend-a1-0002"
+          }
+        ]
+      }
+    ]
+  },
   "supplementary": {
     "editorial_notes": [
-      "Initial core entry only; add verified pronunciations, extended senses, collocations, usage notes and research sources before publication."
+      "Initial core entry only; add verified pronunciations, extended senses, collocations, usage notes and research sources before publication.",
+      "Collocation candidate: close friend. Frequency and sense fit require reference/corpus verification.",
+      "Collocation candidate: best friend. Frequency and sense fit require reference/corpus verification.",
+      "Collocation candidate: make friends. Frequency and sense fit require reference/corpus verification.",
+      "Collocation candidate: old friend. Frequency and sense fit require reference/corpus verification.",
+      "Collocation candidate: family friend. Frequency and sense fit require reference/corpus verification.",
+      "Collocation candidate: friend of mine. Frequency and sense fit require reference/corpus verification.",
+      "Regional, historical, specialist and publication claims remain unverified."
     ]
   },
   "vocabulary_dossier": {
@@ -99,7 +159,14 @@
         "title": "Identity & Spelling",
         "purpose": "Headword identity and spelling",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "core_entry",
+            "title": "Core learner information",
+            "status": "in_progress",
+            "explanation": "Core content drafted; reference review remains."
+          }
+        ],
         "content_refs": []
       },
       {
@@ -107,7 +174,14 @@
         "title": "Meanings & Senses",
         "purpose": "Core sense; further senses pending",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "core_entry",
+            "title": "Core learner information",
+            "status": "in_progress",
+            "explanation": "Core content drafted; reference review remains."
+          }
+        ],
         "content_refs": []
       },
       {
@@ -115,23 +189,44 @@
         "title": "Translations",
         "purpose": "Persian translation",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "core_entry",
+            "title": "Core learner information",
+            "status": "in_progress",
+            "explanation": "Core content drafted; reference review remains."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "pronunciation",
         "title": "Pronunciation",
         "purpose": "Verified IPA and audio",
-        "status": "not_started",
-        "subtopics": [],
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "core_entry",
+            "title": "Core learner information",
+            "status": "in_progress",
+            "explanation": "Core content drafted; reference review remains."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "word_forms_inflections",
         "title": "Word Forms & Inflections",
         "purpose": "Inflectional forms",
-        "status": "not_started",
-        "subtopics": [],
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "core_entry",
+            "title": "Core learner information",
+            "status": "in_progress",
+            "explanation": "Core content drafted; reference review remains."
+          }
+        ],
         "content_refs": []
       },
       {
@@ -139,7 +234,14 @@
         "title": "Grammar & Word Patterns",
         "purpose": "Part of speech and basic grammar",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "core_entry",
+            "title": "Core learner information",
+            "status": "in_progress",
+            "explanation": "Core content drafted; reference review remains."
+          }
+        ],
         "content_refs": []
       },
       {
@@ -147,11 +249,26 @@
         "title": "Examples & Sentence Structure",
         "purpose": "One translated linked example",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "linked_examples",
+            "title": "Sense-linked translated examples",
+            "status": "in_progress",
+            "explanation": "Three examples drafted; expanded CEFR coverage and review remain."
+          }
+        ],
         "content_refs": [
           {
             "entity_type": "example",
             "id": "ex-en-friend-a1-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-friend-a1-0002"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-friend-a2-0003"
           }
         ]
       },
@@ -159,56 +276,105 @@
         "group_id": "expressions_idioms",
         "title": "Expressions & Idioms",
         "purpose": "Idioms and fixed expressions",
-        "status": "not_started",
-        "subtopics": [],
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Coverage review",
+            "status": "not_researched",
+            "explanation": "Not independently researched."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "phrasal_verbs",
         "title": "Phrasal Verbs",
         "purpose": "Related phrasal verbs",
-        "status": "not_started",
-        "subtopics": [],
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Coverage review",
+            "status": "not_researched",
+            "explanation": "Not independently researched."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "collocations",
         "title": "Collocations",
         "purpose": "Common combinations",
-        "status": "not_started",
-        "subtopics": [],
+        "status": "pending_review",
+        "subtopics": [
+          {
+            "subtopic_id": "collocation_candidates",
+            "title": "Learner-oriented collocation candidates",
+            "status": "pending_review",
+            "explanation": "Candidates recorded without frequency claims."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "word_formation_compounds",
         "title": "Word Formation & Compounds",
         "purpose": "Derivation and compounds",
-        "status": "not_started",
-        "subtopics": [],
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Coverage review",
+            "status": "not_researched",
+            "explanation": "Not independently researched."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "semantic_relations",
         "title": "Semantic Relations",
         "purpose": "Synonyms and semantic relations",
-        "status": "not_started",
-        "subtopics": [],
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Coverage review",
+            "status": "not_researched",
+            "explanation": "Not independently researched."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "homophones_confusables",
         "title": "Homophones & Confusables",
         "purpose": "Confusable words",
-        "status": "not_started",
-        "subtopics": [],
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Coverage review",
+            "status": "not_researched",
+            "explanation": "Not independently researched."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "usage_register",
         "title": "Usage & Register",
         "purpose": "Basic neutral register",
-        "status": "in_progress",
-        "subtopics": [],
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Coverage review",
+            "status": "not_researched",
+            "explanation": "Not independently researched."
+          }
+        ],
         "content_refs": []
       },
       {
@@ -216,15 +382,29 @@
         "title": "Regional Usage",
         "purpose": "Regional variation",
         "status": "not_researched",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Coverage review",
+            "status": "not_researched",
+            "explanation": "Not independently researched."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "domain_specific_usage",
         "title": "Domain-Specific Usage",
         "purpose": "Specialist use",
-        "status": "not_started",
-        "subtopics": [],
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Coverage review",
+            "status": "not_researched",
+            "explanation": "Not independently researched."
+          }
+        ],
         "content_refs": []
       },
       {
@@ -232,7 +412,14 @@
         "title": "Etymology & History",
         "purpose": "Verified origin and history",
         "status": "not_researched",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Coverage review",
+            "status": "not_researched",
+            "explanation": "Not independently researched."
+          }
+        ],
         "content_refs": []
       },
       {
@@ -240,29 +427,50 @@
         "title": "Culture & Sensitive Usage",
         "purpose": "Cultural context",
         "status": "not_researched",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Coverage review",
+            "status": "not_researched",
+            "explanation": "Not independently researched."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "common_mistakes",
         "title": "Common Mistakes",
         "purpose": "Learner errors",
-        "status": "not_started",
-        "subtopics": [],
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Coverage review",
+            "status": "not_researched",
+            "explanation": "Not independently researched."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "learning_support",
         "title": "Learning Support",
         "purpose": "Learning support",
-        "status": "in_progress",
-        "subtopics": [],
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Coverage review",
+            "status": "not_researched",
+            "explanation": "Not independently researched."
+          }
+        ],
         "content_refs": []
       }
     ],
     "overall_notes": [
-      "20-group coverage tracker initialized; not all groups are populated.",
-      "Research and publication status remain open; no missing information is fabricated."
+      "Expanded draft; not complete or approved for publication.",
+      "No corpus frequency, etymology or regional claims are asserted without sources."
     ]
   }
 }
