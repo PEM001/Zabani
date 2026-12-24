@@ -2,10 +2,10 @@
   "id": "voc-en-live-0001",
   "entity_type": "vocabulary_entry",
   "schema_version": "1.0.0",
-  "content_version": 1,
+  "content_version": 2,
   "lifecycle_status": "draft",
   "created_at": "2026-12-24T00:00:00Z",
-  "updated_at": "2026-12-24T00:00:00Z",
+  "updated_at": "2026-12-24T09:00:00Z",
   "language_context": {
     "target_language": "en",
     "supported_explanation_languages": [
@@ -14,20 +14,45 @@
   },
   "provenance": {
     "created_by": "Zabani editorial seed",
-    "sources": [],
+    "sources": [
+      {
+        "source_id": "src-cambridge-live-2026",
+        "source_type": "dictionary",
+        "title": "Cambridge Dictionary: live",
+        "author_or_publisher": "Cambridge University Press",
+        "url": "https://dictionary.cambridge.org/dictionary/english/live",
+        "accessed_at": "2026-12-24T09:00:00Z"
+      },
+      {
+        "source_id": "src-cambridge-live-learner-2026",
+        "source_type": "learner_dictionary",
+        "title": "Cambridge Learner's Dictionary: live",
+        "author_or_publisher": "Cambridge University Press",
+        "url": "https://dictionary.cambridge.org/dictionary/learner-english/live",
+        "accessed_at": "2026-12-24T09:00:00Z"
+      },
+      {
+        "source_id": "src-cambridge-live-up-to-2026",
+        "source_type": "dictionary",
+        "title": "Cambridge Dictionary: live up to something",
+        "author_or_publisher": "Cambridge University Press",
+        "url": "https://dictionary.cambridge.org/dictionary/english/live-up-to",
+        "accessed_at": "2026-12-24T09:00:00Z"
+      }
+    ],
     "review": {
       "review_status": "not_reviewed",
-      "notes": "Draft seed; linguistic and reference verification required."
+      "notes": "Cambridge dictionary references consulted. Independent editorial review, corpus verification and broader phraseology research remain pending."
     }
   },
   "coverage": {
     "educational": {
       "status": "in_progress",
-      "notes": "Core sense, Persian gloss, part of speech and linked example supplied; full dossier content remains incomplete."
+      "notes": "Distinct senses, Persian translations, inflections, IPA, usage patterns and six new sense-linked examples are present. Full phraseology, collocations, common-error explanations, exercises and independent review remain outstanding."
     },
     "research": {
-      "status": "not_researched",
-      "notes": "No dictionary/corpus evidence; frequency and etymology not asserted."
+      "status": "in_progress",
+      "notes": "Dictionary references consulted for core meanings, pronunciation and usage patterns. Corpus frequency, full regional variation and etymology remain unresearched."
     },
     "publication_readiness": {
       "status": "not_started",
@@ -45,18 +70,18 @@
         "part_of_speech": [
           "verb"
         ],
-        "definition": "A verb expressing the action of زندگی کردن.",
+        "definition": "To have one's home in a particular place.",
         "translations": [
           {
             "language": "fa-IR",
-            "text": "زندگی کردن"
+            "text": "زندگی کردن؛ ساکن بودن"
           }
         ],
         "register": [
           "neutral"
         ],
         "countability": "not_applicable",
-        "transitivity": "unknown",
+        "transitivity": "intransitive",
         "comparability": "not_applicable",
         "educational_priority": "essential",
         "cefr_relevance": [
@@ -65,11 +90,11 @@
         ],
         "example_policy": {
           "target_count": 20,
-          "actual_count": 1,
+          "actual_count": 4,
           "coverage_status": "in_progress",
           "distribution": {
-            "A1": 1,
-            "A2": 0,
+            "A1": 3,
+            "A2": 1,
             "B1": 0,
             "B2": 0,
             "C1": 0,
@@ -80,15 +105,252 @@
           {
             "entity_type": "example",
             "id": "ex-en-live-a1-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-live-deep-01"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-live-deep-02"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-live-deep-03"
+          }
+        ],
+        "source_ids": [
+          "src-cambridge-live-2026",
+          "src-cambridge-live-learner-2026",
+          "src-cambridge-live-up-to-2026"
+        ]
+      },
+      {
+        "sense_id": "sen-live-002",
+        "display_order": 2,
+        "part_of_speech": [
+          "verb"
+        ],
+        "definition": "To be alive, or to remain alive until a particular time or age.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "زنده بودن؛ عمر کردن؛ تا زمانی زنده ماندن"
+          }
+        ],
+        "register": [
+          "neutral"
+        ],
+        "countability": "not_applicable",
+        "transitivity": "intransitive",
+        "comparability": "not_applicable",
+        "educational_priority": "essential",
+        "cefr_relevance": [
+          "B1"
+        ],
+        "example_policy": {
+          "target_count": 20,
+          "actual_count": 1,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 0,
+            "A2": 0,
+            "B1": 1,
+            "B2": 0,
+            "C1": 0,
+            "C2": 0
+          }
+        },
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-live-deep-04"
+          }
+        ],
+        "source_ids": [
+          "src-cambridge-live-2026",
+          "src-cambridge-live-learner-2026",
+          "src-cambridge-live-up-to-2026"
+        ]
+      },
+      {
+        "sense_id": "sen-live-003",
+        "display_order": 3,
+        "part_of_speech": [
+          "verb"
+        ],
+        "definition": "To spend one's life in a particular way or under particular conditions; also to meet a standard or expectation in the phrase live up to.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "زندگی را به شیوه‌ای گذراندن؛ مطابق انتظار بودن"
+          }
+        ],
+        "register": [
+          "neutral"
+        ],
+        "countability": "not_applicable",
+        "transitivity": "intransitive",
+        "comparability": "not_applicable",
+        "educational_priority": "essential",
+        "cefr_relevance": [
+          "B1",
+          "B2"
+        ],
+        "example_policy": {
+          "target_count": 20,
+          "actual_count": 2,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 0,
+            "A2": 0,
+            "B1": 1,
+            "B2": 1,
+            "C1": 0,
+            "C2": 0
+          }
+        },
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-live-deep-05"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-live-deep-06"
+          }
+        ],
+        "source_ids": [
+          "src-cambridge-live-2026",
+          "src-cambridge-live-learner-2026",
+          "src-cambridge-live-up-to-2026"
+        ]
+      }
+    ]
+  },
+  "details": {
+    "word_forms": [
+      {
+        "form": "live",
+        "form_type": "base",
+        "is_irregular": false,
+        "notes": "Regular form."
+      },
+      {
+        "form": "lives",
+        "form_type": "third_person_singular",
+        "is_irregular": false,
+        "notes": "Regular form."
+      },
+      {
+        "form": "lived",
+        "form_type": "past",
+        "is_irregular": false,
+        "notes": "Regular form."
+      },
+      {
+        "form": "lived",
+        "form_type": "past_participle",
+        "is_irregular": false,
+        "notes": "Regular form."
+      },
+      {
+        "form": "living",
+        "form_type": "present_participle",
+        "is_irregular": false,
+        "notes": "Regular form."
+      }
+    ],
+    "pronunciations": [
+      {
+        "notation": "IPA",
+        "value": "/lɪv/",
+        "locale": "en-GB",
+        "accent": "Standard British English; verb",
+        "source_ids": [
+          "src-cambridge-live-2026",
+          "src-cambridge-live-learner-2026",
+          "src-cambridge-live-up-to-2026"
+        ]
+      },
+      {
+        "notation": "IPA",
+        "value": "/lɪv/",
+        "locale": "en-US",
+        "accent": "General American; verb",
+        "source_ids": [
+          "src-cambridge-live-2026",
+          "src-cambridge-live-learner-2026",
+          "src-cambridge-live-up-to-2026"
+        ]
+      }
+    ],
+    "word_behavior_patterns": [
+      {
+        "pattern": "live in/at + place",
+        "explanation": "Use live in for cities, countries and enclosed areas; live at often identifies a specific address or site.",
+        "sense_id": "sen-live-001",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-live-deep-01"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-live-deep-02"
+          }
+        ]
+      },
+      {
+        "pattern": "live near + place/person",
+        "explanation": "Describe a home located close to a place or person.",
+        "sense_id": "sen-live-001",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-live-deep-03"
+          }
+        ]
+      },
+      {
+        "pattern": "live to be + age",
+        "explanation": "Say that someone remains alive until a particular age.",
+        "sense_id": "sen-live-002",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-live-deep-04"
+          }
+        ]
+      },
+      {
+        "pattern": "live on + amount/source",
+        "explanation": "Describe the money or resources someone uses to support life.",
+        "sense_id": "sen-live-003",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-live-deep-05"
+          }
+        ]
+      },
+      {
+        "pattern": "live up to + expectations/standard",
+        "explanation": "Be as good as expected or required.",
+        "sense_id": "sen-live-003",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-live-deep-06"
           }
         ]
       }
     ]
   },
-  "details": {},
   "supplementary": {
     "editorial_notes": [
-      "Initial core entry only; pronunciation, extended senses, collocations and research sources remain to be added."
+      "Cambridge dictionary references consulted. Added 3 distinct senses, US/UK IPA, inflectional forms, usage patterns and six original examples with Persian translations.",
+      "Unresearched sections, corpus frequency, etymology, exhaustive phrasal verbs/collocations, exercises and independent review remain outstanding."
     ]
   },
   "vocabulary_dossier": {
@@ -97,171 +359,335 @@
       {
         "group_id": "identity_spelling",
         "title": "Identity & Spelling",
-        "purpose": "Identity & Spelling",
+        "purpose": "Source-informed draft coverage recorded; independent review and additional depth remain outstanding.",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "in_progress",
+            "explanation": "Initial source-informed coverage recorded; independent review and further depth remain."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "meanings_senses",
         "title": "Meanings & Senses",
-        "purpose": "Meanings & Senses",
+        "purpose": "Source-informed draft coverage recorded; independent review and additional depth remain outstanding.",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "in_progress",
+            "explanation": "Initial source-informed coverage recorded; independent review and further depth remain."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "translations",
         "title": "Translations",
-        "purpose": "Translations",
+        "purpose": "Source-informed draft coverage recorded; independent review and additional depth remain outstanding.",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "in_progress",
+            "explanation": "Initial source-informed coverage recorded; independent review and further depth remain."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "pronunciation",
         "title": "Pronunciation",
-        "purpose": "Pronunciation",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "Source-informed draft coverage recorded; independent review and additional depth remain outstanding.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "in_progress",
+            "explanation": "Initial source-informed coverage recorded; independent review and further depth remain."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "word_forms_inflections",
         "title": "Word Forms & Inflections",
-        "purpose": "Word Forms & Inflections",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "Source-informed draft coverage recorded; independent review and additional depth remain outstanding.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "in_progress",
+            "explanation": "Initial source-informed coverage recorded; independent review and further depth remain."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "grammar_word_patterns",
         "title": "Grammar & Word Patterns",
-        "purpose": "Grammar & Word Patterns",
+        "purpose": "Source-informed draft coverage recorded; independent review and additional depth remain outstanding.",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "in_progress",
+            "explanation": "Initial source-informed coverage recorded; independent review and further depth remain."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "examples_sentence_structure",
         "title": "Examples & Sentence Structure",
-        "purpose": "Examples & Sentence Structure",
+        "purpose": "Source-informed draft coverage recorded; independent review and additional depth remain outstanding.",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "in_progress",
+            "explanation": "Initial source-informed coverage recorded; independent review and further depth remain."
+          }
+        ],
         "content_refs": [
           {
             "entity_type": "example",
             "id": "ex-en-live-a1-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-live-deep-01"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-live-deep-02"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-live-deep-03"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-live-deep-04"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-live-deep-05"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-live-deep-06"
           }
         ]
       },
       {
         "group_id": "expressions_idioms",
         "title": "Expressions & Idioms",
-        "purpose": "Expressions & Idioms",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "Source-informed draft coverage recorded; independent review and additional depth remain outstanding.",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "not_researched",
+            "explanation": "Not yet systematically researched; no completion claim is made."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "phrasal_verbs",
         "title": "Phrasal Verbs",
-        "purpose": "Phrasal Verbs",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "Source-informed draft coverage recorded; independent review and additional depth remain outstanding.",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "not_researched",
+            "explanation": "Not yet systematically researched; no completion claim is made."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "collocations",
         "title": "Collocations",
-        "purpose": "Collocations",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "Source-informed draft coverage recorded; independent review and additional depth remain outstanding.",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "not_researched",
+            "explanation": "Not yet systematically researched; no completion claim is made."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "word_formation_compounds",
         "title": "Word Formation & Compounds",
-        "purpose": "Word Formation & Compounds",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "Source-informed draft coverage recorded; independent review and additional depth remain outstanding.",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "not_researched",
+            "explanation": "Not yet systematically researched; no completion claim is made."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "semantic_relations",
         "title": "Semantic Relations",
-        "purpose": "Semantic Relations",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "Source-informed draft coverage recorded; independent review and additional depth remain outstanding.",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "not_researched",
+            "explanation": "Not yet systematically researched; no completion claim is made."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "homophones_confusables",
         "title": "Homophones & Confusables",
-        "purpose": "Homophones & Confusables",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "Source-informed draft coverage recorded; independent review and additional depth remain outstanding.",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "not_researched",
+            "explanation": "Not yet systematically researched; no completion claim is made."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "usage_register",
         "title": "Usage & Register",
-        "purpose": "Usage & Register",
+        "purpose": "Source-informed draft coverage recorded; independent review and additional depth remain outstanding.",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "in_progress",
+            "explanation": "Initial source-informed coverage recorded; independent review and further depth remain."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "regional_usage",
         "title": "Regional Usage",
-        "purpose": "Regional Usage",
+        "purpose": "Source-informed draft coverage recorded; independent review and additional depth remain outstanding.",
         "status": "not_researched",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "not_researched",
+            "explanation": "Not yet systematically researched; no completion claim is made."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "domain_specific_usage",
         "title": "Domain-Specific Usage",
-        "purpose": "Domain-Specific Usage",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "Source-informed draft coverage recorded; independent review and additional depth remain outstanding.",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "not_researched",
+            "explanation": "Not yet systematically researched; no completion claim is made."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "etymology_history",
-        "title": "Etymology & History",
-        "purpose": "Etymology & History",
+        "title": "Etymology & Historical Usage",
+        "purpose": "Source-informed draft coverage recorded; independent review and additional depth remain outstanding.",
         "status": "not_researched",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "not_researched",
+            "explanation": "Not yet systematically researched; no completion claim is made."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "culture_sensitive_usage",
         "title": "Culture & Sensitive Usage",
-        "purpose": "Culture & Sensitive Usage",
+        "purpose": "Source-informed draft coverage recorded; independent review and additional depth remain outstanding.",
         "status": "not_researched",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "not_researched",
+            "explanation": "Not yet systematically researched; no completion claim is made."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "common_mistakes",
         "title": "Common Mistakes",
-        "purpose": "Common Mistakes",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "Source-informed draft coverage recorded; independent review and additional depth remain outstanding.",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "not_researched",
+            "explanation": "Not yet systematically researched; no completion claim is made."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "learning_support",
         "title": "Learning Support",
-        "purpose": "Learning Support",
-        "status": "in_progress",
-        "subtopics": [],
+        "purpose": "Source-informed draft coverage recorded; independent review and additional depth remain outstanding.",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "not_researched",
+            "explanation": "Not yet systematically researched; no completion claim is made."
+          }
+        ],
         "content_refs": []
       }
     ],
     "overall_notes": [
-      "20-group coverage tracker; sections not researched are not marked complete."
+      "Twenty-group tracker retained. Research gaps remain explicitly visible; this entry is not complete or publication-ready."
     ]
   }
 }
