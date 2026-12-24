@@ -11,7 +11,8 @@
     "idiom": 2,
     "common_expression": 1,
     "phrasal_verb": 1,
-    "collocation": 12
+    "collocation": 12,
+    "common_mistake": 4
   },
   "records": [
     {
@@ -348,6 +349,26 @@
       "entity_type": "collocation",
       "id": "exp-en-car-collocation-0012",
       "path": "expressions/en/exp-en-car-collocation-0012.json"
+    },
+    {
+      "entity_type": "common_mistake",
+      "id": "mist-en-car-0001",
+      "path": "mistakes/en/mist-en-car-0001.json"
+    },
+    {
+      "entity_type": "common_mistake",
+      "id": "mist-en-car-0002",
+      "path": "mistakes/en/mist-en-car-0002.json"
+    },
+    {
+      "entity_type": "common_mistake",
+      "id": "mist-en-car-0003",
+      "path": "mistakes/en/mist-en-car-0003.json"
+    },
+    {
+      "entity_type": "common_mistake",
+      "id": "mist-en-car-0004",
+      "path": "mistakes/en/mist-en-car-0004.json"
     }
   ],
   "notes": [
