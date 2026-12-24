@@ -75,7 +75,9 @@ jobs:
             --input build/staging/simple-extract.jsonl.gz \
             --output build/staging/candidates.jsonl \
             --limit 1000 \
-            --edition simplewiktionary
+            --edition simplewiktionary \
+            --checkpoint build/staging/import.checkpoint.json \
+            --checkpoint-every 250
       - name: Group candidates and prepare Persian translation queue
         run: |
           python tools/prepare_wiktextract_review.py \
