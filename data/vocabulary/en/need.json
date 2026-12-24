@@ -2,10 +2,10 @@
   "id": "voc-en-need-0001",
   "entity_type": "vocabulary_entry",
   "schema_version": "1.0.0",
-  "content_version": 1,
+  "content_version": 2,
   "lifecycle_status": "draft",
   "created_at": "2026-12-24T00:00:00Z",
-  "updated_at": "2026-12-24T00:00:00Z",
+  "updated_at": "2026-12-24T09:00:00Z",
   "language_context": {
     "target_language": "en",
     "supported_explanation_languages": [
@@ -14,20 +14,37 @@
   },
   "provenance": {
     "created_by": "Zabani editorial seed",
-    "sources": [],
+    "sources": [
+      {
+        "source_id": "src-cambridge-need-2026",
+        "source_type": "dictionary",
+        "title": "Cambridge Dictionary: need",
+        "author_or_publisher": "Cambridge University Press",
+        "url": "https://dictionary.cambridge.org/dictionary/english/need",
+        "accessed_at": "2026-12-24T09:00:00Z"
+      },
+      {
+        "source_id": "src-cambridge-need-grammar-2026",
+        "source_type": "grammar_reference",
+        "title": "Cambridge English Grammar Today: need",
+        "author_or_publisher": "Cambridge University Press",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/need",
+        "accessed_at": "2026-12-24T09:00:00Z"
+      }
+    ],
     "review": {
       "review_status": "not_reviewed",
-      "notes": "Original learner-oriented draft; requires dictionary/corpus verification and editorial review."
+      "notes": "Cambridge dictionary and grammar references consulted. Independent editorial review, corpus verification and broader phraseology research remain pending."
     }
   },
   "coverage": {
     "educational": {
       "status": "in_progress",
-      "notes": "Core learner sense, Persian translation and one linked example drafted; additional senses and learning sections remain to be developed."
+      "notes": "Core verb and noun senses, Persian translations, inflections, IPA, grammar patterns and six new sense-linked examples are present. Full phraseology, collocations, common-error explanations, exercises and independent review remain outstanding."
     },
     "research": {
-      "status": "not_researched",
-      "notes": "No external dictionary or corpus evidence attached; frequency is not asserted."
+      "status": "in_progress",
+      "notes": "Dictionary and grammar references consulted for core meanings, pronunciation and patterns. Corpus frequency, full regional variation and etymology remain unresearched."
     },
     "publication_readiness": {
       "status": "not_started",
@@ -45,7 +62,7 @@
         "part_of_speech": [
           "verb"
         ],
-        "definition": "To require something because it is important or necessary.",
+        "definition": "To require something because it is necessary, useful, or important.",
         "translations": [
           {
             "language": "fa-IR",
@@ -56,7 +73,8 @@
           "neutral"
         ],
         "countability": "not_applicable",
-        "transitivity": "unknown",
+        "transitivity": "transitive",
+        "comparability": "not_applicable",
         "educational_priority": "essential",
         "cefr_relevance": [
           "A1",
@@ -64,12 +82,12 @@
         ],
         "example_policy": {
           "target_count": 20,
-          "actual_count": 1,
+          "actual_count": 2,
           "coverage_status": "in_progress",
           "distribution": {
             "A1": 1,
             "A2": 0,
-            "B1": 0,
+            "B1": 1,
             "B2": 0,
             "C1": 0,
             "C2": 0
@@ -78,16 +96,601 @@
         "example_refs": [
           {
             "entity_type": "example",
-            "id": "ex-en-need-a1-0001"
+            "id": "ex-en-need-deep-01"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-need-deep-05"
+          }
+        ],
+        "source_ids": [
+          "src-cambridge-need-2026",
+          "src-cambridge-need-grammar-2026"
+        ]
+      },
+      {
+        "sense_id": "sen-need-002",
+        "display_order": 2,
+        "part_of_speech": [
+          "verb"
+        ],
+        "definition": "To have to do something; to be necessary for someone to take an action.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "لازم بودن؛ باید کاری را انجام دادن"
+          }
+        ],
+        "register": [
+          "neutral"
+        ],
+        "countability": "not_applicable",
+        "transitivity": "intransitive",
+        "comparability": "not_applicable",
+        "educational_priority": "essential",
+        "cefr_relevance": [
+          "A1",
+          "A2",
+          "B1"
+        ],
+        "example_policy": {
+          "target_count": 20,
+          "actual_count": 3,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 1,
+            "A2": 1,
+            "B1": 0,
+            "B2": 1,
+            "C1": 0,
+            "C2": 0
+          }
+        },
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-need-deep-02"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-need-deep-03"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-need-deep-04"
+          }
+        ],
+        "source_ids": [
+          "src-cambridge-need-2026",
+          "src-cambridge-need-grammar-2026"
+        ]
+      },
+      {
+        "sense_id": "sen-need-003",
+        "display_order": 3,
+        "part_of_speech": [
+          "noun"
+        ],
+        "definition": "A condition in which something necessary is lacking, or something that is necessary or strongly desired.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "نیاز؛ ضرورت؛ احتیاج"
+          }
+        ],
+        "register": [
+          "neutral"
+        ],
+        "countability": "countable",
+        "transitivity": "not_applicable",
+        "comparability": "not_applicable",
+        "educational_priority": "essential",
+        "cefr_relevance": [
+          "B2"
+        ],
+        "example_policy": {
+          "target_count": 20,
+          "actual_count": 1,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 0,
+            "A2": 0,
+            "B1": 0,
+            "B2": 1,
+            "C1": 0,
+            "C2": 0
+          }
+        },
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-need-deep-06"
+          }
+        ],
+        "source_ids": [
+          "src-cambridge-need-2026",
+          "src-cambridge-need-grammar-2026"
+        ]
+      }
+    ]
+  },
+  "details": {
+    "word_forms": [
+      {
+        "form": "need",
+        "form_type": "base",
+        "is_irregular": false,
+        "notes": "Regular form."
+      },
+      {
+        "form": "needs",
+        "form_type": "third_person_singular",
+        "is_irregular": false,
+        "notes": "Regular form."
+      },
+      {
+        "form": "needed",
+        "form_type": "past",
+        "is_irregular": false,
+        "notes": "Regular form."
+      },
+      {
+        "form": "needed",
+        "form_type": "past_participle",
+        "is_irregular": false,
+        "notes": "Regular form."
+      },
+      {
+        "form": "needing",
+        "form_type": "present_participle",
+        "is_irregular": false,
+        "notes": "Regular form."
+      },
+      {
+        "form": "need",
+        "form_type": "singular",
+        "is_irregular": false,
+        "notes": "Regular form."
+      },
+      {
+        "form": "needs",
+        "form_type": "plural",
+        "is_irregular": false,
+        "notes": "Regular form."
+      }
+    ],
+    "pronunciations": [
+      {
+        "notation": "IPA",
+        "value": "/niːd/",
+        "locale": "en-GB",
+        "accent": "Standard British English",
+        "source_ids": [
+          "src-cambridge-need-2026",
+          "src-cambridge-need-grammar-2026"
+        ]
+      },
+      {
+        "notation": "IPA",
+        "value": "/niːd/",
+        "locale": "en-US",
+        "accent": "General American",
+        "source_ids": [
+          "src-cambridge-need-2026",
+          "src-cambridge-need-grammar-2026"
+        ]
+      }
+    ],
+    "word_behavior_patterns": [
+      {
+        "pattern": "need + noun",
+        "explanation": "Use a noun phrase for something necessary or required.",
+        "sense_id": "sen-need-001",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-need-deep-01"
+          }
+        ]
+      },
+      {
+        "pattern": "need to + base verb",
+        "explanation": "Use the main verb need with to-infinitive to express necessity.",
+        "sense_id": "sen-need-002",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-need-deep-02"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-need-deep-03"
+          }
+        ]
+      },
+      {
+        "pattern": "need + object + to-infinitive",
+        "explanation": "Express what another person is required or asked to do.",
+        "sense_id": "sen-need-002",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-need-deep-03"
+          }
+        ]
+      },
+      {
+        "pattern": "need + -ing / need + past participle",
+        "explanation": "A passive-like pattern meaning that something requires an action.",
+        "sense_id": "sen-need-001",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-need-deep-05"
+          }
+        ]
+      },
+      {
+        "pattern": "needn't + base verb",
+        "explanation": "The semi-modal needn't expresses absence of obligation; it is not formed with do-support.",
+        "sense_id": "sen-need-002",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-need-deep-04"
+          }
+        ]
+      },
+      {
+        "pattern": "in need of + noun",
+        "explanation": "A common phrase meaning lacking or requiring something.",
+        "sense_id": "sen-need-003",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-need-deep-06"
           }
         ]
       }
     ]
   },
-  "details": {},
   "supplementary": {
     "editorial_notes": [
-      "Initial high-utility vocabulary batch. Translation is sense-specific. No corpus rank is claimed."
+      "Cambridge dictionary and grammar references consulted. Added 3 distinct senses, US/UK IPA, inflectional forms, usage patterns and six original examples with Persian translations.",
+      "Unresearched sections, corpus frequency, etymology, exhaustive phrasal verbs/collocations, exercises and independent review remain outstanding."
+    ]
+  },
+  "vocabulary_dossier": {
+    "dossier_version": "1.0.0",
+    "groups": [
+      {
+        "group_id": "identity_spelling",
+        "title": "Identity & Spelling",
+        "purpose": "Source-informed draft coverage recorded; independent review and additional depth remain outstanding.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "in_progress",
+            "explanation": "Initial source-informed coverage recorded; independent review and further depth remain."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "meanings_senses",
+        "title": "Meanings & Senses",
+        "purpose": "Source-informed draft coverage recorded; independent review and additional depth remain outstanding.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "in_progress",
+            "explanation": "Initial source-informed coverage recorded; independent review and further depth remain."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "translations",
+        "title": "Translations",
+        "purpose": "Source-informed draft coverage recorded; independent review and additional depth remain outstanding.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "in_progress",
+            "explanation": "Initial source-informed coverage recorded; independent review and further depth remain."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "pronunciation",
+        "title": "Pronunciation",
+        "purpose": "Source-informed draft coverage recorded; independent review and additional depth remain outstanding.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "in_progress",
+            "explanation": "Initial source-informed coverage recorded; independent review and further depth remain."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "word_forms_inflections",
+        "title": "Word Forms & Inflections",
+        "purpose": "Source-informed draft coverage recorded; independent review and additional depth remain outstanding.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "in_progress",
+            "explanation": "Initial source-informed coverage recorded; independent review and further depth remain."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "grammar_word_patterns",
+        "title": "Grammar & Word Patterns",
+        "purpose": "Source-informed draft coverage recorded; independent review and additional depth remain outstanding.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "in_progress",
+            "explanation": "Initial source-informed coverage recorded; independent review and further depth remain."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "examples_sentence_structure",
+        "title": "Examples & Sentence Structure",
+        "purpose": "Source-informed draft coverage recorded; independent review and additional depth remain outstanding.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "in_progress",
+            "explanation": "Initial source-informed coverage recorded; independent review and further depth remain."
+          }
+        ],
+        "content_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-need-deep-01"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-need-deep-05"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-need-deep-02"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-need-deep-03"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-need-deep-04"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-need-deep-06"
+          }
+        ]
+      },
+      {
+        "group_id": "expressions_idioms",
+        "title": "Expressions & Idioms",
+        "purpose": "Source-informed draft coverage recorded; independent review and additional depth remain outstanding.",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "not_researched",
+            "explanation": "Not yet systematically researched; no completion claim is made."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "phrasal_verbs",
+        "title": "Phrasal Verbs",
+        "purpose": "Source-informed draft coverage recorded; independent review and additional depth remain outstanding.",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "not_researched",
+            "explanation": "Not yet systematically researched; no completion claim is made."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "collocations",
+        "title": "Collocations",
+        "purpose": "Source-informed draft coverage recorded; independent review and additional depth remain outstanding.",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "not_researched",
+            "explanation": "Not yet systematically researched; no completion claim is made."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "word_formation_compounds",
+        "title": "Word Formation & Compounds",
+        "purpose": "Source-informed draft coverage recorded; independent review and additional depth remain outstanding.",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "not_researched",
+            "explanation": "Not yet systematically researched; no completion claim is made."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "semantic_relations",
+        "title": "Semantic Relations",
+        "purpose": "Source-informed draft coverage recorded; independent review and additional depth remain outstanding.",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "not_researched",
+            "explanation": "Not yet systematically researched; no completion claim is made."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "homophones_confusables",
+        "title": "Homophones & Confusables",
+        "purpose": "Source-informed draft coverage recorded; independent review and additional depth remain outstanding.",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "not_researched",
+            "explanation": "Not yet systematically researched; no completion claim is made."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "usage_register",
+        "title": "Usage & Register",
+        "purpose": "Source-informed draft coverage recorded; independent review and additional depth remain outstanding.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "in_progress",
+            "explanation": "Initial source-informed coverage recorded; independent review and further depth remain."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "regional_usage",
+        "title": "Regional Usage",
+        "purpose": "Source-informed draft coverage recorded; independent review and additional depth remain outstanding.",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "not_researched",
+            "explanation": "Not yet systematically researched; no completion claim is made."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "domain_specific_usage",
+        "title": "Domain-Specific Usage",
+        "purpose": "Source-informed draft coverage recorded; independent review and additional depth remain outstanding.",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "not_researched",
+            "explanation": "Not yet systematically researched; no completion claim is made."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "etymology_history",
+        "title": "Etymology & Historical Usage",
+        "purpose": "Source-informed draft coverage recorded; independent review and additional depth remain outstanding.",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "not_researched",
+            "explanation": "Not yet systematically researched; no completion claim is made."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "culture_sensitive_usage",
+        "title": "Culture & Sensitive Usage",
+        "purpose": "Source-informed draft coverage recorded; independent review and additional depth remain outstanding.",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "not_researched",
+            "explanation": "Not yet systematically researched; no completion claim is made."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "common_mistakes",
+        "title": "Common Mistakes",
+        "purpose": "Source-informed draft coverage recorded; independent review and additional depth remain outstanding.",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "not_researched",
+            "explanation": "Not yet systematically researched; no completion claim is made."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "learning_support",
+        "title": "Learning Support",
+        "purpose": "Source-informed draft coverage recorded; independent review and additional depth remain outstanding.",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "not_researched",
+            "explanation": "Not yet systematically researched; no completion claim is made."
+          }
+        ],
+        "content_refs": []
+      }
+    ],
+    "overall_notes": [
+      "Twenty-group tracker retained. Research gaps remain explicitly visible; this entry is not complete or publication-ready."
     ]
   }
 }
