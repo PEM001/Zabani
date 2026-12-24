@@ -6,8 +6,8 @@
   ],
   "created_at": "2026-12-23T00:00:00Z",
   "record_counts": {
-    "vocabulary_entry": 25,
-    "example": 70,
+    "vocabulary_entry": 100,
+    "example": 145,
     "idiom": 2,
     "common_expression": 1,
     "phrasal_verb": 5,
@@ -625,6 +625,756 @@
       "entity_type": "example",
       "id": "ex-en-good-a1-0001",
       "path": "examples/en/ex-en-good-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-apple-0001",
+      "path": "vocabulary/en/apple.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-apple-a1-0001",
+      "path": "examples/en/ex-en-apple-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-book-0001",
+      "path": "vocabulary/en/book.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-book-a1-0001",
+      "path": "examples/en/ex-en-book-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-room-0001",
+      "path": "vocabulary/en/room.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-room-a1-0001",
+      "path": "examples/en/ex-en-room-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-house-0001",
+      "path": "vocabulary/en/house.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-house-a1-0001",
+      "path": "examples/en/ex-en-house-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-friend-0001",
+      "path": "vocabulary/en/friend.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-friend-a1-0001",
+      "path": "examples/en/ex-en-friend-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-child-0001",
+      "path": "vocabulary/en/child.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-child-a1-0001",
+      "path": "examples/en/ex-en-child-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-man-0001",
+      "path": "vocabulary/en/man.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-man-a1-0001",
+      "path": "examples/en/ex-en-man-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-woman-0001",
+      "path": "vocabulary/en/woman.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-woman-a1-0001",
+      "path": "examples/en/ex-en-woman-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-name-0001",
+      "path": "vocabulary/en/name.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-name-a1-0001",
+      "path": "examples/en/ex-en-name-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-money-0001",
+      "path": "vocabulary/en/money.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-money-a1-0001",
+      "path": "examples/en/ex-en-money-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-city-0001",
+      "path": "vocabulary/en/city.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-city-a1-0001",
+      "path": "examples/en/ex-en-city-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-country-0001",
+      "path": "vocabulary/en/country.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-country-a1-0001",
+      "path": "examples/en/ex-en-country-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-street-0001",
+      "path": "vocabulary/en/street.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-street-a1-0001",
+      "path": "examples/en/ex-en-street-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-bus-0001",
+      "path": "vocabulary/en/bus.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-bus-a1-0001",
+      "path": "examples/en/ex-en-bus-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-train-0001",
+      "path": "vocabulary/en/train.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-train-a1-0001",
+      "path": "examples/en/ex-en-train-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-table-0001",
+      "path": "vocabulary/en/table.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-table-a1-0001",
+      "path": "examples/en/ex-en-table-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-chair-0001",
+      "path": "vocabulary/en/chair.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-chair-a1-0001",
+      "path": "examples/en/ex-en-chair-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-phone-0001",
+      "path": "vocabulary/en/phone.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-phone-a1-0001",
+      "path": "examples/en/ex-en-phone-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-morning-0001",
+      "path": "vocabulary/en/morning.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-morning-a1-0001",
+      "path": "examples/en/ex-en-morning-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-night-0001",
+      "path": "vocabulary/en/night.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-night-a1-0001",
+      "path": "examples/en/ex-en-night-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-week-0001",
+      "path": "vocabulary/en/week.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-week-a1-0001",
+      "path": "examples/en/ex-en-week-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-year-0001",
+      "path": "vocabulary/en/year.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-year-a1-0001",
+      "path": "examples/en/ex-en-year-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-door-0001",
+      "path": "vocabulary/en/door.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-door-a1-0001",
+      "path": "examples/en/ex-en-door-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-window-0001",
+      "path": "vocabulary/en/window.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-window-a1-0001",
+      "path": "examples/en/ex-en-window-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-bread-0001",
+      "path": "vocabulary/en/bread.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-bread-a1-0001",
+      "path": "examples/en/ex-en-bread-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-eat-0001",
+      "path": "vocabulary/en/eat.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-eat-a1-0001",
+      "path": "examples/en/ex-en-eat-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-drink-0001",
+      "path": "vocabulary/en/drink.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-drink-a1-0001",
+      "path": "examples/en/ex-en-drink-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-read-0001",
+      "path": "vocabulary/en/read.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-read-a1-0001",
+      "path": "examples/en/ex-en-read-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-write-0001",
+      "path": "vocabulary/en/write.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-write-a1-0001",
+      "path": "examples/en/ex-en-write-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-speak-0001",
+      "path": "vocabulary/en/speak.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-speak-a1-0001",
+      "path": "examples/en/ex-en-speak-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-listen-0001",
+      "path": "vocabulary/en/listen.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-listen-a1-0001",
+      "path": "examples/en/ex-en-listen-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-learn-0001",
+      "path": "vocabulary/en/learn.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-learn-a1-0001",
+      "path": "examples/en/ex-en-learn-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-study-0001",
+      "path": "vocabulary/en/study.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-study-a1-0001",
+      "path": "examples/en/ex-en-study-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-live-0001",
+      "path": "vocabulary/en/live.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-live-a1-0001",
+      "path": "examples/en/ex-en-live-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-give-0001",
+      "path": "vocabulary/en/give.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-give-a1-0001",
+      "path": "examples/en/ex-en-give-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-help-0001",
+      "path": "vocabulary/en/help.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-help-a1-0001",
+      "path": "examples/en/ex-en-help-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-play-0001",
+      "path": "vocabulary/en/play.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-play-a1-0001",
+      "path": "examples/en/ex-en-play-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-open-0001",
+      "path": "vocabulary/en/open.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-open-a1-0001",
+      "path": "examples/en/ex-en-open-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-close-0001",
+      "path": "vocabulary/en/close.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-close-a1-0001",
+      "path": "examples/en/ex-en-close-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-start-0001",
+      "path": "vocabulary/en/start.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-start-a1-0001",
+      "path": "examples/en/ex-en-start-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-finish-0001",
+      "path": "vocabulary/en/finish.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-finish-a1-0001",
+      "path": "examples/en/ex-en-finish-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-buy-0001",
+      "path": "vocabulary/en/buy.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-buy-a1-0001",
+      "path": "examples/en/ex-en-buy-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-pay-0001",
+      "path": "vocabulary/en/pay.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-pay-a1-0001",
+      "path": "examples/en/ex-en-pay-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-call-0001",
+      "path": "vocabulary/en/call.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-call-a1-0001",
+      "path": "examples/en/ex-en-call-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-ask-0001",
+      "path": "vocabulary/en/ask.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-ask-a1-0001",
+      "path": "examples/en/ex-en-ask-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-answer-0001",
+      "path": "vocabulary/en/answer.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-answer-a1-0001",
+      "path": "examples/en/ex-en-answer-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-wait-0001",
+      "path": "vocabulary/en/wait.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-wait-a1-0001",
+      "path": "examples/en/ex-en-wait-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-walk-0001",
+      "path": "vocabulary/en/walk.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-walk-a1-0001",
+      "path": "examples/en/ex-en-walk-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-run-0001",
+      "path": "vocabulary/en/run.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-run-a1-0001",
+      "path": "examples/en/ex-en-run-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-move-0001",
+      "path": "vocabulary/en/move.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-move-a1-0001",
+      "path": "examples/en/ex-en-move-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-find-0001",
+      "path": "vocabulary/en/find.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-find-a1-0001",
+      "path": "examples/en/ex-en-find-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-use-0001",
+      "path": "vocabulary/en/use.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-use-a1-0001",
+      "path": "examples/en/ex-en-use-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-try-0001",
+      "path": "vocabulary/en/try.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-try-a1-0001",
+      "path": "examples/en/ex-en-try-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-feel-0001",
+      "path": "vocabulary/en/feel.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-feel-a1-0001",
+      "path": "examples/en/ex-en-feel-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-leave-0001",
+      "path": "vocabulary/en/leave.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-leave-a1-0001",
+      "path": "examples/en/ex-en-leave-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-bring-0001",
+      "path": "vocabulary/en/bring.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-bring-a1-0001",
+      "path": "examples/en/ex-en-bring-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-keep-0001",
+      "path": "vocabulary/en/keep.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-keep-a1-0001",
+      "path": "examples/en/ex-en-keep-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-meet-0001",
+      "path": "vocabulary/en/meet.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-meet-a1-0001",
+      "path": "examples/en/ex-en-meet-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-remember-0001",
+      "path": "vocabulary/en/remember.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-remember-a1-0001",
+      "path": "examples/en/ex-en-remember-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-beautiful-0001",
+      "path": "vocabulary/en/beautiful.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-beautiful-a1-0001",
+      "path": "examples/en/ex-en-beautiful-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-big-0001",
+      "path": "vocabulary/en/big.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-big-a1-0001",
+      "path": "examples/en/ex-en-big-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-small-0001",
+      "path": "vocabulary/en/small.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-small-a1-0001",
+      "path": "examples/en/ex-en-small-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-new-0001",
+      "path": "vocabulary/en/new.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-new-a1-0001",
+      "path": "examples/en/ex-en-new-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-old-0001",
+      "path": "vocabulary/en/old.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-old-a1-0001",
+      "path": "examples/en/ex-en-old-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-happy-0001",
+      "path": "vocabulary/en/happy.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-happy-a1-0001",
+      "path": "examples/en/ex-en-happy-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-sad-0001",
+      "path": "vocabulary/en/sad.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-sad-a1-0001",
+      "path": "examples/en/ex-en-sad-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-easy-0001",
+      "path": "vocabulary/en/easy.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-easy-a1-0001",
+      "path": "examples/en/ex-en-easy-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-difficult-0001",
+      "path": "vocabulary/en/difficult.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-difficult-a1-0001",
+      "path": "examples/en/ex-en-difficult-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-important-0001",
+      "path": "vocabulary/en/important.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-important-a1-0001",
+      "path": "examples/en/ex-en-important-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-different-0001",
+      "path": "vocabulary/en/different.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-different-a1-0001",
+      "path": "examples/en/ex-en-different-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-quickly-0001",
+      "path": "vocabulary/en/quickly.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-quickly-a1-0001",
+      "path": "examples/en/ex-en-quickly-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-slowly-0001",
+      "path": "vocabulary/en/slowly.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-slowly-a1-0001",
+      "path": "examples/en/ex-en-slowly-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-always-0001",
+      "path": "vocabulary/en/always.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-always-a1-0001",
+      "path": "examples/en/ex-en-always-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-usually-0001",
+      "path": "vocabulary/en/usually.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-usually-a1-0001",
+      "path": "examples/en/ex-en-usually-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-sometimes-0001",
+      "path": "vocabulary/en/sometimes.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-sometimes-a1-0001",
+      "path": "examples/en/ex-en-sometimes-a1-0001.json"
     }
   ],
   "notes": [
