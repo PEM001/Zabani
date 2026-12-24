@@ -146,3 +146,18 @@ The full-source grouped review artifact can be converted into a sense-level Pers
 Tasks are divided into numbered batches of 1,000. Ordering uses the existing editorial evidence-coverage heuristic plus per-sense context availability; this is explicitly not a corpus-frequency estimate or CEFR ranking. The dedicated workflow downloads the immutable full-source review artifact from run 51537929639 and publishes `zabani-persian-translation-queue`.
 
 Completed export (2026-12-24): 1,262,291 grouped packages produced 1,495,025 sense-specific translation tasks across 1,496 batches. The manifest reports zero filled translations and zero canonical records. Artifact: [queue export run 51541619297](https://github.com/PEM001/Zabani/actions/runs/51541619297), [download queue artifact](https://github.com/PEM001/Zabani/actions/runs/51541619297/artifacts/17750365094), retained until 2027-01-23. The queue is a work allocation and review artifact, not a publishable bilingual dictionary.
+
+
+### Persian translation submission validation
+
+After translators fill a batch, preserve the original `task_id` and submit one JSON object per line. Required fields are `task_id`, `translation`, `translation_status`, and `translator`; use `review_status` and `reviewer` for editorial review. The validator checks task identity, duplicate/unknown submissions, non-empty Persian-script output, obvious placeholders, accidental verbatim source-gloss copies, and approval metadata.
+
+```bash
+python tools/validate_persian_translations.py \\
+  --queue build/translation-queue/persian-translation-tasks.jsonl \\
+  --submissions build/translation-queue/batch-0001-submissions.jsonl \\
+  --output build/translation-queue/batch-0001-validated.jsonl \\
+  --report build/translation-queue/batch-0001-validation.json
+```
+
+The validator is a structural and basic-script check, **not** a semantic translation evaluator. Valid submissions remain review data; even an approved translation cannot enter canonical vocabulary through this tool. Promotion requires a separate editorial and schema-validation process. Invalid rows are reported with task IDs and reasons; the command exits non-zero if any row is invalid.
