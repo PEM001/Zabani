@@ -1,0 +1,66 @@
+{
+  "id": "ex-en-man-a2-0001",
+  "entity_type": "example",
+  "schema_version": "1.0.0",
+  "content_version": 1,
+  "lifecycle_status": "draft",
+  "created_at": "2026-12-24T00:00:00Z",
+  "updated_at": "2026-12-24T00:00:00Z",
+  "language_context": {
+    "target_language": "en",
+    "supported_explanation_languages": [
+      "fa-IR"
+    ]
+  },
+  "provenance": {
+    "created_by": "Zabani editorial team",
+    "sources": [],
+    "review": {
+      "review_status": "not_reviewed",
+      "notes": "Original Zabani example informed by Cambridge lexical research; translation and CEFR assignment require independent review."
+    }
+  },
+  "coverage": {
+    "educational": {
+      "status": "in_progress"
+    },
+    "research": {
+      "status": "not_researched"
+    },
+    "publication_readiness": {
+      "status": "not_started"
+    }
+  },
+  "primary": {
+    "text": "A man from the repair company will call you tomorrow.",
+    "target_language": "en",
+    "translations": [
+      {
+        "language": "fa-IR",
+        "text": "مردی از شرکت تعمیرات فردا با شما تماس می‌گیرد.",
+        "translation_style": "natural"
+      }
+    ],
+    "cefr": "A2",
+    "difficulty": "easy",
+    "register": [
+      "neutral"
+    ],
+    "sense_refs": [
+      {
+        "entry_id": "voc-en-man-0001",
+        "sense_id": "sen-man-002"
+      }
+    ]
+  },
+  "details": {
+    "teaching_notes": [
+      {
+        "language": "fa-IR",
+        "text": "این مثال کاربرد واژه را در بافت طبیعی و با رعایت نکات کاربردشناختی نشان می‌دهد.",
+        "note_type": "usage"
+      }
+    ]
+  },
+  "supplementary": {}
+}

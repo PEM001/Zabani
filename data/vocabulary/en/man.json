@@ -2,7 +2,7 @@
   "id": "voc-en-man-0001",
   "entity_type": "vocabulary_entry",
   "schema_version": "1.0.0",
-  "content_version": 1,
+  "content_version": 2,
   "lifecycle_status": "draft",
   "created_at": "2026-12-24T00:00:00Z",
   "updated_at": "2026-12-24T00:00:00Z",
@@ -13,25 +13,44 @@
     ]
   },
   "provenance": {
-    "created_by": "Zabani editorial seed",
-    "sources": [],
+    "created_by": "Zabani editorial team",
+    "sources": [
+      {
+        "source_id": "cambridge-man-dictionary",
+        "source_type": "dictionary",
+        "title": "MAN | English meaning - Cambridge Dictionary",
+        "author_or_publisher": "Cambridge University Press & Assessment",
+        "url": "https://dictionary.cambridge.org/dictionary/english/man",
+        "accessed_at": "2026-12-24T00:00:00Z",
+        "notes": "Consulted for adult male, employee, informal address, chess piece, historical generic-human use and verb meaning staff/operate. The latter two are marked for careful register review."
+      },
+      {
+        "source_id": "cambridge-nouns-form",
+        "source_type": "grammar_reference",
+        "title": "Nouns: form - English Grammar Today",
+        "author_or_publisher": "Cambridge University Press & Assessment",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/nouns-form",
+        "accessed_at": "2026-12-24T00:00:00Z",
+        "notes": "Consulted for irregular plural man/men."
+      }
+    ],
     "review": {
       "review_status": "not_reviewed",
-      "notes": "Draft seed; linguistic and reference verification required."
+      "notes": "Cambridge Dictionary consulted. Register-sensitive senses and translations require independent review; no unsupported frequency claims are made."
     }
   },
   "coverage": {
     "educational": {
       "status": "in_progress",
-      "notes": "Core sense, Persian gloss, part of speech and linked example supplied; full dossier content remains incomplete."
+      "notes": "Four senses across noun and verb, irregular plural, pronunciation, patterns and four translated examples drafted; more learner support remains."
     },
     "research": {
-      "status": "not_researched",
-      "notes": "No dictionary/corpus evidence; frequency and etymology not asserted."
+      "status": "in_progress",
+      "notes": "Cambridge sources consulted; corpus, etymology and phraseology remain."
     },
     "publication_readiness": {
       "status": "not_started",
-      "notes": "Not reviewed or approved."
+      "notes": "Not approved for publication."
     }
   },
   "primary": {
@@ -45,7 +64,7 @@
         "part_of_speech": [
           "noun"
         ],
-        "definition": "A common noun referring to مرد.",
+        "definition": "An adult human who is male; the word may describe a person's gender identity.",
         "translations": [
           {
             "language": "fa-IR",
@@ -65,10 +84,10 @@
         ],
         "example_policy": {
           "target_count": 20,
-          "actual_count": 1,
+          "actual_count": 2,
           "coverage_status": "in_progress",
           "distribution": {
-            "A1": 1,
+            "A1": 2,
             "A2": 0,
             "B1": 0,
             "B2": 0,
@@ -80,15 +99,241 @@
           {
             "entity_type": "example",
             "id": "ex-en-man-a1-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-man-a1-0002"
+          }
+        ],
+        "notes": [
+          "The plural is irregular: men, pronounced /men/.",
+          "Use the person's stated identity and preferred terms; man does not mean every human being in contemporary neutral usage."
+        ]
+      },
+      {
+        "sense_id": "sen-man-002",
+        "display_order": 2,
+        "part_of_speech": [
+          "noun"
+        ],
+        "definition": "A male worker, employee, or person assigned to a particular job or role.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "کارمند یا نیروی مرد؛ فردِ مسئولِ یک کار"
+          }
+        ],
+        "register": [
+          "neutral"
+        ],
+        "countability": "countable",
+        "transitivity": "not_applicable",
+        "educational_priority": "medium",
+        "cefr_relevance": [
+          "A2",
+          "B1"
+        ],
+        "example_policy": {
+          "target_count": 6,
+          "actual_count": 1,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 0,
+            "A2": 1,
+            "B1": 0,
+            "B2": 0,
+            "C1": 0,
+            "C2": 0
+          }
+        },
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-man-a2-0001"
+          }
+        ],
+        "notes": [
+          "Some occupational uses are dated or gendered; prefer worker, staff member, technician or operator when gender is irrelevant."
+        ]
+      },
+      {
+        "sense_id": "sen-man-003",
+        "display_order": 3,
+        "part_of_speech": [
+          "noun"
+        ],
+        "definition": "A playing piece used in some board games, such as chess or draughts.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "مهرهٔ بازی، مانند مهرهٔ شطرنج"
+          }
+        ],
+        "register": [
+          "neutral"
+        ],
+        "countability": "countable",
+        "transitivity": "not_applicable",
+        "educational_priority": "low",
+        "cefr_relevance": [
+          "B1"
+        ],
+        "example_policy": {
+          "target_count": 3,
+          "actual_count": 0,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 0,
+            "A2": 0,
+            "B1": 0,
+            "B2": 0,
+            "C1": 0,
+            "C2": 0
+          }
+        },
+        "example_refs": [],
+        "notes": [
+          "A specialist game-related sense; the particular piece is often named more specifically (king, pawn, etc.)."
+        ]
+      },
+      {
+        "sense_id": "sen-man-004",
+        "display_order": 4,
+        "part_of_speech": [
+          "verb"
+        ],
+        "definition": "To provide people to operate or staff a machine, vehicle, service, or place.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "نیرو گماردن؛ مسئولِ بهره‌برداری یا ادارهٔ چیزی بودن"
+          }
+        ],
+        "register": [
+          "neutral"
+        ],
+        "countability": "not_applicable",
+        "transitivity": "transitive",
+        "educational_priority": "medium",
+        "cefr_relevance": [
+          "B1",
+          "B2"
+        ],
+        "example_policy": {
+          "target_count": 5,
+          "actual_count": 1,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 0,
+            "A2": 0,
+            "B1": 1,
+            "B2": 0,
+            "C1": 0,
+            "C2": 0
+          }
+        },
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-man-b1-0001"
+          }
+        ],
+        "notes": [
+          "The verb is transitive; man a desk/station/ship. In many contexts staff or operate is a more inclusive alternative."
+        ]
+      }
+    ]
+  },
+  "details": {
+    "word_forms": [
+      {
+        "form": "man",
+        "form_type": "singular",
+        "is_irregular": false
+      },
+      {
+        "form": "men",
+        "form_type": "plural",
+        "is_irregular": true,
+        "notes": "Irregular plural."
+      },
+      {
+        "form": "man's",
+        "form_type": "possessive",
+        "is_irregular": false
+      },
+      {
+        "form": "men's",
+        "form_type": "other",
+        "is_irregular": true,
+        "notes": "Plural possessive."
+      },
+      {
+        "form": "mans",
+        "form_type": "third_person_singular",
+        "is_irregular": false,
+        "notes": "Verb."
+      },
+      {
+        "form": "manned",
+        "form_type": "past",
+        "is_irregular": false
+      },
+      {
+        "form": "manned",
+        "form_type": "past_participle",
+        "is_irregular": false
+      },
+      {
+        "form": "manning",
+        "form_type": "present_participle",
+        "is_irregular": false
+      }
+    ],
+    "pronunciations": [
+      {
+        "notation": "IPA",
+        "value": "/mæn/",
+        "locale": "en-GB",
+        "accent": "Standard British English"
+      },
+      {
+        "notation": "IPA",
+        "value": "/mæn/",
+        "locale": "en-US",
+        "accent": "General American"
+      }
+    ],
+    "word_behavior_patterns": [
+      {
+        "pattern": "a man / two men",
+        "explanation": "The noun has an irregular plural form.",
+        "sense_id": "sen-man-001",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-man-a1-0002"
+          }
+        ]
+      },
+      {
+        "pattern": "man + equipment/service",
+        "explanation": "The verb takes a direct object naming the equipment or service being operated.",
+        "sense_id": "sen-man-004",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-man-b1-0001"
           }
         ]
       }
     ]
   },
-  "details": {},
   "supplementary": {
     "editorial_notes": [
-      "Initial core entry only; add verified pronunciations, extended senses, collocations, usage notes and research sources before publication."
+      "In general inclusive statements, prefer people, humanity or humankind rather than man; the generic use can be perceived as sexist or outdated.",
+      "When gender is not relevant to a job, use worker, staff member, operator or another precise role noun.",
+      "Man is not interchangeable with male in all grammatical contexts; use respectful, context-appropriate language."
     ]
   },
   "vocabulary_dossier": {
@@ -97,172 +342,324 @@
       {
         "group_id": "identity_spelling",
         "title": "Identity & Spelling",
-        "purpose": "Headword identity and spelling",
+        "purpose": "Headword and irregular plural man/men verified.",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Headword and irregular plural man/men verified."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "meanings_senses",
         "title": "Meanings & Senses",
-        "purpose": "Core sense; further senses pending",
+        "purpose": "Adult male person, male worker, game piece and transitive staffing verb distinguished.",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Adult male person, male worker, game piece and transitive staffing verb distinguished."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "translations",
         "title": "Translations",
-        "purpose": "Persian translation",
+        "purpose": "Persian glosses supplied per sense; context and register review remains.",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Persian glosses supplied per sense; context and register review remains."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "pronunciation",
         "title": "Pronunciation",
-        "purpose": "Verified IPA and audio",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "IPA /mæn/ recorded for UK and US.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "IPA /mæn/ recorded for UK and US."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "word_forms_inflections",
         "title": "Word Forms & Inflections",
-        "purpose": "Inflectional forms",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "Irregular noun plural and regular verb forms recorded.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Irregular noun plural and regular verb forms recorded."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "grammar_word_patterns",
         "title": "Grammar & Word Patterns",
-        "purpose": "Part of speech and basic grammar",
+        "purpose": "a man/two men and man + equipment/service patterns documented.",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "a man/two men and man + equipment/service patterns documented."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "examples_sentence_structure",
         "title": "Examples & Sentence Structure",
-        "purpose": "One translated linked example",
+        "purpose": "Four translated examples linked; game-piece example remains to be written.",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Four translated examples linked; game-piece example remains to be written."
+          }
+        ],
         "content_refs": [
           {
             "entity_type": "example",
             "id": "ex-en-man-a1-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-man-a1-0002"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-man-a2-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-man-b1-0001"
           }
         ]
       },
       {
         "group_id": "expressions_idioms",
         "title": "Expressions & Idioms",
-        "purpose": "Idioms and fixed expressions",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "Man's best friend and the man in the street identified; dedicated review remains.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Man's best friend and the man in the street identified; dedicated review remains."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "phrasal_verbs",
         "title": "Phrasal Verbs",
-        "purpose": "Related phrasal verbs",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "Man up exists but is informal and register-sensitive; separate entity and guidance remain.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Man up exists but is informal and register-sensitive; separate entity and guidance remain."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "collocations",
         "title": "Collocations",
-        "purpose": "Common combinations",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "young man, adult man and man-made identified; separate records remain.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "young man, adult man and man-made identified; separate records remain."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "word_formation_compounds",
         "title": "Word Formation & Compounds",
-        "purpose": "Derivation and compounds",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "manned, unmanned and -man compounds require inclusive-language review.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "manned, unmanned and -man compounds require inclusive-language review."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "semantic_relations",
         "title": "Semantic Relations",
-        "purpose": "Synonyms and semantic relations",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "male, person, adult, woman and human being contrasted.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "male, person, adult, woman and human being contrasted."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "homophones_confusables",
         "title": "Homophones & Confusables",
-        "purpose": "Confusable words",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "No high-priority homophone review completed.",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "not_researched",
+            "explanation": "No high-priority homophone review completed."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "usage_register",
         "title": "Usage & Register",
-        "purpose": "Basic neutral register",
+        "purpose": "Generic human use and occupational terms require caution; modern alternatives noted.",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Generic human use and occupational terms require caution; modern alternatives noted."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "regional_usage",
         "title": "Regional Usage",
-        "purpose": "Regional variation",
-        "status": "not_researched",
-        "subtopics": [],
+        "purpose": "No major UK/US core sense contrast asserted.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "No major UK/US core sense contrast asserted."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "domain_specific_usage",
         "title": "Domain-Specific Usage",
-        "purpose": "Specialist use",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "Chess and staffing senses identified; specialist contexts remain.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Chess and staffing senses identified; specialist contexts remain."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "etymology_history",
         "title": "Etymology & History",
-        "purpose": "Verified origin and history",
+        "purpose": "Not researched.",
         "status": "not_researched",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "not_researched",
+            "explanation": "Not researched."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "culture_sensitive_usage",
         "title": "Culture & Sensitive Usage",
-        "purpose": "Cultural context",
-        "status": "not_researched",
-        "subtopics": [],
+        "purpose": "Gender-inclusive usage and respectful self-identification require careful review.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Gender-inclusive usage and respectful self-identification require careful review."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "common_mistakes",
         "title": "Common Mistakes",
-        "purpose": "Learner errors",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "Irregular men and inclusive alternatives flagged.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Irregular men and inclusive alternatives flagged."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "learning_support",
         "title": "Learning Support",
-        "purpose": "Learning support",
+        "purpose": "Persian senses, forms and examples drafted; exercises/audio remain.",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Persian senses, forms and examples drafted; exercises/audio remain."
+          }
+        ],
         "content_refs": []
       }
     ],
     "overall_notes": [
-      "20-group coverage tracker initialized; not all groups are populated.",
-      "Research and publication status remain open; no missing information is fabricated."
+      "Source-informed man draft; not complete or approved for publication.",
+      "Cambridge Dictionary consulted; corpus frequency, full phraseology, etymology and independent editorial review remain outstanding."
     ]
   }
 }
