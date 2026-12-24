@@ -1,0 +1,77 @@
+{
+  "registry_version": "1.0.0",
+  "generated_at": "2026-12-24T00:00:00Z",
+  "normalization": "Unicode NFKC + casefold + whitespace normalization",
+  "entries": [
+    {
+      "entry_id": "voc-en-break-0001",
+      "headword": "break",
+      "normalized_headword": "break",
+      "language_code": "en",
+      "entry_kind": "lexeme",
+      "lexical_identity_key": "default",
+      "duplicate_key": "en:break:default",
+      "lifecycle_status": "draft",
+      "production_status": "draft",
+      "priority_tier": "unassigned",
+      "content_path": "data/vocabulary/en/break.json",
+      "sense_count": 4
+    },
+    {
+      "entry_id": "voc-en-car-0001",
+      "headword": "car",
+      "normalized_headword": "car",
+      "language_code": "en",
+      "entry_kind": "lexeme",
+      "lexical_identity_key": "default",
+      "duplicate_key": "en:car:default",
+      "lifecycle_status": "draft",
+      "production_status": "draft",
+      "priority_tier": "unassigned",
+      "content_path": "data/vocabulary/en/car.json",
+      "sense_count": 3
+    },
+    {
+      "entry_id": "voc-en-go-0001",
+      "headword": "go",
+      "normalized_headword": "go",
+      "language_code": "en",
+      "entry_kind": "lexeme",
+      "lexical_identity_key": "default",
+      "duplicate_key": "en:go:default",
+      "lifecycle_status": "draft",
+      "production_status": "draft",
+      "priority_tier": "unassigned",
+      "content_path": "data/vocabulary/en/go.json",
+      "sense_count": 5
+    },
+    {
+      "entry_id": "voc-en-information-0001",
+      "headword": "information",
+      "normalized_headword": "information",
+      "language_code": "en",
+      "entry_kind": "lexeme",
+      "lexical_identity_key": "default",
+      "duplicate_key": "en:information:default",
+      "lifecycle_status": "draft",
+      "production_status": "draft",
+      "priority_tier": "unassigned",
+      "content_path": "data/vocabulary/en/information.json",
+      "sense_count": 1
+    },
+    {
+      "entry_id": "voc-en-leg-0001",
+      "headword": "leg",
+      "normalized_headword": "leg",
+      "language_code": "en",
+      "entry_kind": "lexeme",
+      "lexical_identity_key": "default",
+      "duplicate_key": "en:leg:default",
+      "lifecycle_status": "draft",
+      "production_status": "draft",
+      "priority_tier": "unassigned",
+      "content_path": "data/vocabulary/en/leg.json",
+      "sense_count": 3
+    }
+  ]
+}
