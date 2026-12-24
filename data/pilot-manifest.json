@@ -7,7 +7,7 @@
   "created_at": "2026-12-23T00:00:00Z",
   "record_counts": {
     "vocabulary_entry": 100,
-    "example": 289,
+    "example": 297,
     "idiom": 2,
     "common_expression": 1,
     "phrasal_verb": 5,
@@ -2119,6 +2119,46 @@
     {
       "path": "examples/en/ex-en-beautiful-b1-0002.json",
       "id": "ex-en-beautiful-b1-0002",
+      "entity_type": "example"
+    },
+    {
+      "path": "examples/en/ex-en-big-a1-0002.json",
+      "id": "ex-en-big-a1-0002",
+      "entity_type": "example"
+    },
+    {
+      "path": "examples/en/ex-en-big-a1-0003.json",
+      "id": "ex-en-big-a1-0003",
+      "entity_type": "example"
+    },
+    {
+      "path": "examples/en/ex-en-big-a2-0001.json",
+      "id": "ex-en-big-a2-0001",
+      "entity_type": "example"
+    },
+    {
+      "path": "examples/en/ex-en-big-b1-0001.json",
+      "id": "ex-en-big-b1-0001",
+      "entity_type": "example"
+    },
+    {
+      "path": "examples/en/ex-en-big-a2-0002.json",
+      "id": "ex-en-big-a2-0002",
+      "entity_type": "example"
+    },
+    {
+      "path": "examples/en/ex-en-big-b1-0002.json",
+      "id": "ex-en-big-b1-0002",
+      "entity_type": "example"
+    },
+    {
+      "path": "examples/en/ex-en-big-b1-0003.json",
+      "id": "ex-en-big-b1-0003",
+      "entity_type": "example"
+    },
+    {
+      "path": "examples/en/ex-en-big-b2-0001.json",
+      "id": "ex-en-big-b2-0001",
       "entity_type": "example"
     }
   ],

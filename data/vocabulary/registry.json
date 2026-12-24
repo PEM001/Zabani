@@ -115,11 +115,11 @@
       "production_status": "draft",
       "priority_tier": "unassigned",
       "content_path": "data/vocabulary/en/big.json",
-      "sense_count": 1,
-      "word_form_count": 0,
+      "sense_count": 4,
+      "word_form_count": 3,
       "coverage_status": {
         "educational": "in_progress",
-        "research": "not_researched",
+        "research": "in_progress",
         "publication_readiness": "not_started"
       }
     },
