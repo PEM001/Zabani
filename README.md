@@ -20,12 +20,16 @@ A structured, multilingual language-learning content platform.
 - `media-manifests/` — metadata and references for media assets (binary media is stored separately).
 - `taxonomy/` — controlled vocabularies such as parts of speech, CEFR levels, and relation types.
 - `docs/` — architecture, editorial policy, workflows, and contributor guidance.
-- `tools/` — validation/build tooling (to be added after the contracts are stable).
+- `tools/` — validation, vocabulary ingestion, indexing and audit tooling.
 - `dist/` — generated delivery artifacts; do not hand-edit.
 
 ## Current status
 
 This repository is in its foundation phase. The initial schemas and sample records are being established and tested before bulk content production begins.
+
+## Vocabulary production
+
+The source-backed staging importer is documented in [`docs/VOCABULARY_INGESTION.md`](docs/VOCABULARY_INGESTION.md). It creates reviewable draft batches without modifying canonical datasets or fabricating missing lexical facts.
 
 ## Content contribution
 

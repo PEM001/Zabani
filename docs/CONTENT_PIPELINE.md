@@ -64,3 +64,10 @@ A release must have:
 - no unresolved blocking editorial issues;
 - valid media checksums and file references;
 - a generated release manifest and changelog.
+
+
+## Scalable vocabulary ingestion
+
+Use `tools/ingest_vocabulary.py` to stage source-backed lexical rows in batches. The importer enforces a strict TSV contract, stable lexical identity, duplicate checks and source attribution. It creates draft seed records with all dossier gaps explicitly marked `not_researched`.
+
+Staging success is not content approval. Imports must be enriched, schema-validated, referentially checked and editorially reviewed before a separate promotion step can add them to canonical datasets. The importer intentionally does not generate unsupported pronunciation, examples, frequency, etymology or regional claims.
