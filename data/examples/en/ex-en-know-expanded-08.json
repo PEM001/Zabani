@@ -1,0 +1,79 @@
+{
+  "id": "ex-en-know-expanded-08",
+  "entity_type": "example",
+  "schema_version": "1.0.0",
+  "content_version": 1,
+  "lifecycle_status": "draft",
+  "created_at": "2026-12-24T13:30:00Z",
+  "updated_at": "2026-12-24T13:30:00Z",
+  "language_context": {
+    "target_language": "en",
+    "supported_explanation_languages": [
+      "fa-IR"
+    ]
+  },
+  "provenance": {
+    "created_by": "Zabani editorial",
+    "sources": [
+      {
+        "source_id": "src-cambridge-know-2026",
+        "source_type": "dictionary",
+        "title": "Cambridge Dictionary: know",
+        "author_or_publisher": "Cambridge University Press",
+        "url": "https://dictionary.cambridge.org/dictionary/english/know",
+        "accessed_at": "2026-12-24T13:30:00Z"
+      },
+      {
+        "source_id": "src-cambridge-know-grammar-2026",
+        "source_type": "dictionary",
+        "title": "Cambridge Grammar: know",
+        "author_or_publisher": "Cambridge University Press",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/know",
+        "accessed_at": "2026-12-24T13:30:00Z"
+      }
+    ],
+    "review": {
+      "review_status": "not_reviewed",
+      "notes": "Original Zabani example informed by cited lexical and grammar references; editorial review pending."
+    }
+  },
+  "coverage": {
+    "educational": {
+      "status": "in_progress"
+    },
+    "research": {
+      "status": "in_progress"
+    },
+    "publication_readiness": {
+      "status": "not_started"
+    }
+  },
+  "primary": {
+    "text": "She knows how to repair the older model herself.",
+    "target_language": "en",
+    "translations": [
+      {
+        "language": "fa-IR",
+        "text": "او بلد است مدل قدیمی‌تر را خودش تعمیر کند.",
+        "translation_style": "natural"
+      }
+    ],
+    "cefr": "B2",
+    "difficulty": "challenging",
+    "register": [
+      "neutral"
+    ],
+    "sense_refs": [
+      {
+        "entry_id": "voc-en-know-0001",
+        "sense_id": "sen-know-004"
+      }
+    ],
+    "source_ids": [
+      "src-cambridge-know-2026",
+      "src-cambridge-know-grammar-2026"
+    ]
+  },
+  "details": {},
+  "supplementary": {}
+}
