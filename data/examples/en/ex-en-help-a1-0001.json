@@ -32,13 +32,13 @@
     }
   },
   "primary": {
-    "text": "I help every day.",
+    "text": "I help my parents at home.",
     "target_language": "en",
     "translations": [
       {
         "language": "fa-IR",
-        "text": "من هر روز کمک کردن.",
-        "translation_style": "learner_friendly"
+        "text": "من در خانه به پدر و مادرم کمک می‌کنم.",
+        "translation_style": "natural"
       }
     ],
     "cefr": "A1",
