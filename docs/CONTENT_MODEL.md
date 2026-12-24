@@ -58,3 +58,28 @@ Books, stories, articles, podcasts, films and transcripts are separate content e
 ## Exercises and learning paths
 
 Exercise templates define question type and configuration; individual questions, answer choices, feedback and attempts are separate records. Learning programs, paths, versions, lessons and lesson sections are independently addressable. User attempts/progress are private learner data, never part of public content JSON.
+
+## Vocabulary registry and generated statistics
+
+Every canonical vocabulary entry is indexed in `data/vocabulary/registry.json`.
+The registry is generated from vocabulary-entry files and records the immutable entry
+ID, headword, normalized headword, language, lexical identity discriminator,
+content path, lifecycle/production state, priority tier, sense count and coverage
+statuses. It is an index, not a second source of lexical content.
+
+Normalization uses Unicode NFKC, case-folding and collapsed whitespace. The
+duplicate identity is `language_code + normalized_headword + lexical_identity_key`.
+Ordinary entries use the default identity. A separate identity key is permitted
+only for a genuinely independent homograph and must be editorially justified;
+polysemous senses remain inside one entry. Inflected forms such as `cars` are
+forms of `car`, not additional vocabulary entries.
+
+`data/vocabulary/statistics.json` is generated from canonical content records.
+It reports entry, sense, word-form and entity counts, example CEFR distribution,
+language/status/priority breakdowns and coverage status. Counts are descriptive
+and never imply research verification or publication readiness.
+
+Run `python tools/build_vocabulary_index.py` to regenerate both files, or
+`python tools/build_vocabulary_index.py --check` to verify that committed
+indexes match the source records. CI runs the check and fails on duplicate
+lexical identities or stale generated files.
