@@ -41,10 +41,14 @@ class TranslationWorkerTests(unittest.TestCase):
             q.write_text(json.dumps(self.task()) + "\n", encoding="utf-8")
             env = os.environ.pop("OPENAI_API_KEY", None)
             try:
-                with patch.dict(os.environ, {}, clear=True):
+                with patch.dict(os.environ, {}, clear=True), patch.object(
+                    __import__("sys"), "argv",
+                    ["worker", "--queue", str(q), "--output", str(root / "out.jsonl")]
+                ):
                     with self.assertRaises(SystemExit) as exc:
                         module.main()
                     self.assertEqual(exc.exception.code, 2)
+                    self.assertFalse((root / "out.jsonl").exists())
             finally:
                 if env is not None:
                     os.environ["OPENAI_API_KEY"] = env
