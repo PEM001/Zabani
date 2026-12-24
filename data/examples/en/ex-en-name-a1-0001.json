@@ -32,13 +32,13 @@
     }
   },
   "primary": {
-    "text": "I have a name.",
+    "text": "My name is Sara.",
     "target_language": "en",
     "translations": [
       {
         "language": "fa-IR",
-        "text": "من یک نام دارم.",
-        "translation_style": "learner_friendly"
+        "text": "اسم من سارا است.",
+        "translation_style": "natural"
       }
     ],
     "cefr": "A1",
