@@ -451,34 +451,13 @@
             "explanation": "A first pass exists; dedicated expansion and editorial review remain."
           }
         ],
-        "content_refs": [
-          {
-            "entity_type": "vocabulary_entry_sense",
-            "id": "sen-get-001",
-            "content_version": 2
-          },
-          {
-            "entity_type": "vocabulary_entry_sense",
-            "id": "sen-get-002",
-            "content_version": 2
-          },
-          {
-            "entity_type": "vocabulary_entry_sense",
-            "id": "sen-get-003",
-            "content_version": 2
-          },
-          {
-            "entity_type": "vocabulary_entry_sense",
-            "id": "sen-get-004",
-            "content_version": 2
-          },
-          {
-            "entity_type": "vocabulary_entry_sense",
-            "id": "sen-get-005",
-            "content_version": 2
-          }
-        ],
-        "explanation": "Initial source-informed pass only; this section is not complete."
+        "content_refs": [],
+        "explanation": "Initial source-informed pass only; this section is not complete.",
+        "source_ids": [
+          "src-cambridge-get-2026",
+          "src-cambridge-get-grammar-2026",
+          "src-cambridge-get-forms-2026"
+        ]
       },
       {
         "group_id": "translations",
@@ -510,7 +489,15 @@
           }
         ],
         "content_refs": [],
-        "explanation": "Initial source-informed pass only; this section is not complete."
+        "explanation": "Initial source-informed pass only; this section is not complete.",
+        "source_ids": [
+          "src-cambridge-get-2026",
+          "src-cambridge-get-grammar-2026",
+          "src-cambridge-get-forms-2026",
+          "src-cambridge-get-2026",
+          "src-cambridge-get-grammar-2026",
+          "src-cambridge-get-forms-2026"
+        ]
       },
       {
         "group_id": "word_forms_inflections",
@@ -541,29 +528,13 @@
             "explanation": "A first pass exists; dedicated expansion and editorial review remain."
           }
         ],
-        "content_refs": [
-          {
-            "entity_type": "grammar_pattern",
-            "id": "get-pattern-1",
-            "content_version": 1
-          },
-          {
-            "entity_type": "grammar_pattern",
-            "id": "get-pattern-2",
-            "content_version": 1
-          },
-          {
-            "entity_type": "grammar_pattern",
-            "id": "get-pattern-3",
-            "content_version": 1
-          },
-          {
-            "entity_type": "grammar_pattern",
-            "id": "get-pattern-4",
-            "content_version": 1
-          }
-        ],
-        "explanation": "Initial source-informed pass only; this section is not complete."
+        "content_refs": [],
+        "explanation": "Initial source-informed pass only; this section is not complete.",
+        "source_ids": [
+          "src-cambridge-get-2026",
+          "src-cambridge-get-grammar-2026",
+          "src-cambridge-get-forms-2026"
+        ]
       },
       {
         "group_id": "examples_sentence_structure",
@@ -579,6 +550,11 @@
           }
         ],
         "content_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-get-a1-0001",
+            "content_version": 1
+          },
           {
             "entity_type": "example",
             "id": "ex-en-get-expanded-01",
