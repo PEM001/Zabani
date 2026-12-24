@@ -242,10 +242,10 @@ def main() -> int:
                 cursor = db.execute("""SELECT payload FROM packages
                     ORDER BY score DESC, normalized ASC, pos ASC, candidate_id ASC""")
                 for (payload,) in cursor:
-                    handle.write(payload + "\\n")
+                    handle.write(payload + "\n")
             with summary.open("x", encoding="utf-8") as handle:
                 json.dump(totals, handle, ensure_ascii=False, indent=2)
-                handle.write("\\n")
+                handle.write("\n")
         print(json.dumps(totals, ensure_ascii=False))
         return 0
     except Exception:
