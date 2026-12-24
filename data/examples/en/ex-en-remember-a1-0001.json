@@ -32,13 +32,13 @@
     }
   },
   "primary": {
-    "text": "I remember every day.",
+    "text": "Remember to lock the door.",
     "target_language": "en",
     "translations": [
       {
         "language": "fa-IR",
-        "text": "من هر روز به یاد آوردن.",
-        "translation_style": "learner_friendly"
+        "text": "یادت باشد در را قفل کنی.",
+        "translation_style": "natural"
       }
     ],
     "cefr": "A1",
