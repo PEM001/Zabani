@@ -234,6 +234,9 @@
         }
       },
       "additionalProperties": false
+    },
+    "vocabulary_dossier": {
+      "$ref": "vocabulary-dossier.schema.json"
     }
   },
   "$defs": {
