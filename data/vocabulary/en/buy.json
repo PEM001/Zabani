@@ -2,7 +2,7 @@
   "id": "voc-en-buy-0001",
   "entity_type": "vocabulary_entry",
   "schema_version": "1.0.0",
-  "content_version": 1,
+  "content_version": 2,
   "lifecycle_status": "draft",
   "created_at": "2026-12-24T00:00:00Z",
   "updated_at": "2026-12-24T00:00:00Z",
@@ -13,25 +13,44 @@
     ]
   },
   "provenance": {
-    "created_by": "Zabani editorial seed",
-    "sources": [],
+    "created_by": "Zabani editorial team",
+    "sources": [
+      {
+        "source_id": "cambridge-buy-dictionary",
+        "source_type": "dictionary",
+        "title": "BUY | English meaning - Cambridge Dictionary",
+        "author_or_publisher": "Cambridge University Press & Assessment",
+        "url": "https://dictionary.cambridge.org/dictionary/english/buy",
+        "accessed_at": "2026-12-24T00:00:00Z",
+        "notes": "Consulted for purchase, payment to influence, informal US believe sense, noun buy and phrasal-verb families."
+      },
+      {
+        "source_id": "cambridge-buy-learner",
+        "source_type": "dictionary",
+        "title": "BUY | definition in the Cambridge Learner's Dictionary",
+        "author_or_publisher": "Cambridge University Press & Assessment",
+        "url": "https://dictionary.cambridge.org/us/dictionary/learner-english/buy",
+        "accessed_at": "2026-12-24T00:00:00Z",
+        "notes": "Consulted for A1 purchase sense, bought irregular forms and good buy noun."
+      }
+    ],
     "review": {
       "review_status": "not_reviewed",
-      "notes": "Draft seed; linguistic and reference verification required."
+      "notes": "Cambridge sources consulted. Informal and corruption-related senses require contextual review; examples are original and require editorial review."
     }
   },
   "coverage": {
     "educational": {
       "status": "in_progress",
-      "notes": "Core sense, Persian gloss, part of speech and linked example supplied; full dossier content remains incomplete."
+      "notes": "Four senses across verb and noun, irregular forms, IPA, patterns and seven translated examples drafted; full phrasal-verb inventory and exercises remain."
     },
     "research": {
-      "status": "not_researched",
-      "notes": "No dictionary/corpus evidence; frequency and etymology not asserted."
+      "status": "in_progress",
+      "notes": "Cambridge sources consulted; corpus frequency, etymology and full phraseology remain."
     },
     "publication_readiness": {
       "status": "not_started",
-      "notes": "Not reviewed or approved."
+      "notes": "Draft only; not approved for publication."
     }
   },
   "primary": {
@@ -45,18 +64,18 @@
         "part_of_speech": [
           "verb"
         ],
-        "definition": "A verb expressing the action of خریدن.",
+        "definition": "To get something by paying money for it.",
         "translations": [
           {
             "language": "fa-IR",
-            "text": "خریدن"
+            "text": "خریدن؛ در برابر پرداخت پول به دست آوردن"
           }
         ],
         "register": [
           "neutral"
         ],
         "countability": "not_applicable",
-        "transitivity": "unknown",
+        "transitivity": "transitive",
         "comparability": "not_applicable",
         "educational_priority": "essential",
         "cefr_relevance": [
@@ -65,11 +84,11 @@
         ],
         "example_policy": {
           "target_count": 20,
-          "actual_count": 1,
+          "actual_count": 3,
           "coverage_status": "in_progress",
           "distribution": {
-            "A1": 1,
-            "A2": 0,
+            "A1": 2,
+            "A2": 1,
             "B1": 0,
             "B2": 0,
             "C1": 0,
@@ -79,16 +98,270 @@
         "example_refs": [
           {
             "entity_type": "example",
-            "id": "ex-en-buy-a1-0001"
+            "id": "ex-en-buy-a1-0002"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-buy-a1-0003"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-buy-a2-0001"
+          }
+        ],
+        "notes": [
+          "Buy is transitive in its main purchase sense.",
+          "Common patterns include buy something, buy something for someone, and buy someone something."
+        ]
+      },
+      {
+        "sense_id": "sen-buy-002",
+        "display_order": 2,
+        "part_of_speech": [
+          "verb"
+        ],
+        "definition": "To pay someone or offer money or another benefit to influence them or make them do something, often dishonestly.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "رشوه دادن؛ با پول یا منفعت کسی را به کاری واداشتن"
+          }
+        ],
+        "register": [
+          "neutral"
+        ],
+        "countability": "not_applicable",
+        "transitivity": "transitive",
+        "comparability": "not_applicable",
+        "educational_priority": "medium",
+        "cefr_relevance": [
+          "B2",
+          "C1"
+        ],
+        "example_policy": {
+          "target_count": 4,
+          "actual_count": 1,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 0,
+            "A2": 0,
+            "B1": 0,
+            "B2": 1,
+            "C1": 0,
+            "C2": 0
+          }
+        },
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-buy-b2-0002"
+          }
+        ],
+        "notes": [
+          "This sense often has a negative implication and may involve corruption or improper influence."
+        ]
+      },
+      {
+        "sense_id": "sen-buy-003",
+        "display_order": 3,
+        "part_of_speech": [
+          "verb"
+        ],
+        "definition": "In informal US English, to believe or accept that something is true.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "باور کردن؛ پذیرفتنِ یک ادعا (غیررسمی، به‌ویژه در انگلیسی آمریکایی)"
+          }
+        ],
+        "register": [
+          "informal"
+        ],
+        "countability": "not_applicable",
+        "transitivity": "transitive",
+        "comparability": "not_applicable",
+        "educational_priority": "medium",
+        "cefr_relevance": [
+          "B2"
+        ],
+        "example_policy": {
+          "target_count": 5,
+          "actual_count": 1,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 0,
+            "A2": 0,
+            "B1": 0,
+            "B2": 1,
+            "C1": 0,
+            "C2": 0
+          }
+        },
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-buy-b2-0001"
+          }
+        ],
+        "notes": [
+          "Often used in negative statements: I don't buy that story/explanation. Cambridge marks this use informal US."
+        ]
+      },
+      {
+        "sense_id": "sen-buy-004",
+        "display_order": 4,
+        "part_of_speech": [
+          "noun"
+        ],
+        "definition": "Something that is worth the price paid, especially because it is cheaper or better value than expected.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "خریدِ خوب یا به‌صرفه؛ چیزی که ارزش قیمت پرداختی را دارد"
+          }
+        ],
+        "register": [
+          "neutral"
+        ],
+        "countability": "countable",
+        "transitivity": "not_applicable",
+        "comparability": "not_applicable",
+        "educational_priority": "medium",
+        "cefr_relevance": [
+          "B1",
+          "B2"
+        ],
+        "example_policy": {
+          "target_count": 5,
+          "actual_count": 1,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 0,
+            "A2": 0,
+            "B1": 1,
+            "B2": 0,
+            "C1": 0,
+            "C2": 0
+          }
+        },
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-buy-b1-0001"
+          }
+        ],
+        "notes": [
+          "Common phrase: a good buy; this noun refers to value, not simply the act of purchasing."
+        ]
+      }
+    ]
+  },
+  "details": {
+    "word_forms": [
+      {
+        "form": "buy",
+        "form_type": "base",
+        "is_irregular": false
+      },
+      {
+        "form": "buys",
+        "form_type": "third_person_singular",
+        "is_irregular": false
+      },
+      {
+        "form": "bought",
+        "form_type": "past",
+        "is_irregular": true
+      },
+      {
+        "form": "bought",
+        "form_type": "past_participle",
+        "is_irregular": true
+      },
+      {
+        "form": "buying",
+        "form_type": "present_participle",
+        "is_irregular": false
+      }
+    ],
+    "pronunciations": [
+      {
+        "notation": "IPA",
+        "value": "/baɪ/",
+        "locale": "en-GB",
+        "accent": "Standard British English"
+      },
+      {
+        "notation": "IPA",
+        "value": "/baɪ/",
+        "locale": "en-US",
+        "accent": "General American"
+      }
+    ],
+    "word_behavior_patterns": [
+      {
+        "pattern": "buy + object",
+        "explanation": "Transitive pattern naming the item purchased.",
+        "sense_id": "sen-buy-001",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-buy-a1-0002"
+          }
+        ]
+      },
+      {
+        "pattern": "buy + person + thing / buy + thing + for + person",
+        "explanation": "Two common patterns for purchasing something for another person.",
+        "sense_id": "sen-buy-001",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-buy-a2-0001"
+          }
+        ]
+      },
+      {
+        "pattern": "buy someone's silence",
+        "explanation": "Figurative pattern meaning pay someone not to reveal information.",
+        "sense_id": "sen-buy-002",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-buy-b2-0002"
+          }
+        ]
+      },
+      {
+        "pattern": "don't buy + explanation/story",
+        "explanation": "Informal US use meaning not believe or accept a claim.",
+        "sense_id": "sen-buy-003",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-buy-b2-0001"
+          }
+        ]
+      },
+      {
+        "pattern": "a good/bad buy",
+        "explanation": "Countable noun phrase evaluating value for money.",
+        "sense_id": "sen-buy-004",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-buy-b1-0001"
           }
         ]
       }
     ]
   },
-  "details": {},
   "supplementary": {
     "editorial_notes": [
-      "Initial core entry only; pronunciation, extended senses, collocations and research sources remain to be added."
+      "The main verb buy means obtain by paying; it is normally transitive.",
+      "The informal US sense meaning believe is distinct from purchasing and often occurs in negative statements.",
+      "The noun a good buy describes value for money.",
+      "No frequency ranking or etymology claim is made."
     ]
   },
   "vocabulary_dossier": {
@@ -97,171 +370,332 @@
       {
         "group_id": "identity_spelling",
         "title": "Identity & Spelling",
-        "purpose": "Identity & Spelling",
+        "purpose": "Headword and spelling verified against Cambridge.",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Headword and spelling verified against Cambridge."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "meanings_senses",
         "title": "Meanings & Senses",
-        "purpose": "Meanings & Senses",
+        "purpose": "Four senses across verb and noun distinguished: purchase, improper influence, informal belief, and value-for-money noun.",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Four senses across verb and noun distinguished: purchase, improper influence, informal belief, and value-for-money noun."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "translations",
         "title": "Translations",
-        "purpose": "Translations",
+        "purpose": "Persian glosses supplied per sense; register-sensitive review remains.",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Persian glosses supplied per sense; register-sensitive review remains."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "pronunciation",
         "title": "Pronunciation",
-        "purpose": "Pronunciation",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "UK and US IPA /baɪ/ recorded.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "UK and US IPA /baɪ/ recorded."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "word_forms_inflections",
         "title": "Word Forms & Inflections",
-        "purpose": "Word Forms & Inflections",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "Irregular bought/bought and regular buys/buying recorded.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Irregular bought/bought and regular buys/buying recorded."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "grammar_word_patterns",
         "title": "Grammar & Word Patterns",
-        "purpose": "Grammar & Word Patterns",
+        "purpose": "Object, double-object, buy someone's silence and a good buy patterns documented.",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Object, double-object, buy someone's silence and a good buy patterns documented."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "examples_sentence_structure",
         "title": "Examples & Sentence Structure",
-        "purpose": "Examples & Sentence Structure",
+        "purpose": "Six original translated examples linked to all four senses.",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Six original translated examples linked to all four senses."
+          }
+        ],
         "content_refs": [
           {
             "entity_type": "example",
-            "id": "ex-en-buy-a1-0001"
+            "id": "ex-en-buy-a1-0002"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-buy-a1-0003"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-buy-a2-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-buy-b1-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-buy-b2-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-buy-b2-0002"
           }
         ]
       },
       {
         "group_id": "expressions_idioms",
         "title": "Expressions & Idioms",
-        "purpose": "Expressions & Idioms",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "Buy time, buy someone's silence and a good buy identified; wider phraseology remains.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Buy time, buy someone's silence and a good buy identified; wider phraseology remains."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "phrasal_verbs",
         "title": "Phrasal Verbs",
-        "purpose": "Phrasal Verbs",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "Buy into, buy out, buy off and buy up identified; separate phrasal-verb entities remain.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Buy into, buy out, buy off and buy up identified; separate phrasal-verb entities remain."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "collocations",
         "title": "Collocations",
-        "purpose": "Collocations",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "buy food, buy something for someone, good buy and impulse buy identified.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "buy food, buy something for someone, good buy and impulse buy identified."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "word_formation_compounds",
         "title": "Word Formation & Compounds",
-        "purpose": "Word Formation & Compounds",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "Buyer, buying and buyout require derivational review.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Buyer, buying and buyout require derivational review."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "semantic_relations",
         "title": "Semantic Relations",
-        "purpose": "Semantic Relations",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "Purchase, acquire, obtain, pay for and believe contrasted.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Purchase, acquire, obtain, pay for and believe contrasted."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "homophones_confusables",
         "title": "Homophones & Confusables",
-        "purpose": "Homophones & Confusables",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "No major homophone identified; by/buy distinction requires learner review.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "No major homophone identified; by/buy distinction requires learner review."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "usage_register",
         "title": "Usage & Register",
-        "purpose": "Usage & Register",
+        "purpose": "Informal US belief sense and neutral purchase sense distinguished.",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Informal US belief sense and neutral purchase sense distinguished."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "regional_usage",
         "title": "Regional Usage",
-        "purpose": "Regional Usage",
-        "status": "not_researched",
-        "subtopics": [],
+        "purpose": "US informal belief use noted; broader regional comparison remains.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "US informal belief use noted; broader regional comparison remains."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "domain_specific_usage",
         "title": "Domain-Specific Usage",
-        "purpose": "Domain-Specific Usage",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "Commerce, finance and corruption-related contexts identified; specialist coverage remains.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Commerce, finance and corruption-related contexts identified; specialist coverage remains."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "etymology_history",
         "title": "Etymology & History",
-        "purpose": "Etymology & History",
+        "purpose": "Not researched; no historical claims added.",
         "status": "not_researched",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "not_researched",
+            "explanation": "Not researched; no historical claims added."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "culture_sensitive_usage",
         "title": "Culture & Sensitive Usage",
-        "purpose": "Culture & Sensitive Usage",
-        "status": "not_researched",
-        "subtopics": [],
+        "purpose": "Improper influence and bribery context requires careful treatment.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Improper influence and bribery context requires careful treatment."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "common_mistakes",
         "title": "Common Mistakes",
-        "purpose": "Common Mistakes",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "Bought is both past and past participle; do not write buyed.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Bought is both past and past participle; do not write buyed."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "learning_support",
         "title": "Learning Support",
-        "purpose": "Learning Support",
+        "purpose": "Persian glosses, irregular forms and patterns drafted; exercises/audio remain.",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Persian glosses, irregular forms and patterns drafted; exercises/audio remain."
+          }
+        ],
         "content_refs": []
       }
     ],
     "overall_notes": [
-      "20-group coverage tracker; sections not researched are not marked complete."
+      "Source-informed draft; not complete or approved for publication.",
+      "Cambridge Dictionary consulted; corpus frequency, complete phrasal-verb coverage, etymology and independent editorial review remain outstanding."
     ]
   }
 }
