@@ -32,13 +32,13 @@
     }
   },
   "primary": {
-    "text": "I buy every day.",
+    "text": "I buy groceries on Saturdays.",
     "target_language": "en",
     "translations": [
       {
         "language": "fa-IR",
-        "text": "من هر روز خریدن.",
-        "translation_style": "learner_friendly"
+        "text": "من شنبه‌ها خرید خانه را انجام می‌دهم.",
+        "translation_style": "natural"
       }
     ],
     "cefr": "A1",
