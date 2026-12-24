@@ -32,13 +32,13 @@
     }
   },
   "primary": {
-    "text": "I ask every day.",
+    "text": "I want to ask you a question.",
     "target_language": "en",
     "translations": [
       {
         "language": "fa-IR",
-        "text": "من هر روز پرسیدن.",
-        "translation_style": "learner_friendly"
+        "text": "می‌خواهم یک سؤال از تو بپرسم.",
+        "translation_style": "natural"
       }
     ],
     "cefr": "A1",
