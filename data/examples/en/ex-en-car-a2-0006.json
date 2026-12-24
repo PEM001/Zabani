@@ -1,0 +1,128 @@
+{
+  "id": "ex-en-car-a2-0006",
+  "entity_type": "example",
+  "schema_version": "1.0.0",
+  "content_version": 1,
+  "lifecycle_status": "draft",
+  "created_at": "2026-12-24T00:00:00Z",
+  "updated_at": "2026-12-24T00:00:00Z",
+  "language_context": {
+    "target_language": "en",
+    "supported_explanation_languages": [
+      "fa-IR"
+    ]
+  },
+  "provenance": {
+    "created_by": "Zabani editorial seed",
+    "sources": [],
+    "review": {
+      "review_status": "not_reviewed",
+      "notes": "Original editorial example; pending linguistic and pedagogical review."
+    }
+  },
+  "coverage": {
+    "educational": {
+      "status": "in_progress"
+    },
+    "research": {
+      "status": "not_researched"
+    },
+    "publication_readiness": {
+      "status": "not_started"
+    }
+  },
+  "primary": {
+    "text": "She drives her car to work.",
+    "target_language": "en",
+    "translations": [
+      {
+        "language": "fa-IR",
+        "text": "او با ماشینش به محل کار می‌رود.",
+        "translation_style": "natural"
+      }
+    ],
+    "cefr": "A2",
+    "difficulty": "moderate",
+    "sense_refs": [
+      {
+        "entry_id": "voc-en-car-0001",
+        "sense_id": "sen-car-noun-001"
+      }
+    ]
+  },
+  "details": {
+    "tokens": [
+      {
+        "token_id": "tok-ex-en-car-a2-0006-1",
+        "surface": "She",
+        "normalized": "she",
+        "sequence": 0,
+        "start_offset": 0,
+        "end_offset": 3,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-a2-0006-2",
+        "surface": "drives",
+        "normalized": "drives",
+        "sequence": 1,
+        "start_offset": 4,
+        "end_offset": 10,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-a2-0006-3",
+        "surface": "her",
+        "normalized": "her",
+        "sequence": 2,
+        "start_offset": 11,
+        "end_offset": 14,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-a2-0006-4",
+        "surface": "car",
+        "normalized": "car",
+        "sequence": 3,
+        "start_offset": 15,
+        "end_offset": 18,
+        "token_kind": "word",
+        "vocabulary_ref": {
+          "entity_type": "vocabulary_entry",
+          "id": "voc-en-car-0001"
+        },
+        "sense_ref": {
+          "entry_id": "voc-en-car-0001",
+          "sense_id": "sen-car-noun-001"
+        }
+      },
+      {
+        "token_id": "tok-ex-en-car-a2-0006-5",
+        "surface": "to",
+        "normalized": "to",
+        "sequence": 4,
+        "start_offset": 19,
+        "end_offset": 21,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-a2-0006-6",
+        "surface": "work",
+        "normalized": "work",
+        "sequence": 5,
+        "start_offset": 22,
+        "end_offset": 26,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-a2-0006-7",
+        "surface": ".",
+        "sequence": 6,
+        "start_offset": 26,
+        "end_offset": 27,
+        "token_kind": "punctuation"
+      }
+    ]
+  },
+  "supplementary": {}
+}
