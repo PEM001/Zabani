@@ -19,14 +19,14 @@
         "source_id": "src-cambridge-always",
         "source_type": "dictionary",
         "title": "Cambridge Dictionary: always",
-        "publisher": "Cambridge University Press",
+        "author_or_publisher": "Cambridge University Press",
         "url": "https://dictionary.cambridge.org/dictionary/english/always",
-        "accessed_at": "2026-12-24"
+        "accessed_at": "2026-12-24T08:30:00Z"
       }
     ],
     "review": {
       "review_status": "not_reviewed",
-      "notes": "Cambridge dictionary and English Grammar Today consulted; independent review and corpus verification remain pending."
+      "notes": "Cambridge dictionary and English Grammar Today consulted; independent review and corpus verification remain pending. Source reference normalized to the canonical provenance schema."
     }
   },
   "coverage": {

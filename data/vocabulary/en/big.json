@@ -19,14 +19,14 @@
         "source_id": "src-cambridge-big",
         "source_type": "dictionary",
         "title": "Cambridge Learner's Dictionary: big",
-        "publisher": "Cambridge University Press",
+        "author_or_publisher": "Cambridge University Press",
         "url": "https://dictionary.cambridge.org/dictionary/learner-english/big",
-        "accessed_at": "2026-12-24"
+        "accessed_at": "2026-12-24T08:30:00Z"
       }
     ],
     "review": {
       "review_status": "not_reviewed",
-      "notes": "Cambridge Learner's Dictionary consulted; corpus verification and independent editorial review remain pending."
+      "notes": "Cambridge Learner's Dictionary consulted; corpus verification and independent editorial review remain pending. Source reference normalized to the canonical provenance schema."
     }
   },
   "coverage": {

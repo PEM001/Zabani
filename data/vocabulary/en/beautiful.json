@@ -19,14 +19,14 @@
         "source_id": "src-cambridge-beautiful",
         "source_type": "dictionary",
         "title": "Cambridge Dictionary: beautiful",
-        "publisher": "Cambridge University Press",
+        "author_or_publisher": "Cambridge University Press",
         "url": "https://dictionary.cambridge.org/dictionary/english/beautiful",
-        "accessed_at": "2026-12-24"
+        "accessed_at": "2026-12-24T08:30:00Z"
       }
     ],
     "review": {
       "review_status": "not_reviewed",
-      "notes": "Cambridge dictionary definitions and pronunciation consulted; independent review and corpus verification remain pending."
+      "notes": "Cambridge dictionary definitions and pronunciation consulted; independent review and corpus verification remain pending. Source reference normalized to the canonical provenance schema."
     }
   },
   "coverage": {

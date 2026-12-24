@@ -5,7 +5,7 @@
   "content_version": 1,
   "lifecycle_status": "draft",
   "created_at": "2026-12-24T00:00:00Z",
-  "updated_at": "2026-12-24T08:45:00Z",
+  "updated_at": "2026-12-24T08:55:00Z",
   "language_context": {
     "target_language": "en",
     "supported_explanation_languages": [
@@ -19,9 +19,9 @@
         "source_id": "src-cambridge-always",
         "source_type": "dictionary",
         "title": "Cambridge Dictionary: always",
-        "publisher": "Cambridge University Press",
+        "author_or_publisher": "Cambridge University Press",
         "url": "https://dictionary.cambridge.org/dictionary/english/always",
-        "accessed_at": "2026-12-24"
+        "accessed_at": "2026-12-24T08:30:00Z"
       }
     ],
     "review": {
