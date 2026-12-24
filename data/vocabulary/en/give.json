@@ -2,10 +2,10 @@
   "id": "voc-en-give-0001",
   "entity_type": "vocabulary_entry",
   "schema_version": "1.0.0",
-  "content_version": 1,
+  "content_version": 2,
   "lifecycle_status": "draft",
   "created_at": "2026-12-24T00:00:00Z",
-  "updated_at": "2026-12-24T00:00:00Z",
+  "updated_at": "2026-12-24T13:30:00Z",
   "language_context": {
     "target_language": "en",
     "supported_explanation_languages": [
@@ -14,24 +14,41 @@
   },
   "provenance": {
     "created_by": "Zabani editorial seed",
-    "sources": [],
+    "sources": [
+      {
+        "source_id": "src-cambridge-give-2026",
+        "source_type": "dictionary",
+        "title": "Cambridge Dictionary: give",
+        "author_or_publisher": "Cambridge University Press",
+        "url": "https://dictionary.cambridge.org/dictionary/english/give",
+        "accessed_at": "2026-12-24T13:30:00Z"
+      },
+      {
+        "source_id": "src-cambridge-verb-patterns-2026",
+        "source_type": "dictionary",
+        "title": "Cambridge Grammar: verb patterns with and without objects",
+        "author_or_publisher": "Cambridge University Press",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/verb-patterns-with-and-without-objects",
+        "accessed_at": "2026-12-24T13:30:00Z"
+      }
+    ],
     "review": {
       "review_status": "not_reviewed",
-      "notes": "Draft seed; linguistic and reference verification required."
+      "notes": "Cambridge dictionary and grammar references consulted. Independent editorial review and corpus verification remain outstanding."
     }
   },
   "coverage": {
     "educational": {
       "status": "in_progress",
-      "notes": "Core sense, Persian gloss, part of speech and linked example supplied; full dossier content remains incomplete."
+      "notes": "Core senses, Persian translations, irregular forms, IPA, grammar patterns and original sense-linked examples expanded. Phraseology, collocations, learner exercises, common-error coverage and editorial review remain."
     },
     "research": {
-      "status": "not_researched",
-      "notes": "No dictionary/corpus evidence; frequency and etymology not asserted."
+      "status": "in_progress",
+      "notes": "Cambridge dictionary and grammar references attached; corpus frequency and etymology are not asserted."
     },
     "publication_readiness": {
       "status": "not_started",
-      "notes": "Not reviewed or approved."
+      "notes": "Draft only; not independently reviewed or approved."
     }
   },
   "primary": {
@@ -56,7 +73,7 @@
           "neutral"
         ],
         "countability": "not_applicable",
-        "transitivity": "unknown",
+        "transitivity": "transitive",
         "comparability": "not_applicable",
         "educational_priority": "essential",
         "cefr_relevance": [
@@ -65,12 +82,12 @@
         ],
         "example_policy": {
           "target_count": 20,
-          "actual_count": 1,
+          "actual_count": 4,
           "coverage_status": "in_progress",
           "distribution": {
             "A1": 1,
-            "A2": 0,
-            "B1": 0,
+            "A2": 1,
+            "B1": 1,
             "B2": 0,
             "C1": 0,
             "C2": 0
@@ -80,12 +97,232 @@
           {
             "entity_type": "example",
             "id": "ex-en-give-a1-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-give-expanded-01"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-give-expanded-02"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-give-expanded-07"
+          }
+        ],
+        "source_ids": [
+          "src-cambridge-give-2026",
+          "src-cambridge-verb-patterns-2026"
+        ]
+      },
+      {
+        "sense_id": "sen-give-002",
+        "display_order": 2,
+        "part_of_speech": [
+          "verb"
+        ],
+        "definition": "To provide or offer something such as help, advice, information, or permission.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "دادن؛ ارائه کردن؛ در اختیار گذاشتن"
+          }
+        ],
+        "register": [
+          "neutral"
+        ],
+        "countability": "not_applicable",
+        "transitivity": "transitive",
+        "comparability": "not_applicable",
+        "educational_priority": "essential",
+        "cefr_relevance": [
+          "A1",
+          "A2"
+        ],
+        "example_policy": {
+          "target_count": 10,
+          "actual_count": 3,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 1,
+            "A2": 1,
+            "B1": 0,
+            "B2": 1,
+            "C1": 0,
+            "C2": 0
+          }
+        },
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-give-expanded-03"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-give-expanded-04"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-give-expanded-08"
+          }
+        ],
+        "source_ids": [
+          "src-cambridge-give-2026",
+          "src-cambridge-verb-patterns-2026"
+        ]
+      },
+      {
+        "sense_id": "sen-give-003",
+        "display_order": 3,
+        "part_of_speech": [
+          "verb"
+        ],
+        "definition": "To cause someone to have a feeling, illness, or physical reaction.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "باعث شدن؛ ایجاد کردن"
+          }
+        ],
+        "register": [
+          "neutral"
+        ],
+        "countability": "not_applicable",
+        "transitivity": "transitive",
+        "comparability": "not_applicable",
+        "educational_priority": "essential",
+        "cefr_relevance": [
+          "A2",
+          "B1"
+        ],
+        "example_policy": {
+          "target_count": 10,
+          "actual_count": 2,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 0,
+            "A2": 1,
+            "B1": 1,
+            "B2": 0,
+            "C1": 0,
+            "C2": 0
+          }
+        },
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-give-expanded-05"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-give-expanded-06"
+          }
+        ],
+        "source_ids": [
+          "src-cambridge-give-2026",
+          "src-cambridge-verb-patterns-2026"
+        ]
+      }
+    ]
+  },
+  "details": {
+    "word_forms": [
+      {
+        "form": "give",
+        "form_type": "base",
+        "is_irregular": true
+      },
+      {
+        "form": "gives",
+        "form_type": "third_person_singular",
+        "is_irregular": true
+      },
+      {
+        "form": "gave",
+        "form_type": "past",
+        "is_irregular": true
+      },
+      {
+        "form": "given",
+        "form_type": "past_participle",
+        "is_irregular": true
+      },
+      {
+        "form": "giving",
+        "form_type": "present_participle",
+        "is_irregular": false
+      }
+    ],
+    "pronunciations": [
+      {
+        "notation": "IPA",
+        "value": "/ɡɪv/",
+        "locale": "en-GB",
+        "accent": "Standard British English",
+        "source_ids": [
+          "src-cambridge-give-2026",
+          "src-cambridge-verb-patterns-2026"
+        ]
+      },
+      {
+        "notation": "IPA",
+        "value": "/ɡɪv/",
+        "locale": "en-US",
+        "accent": "General American",
+        "source_ids": [
+          "src-cambridge-give-2026",
+          "src-cambridge-verb-patterns-2026"
+        ]
+      }
+    ],
+    "word_behavior_patterns": [
+      {
+        "pattern": "give + person + thing",
+        "explanation": "The indirect object can come before the direct object.",
+        "sense_id": "sen-give-001",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-give-expanded-01"
+          }
+        ]
+      },
+      {
+        "pattern": "give + thing + to + person",
+        "explanation": "Use to when the direct object comes before the recipient.",
+        "sense_id": "sen-give-001",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-give-expanded-02"
+          }
+        ]
+      },
+      {
+        "pattern": "give + advice/help/information",
+        "explanation": "These nouns commonly follow give without an article in general statements.",
+        "sense_id": "sen-give-002",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-give-expanded-04"
+          }
+        ]
+      },
+      {
+        "pattern": "give + person + feeling/illness",
+        "explanation": "Describes causing a reaction or state.",
+        "sense_id": "sen-give-003",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-give-expanded-05"
           }
         ]
       }
     ]
   },
-  "details": {},
   "supplementary": {
     "editorial_notes": [
       "Initial core entry only; pronunciation, extended senses, collocations and research sources remain to be added."
@@ -97,171 +334,428 @@
       {
         "group_id": "identity_spelling",
         "title": "Identity & Spelling",
-        "purpose": "Identity & Spelling",
+        "purpose": "Initial source-informed coverage recorded; further depth and independent review remain.",
         "status": "in_progress",
-        "subtopics": [],
-        "content_refs": []
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "in_progress",
+            "explanation": "Source-informed draft coverage exists; independent review remains.",
+            "content_refs": []
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Initial coverage added in this editorial pass; further depth and review remain.",
+        "source_ids": [
+          "src-cambridge-give-2026",
+          "src-cambridge-verb-patterns-2026"
+        ]
       },
       {
         "group_id": "meanings_senses",
         "title": "Meanings & Senses",
-        "purpose": "Meanings & Senses",
+        "purpose": "Initial source-informed coverage recorded; further depth and independent review remain.",
         "status": "in_progress",
-        "subtopics": [],
-        "content_refs": []
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "in_progress",
+            "explanation": "Source-informed draft coverage exists; independent review remains.",
+            "content_refs": []
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Initial coverage added in this editorial pass; further depth and review remain.",
+        "source_ids": [
+          "src-cambridge-give-2026",
+          "src-cambridge-verb-patterns-2026"
+        ]
       },
       {
         "group_id": "translations",
         "title": "Translations",
-        "purpose": "Translations",
+        "purpose": "Initial source-informed coverage recorded; further depth and independent review remain.",
         "status": "in_progress",
-        "subtopics": [],
-        "content_refs": []
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "in_progress",
+            "explanation": "Source-informed draft coverage exists; independent review remains.",
+            "content_refs": []
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Initial coverage added in this editorial pass; further depth and review remain.",
+        "source_ids": [
+          "src-cambridge-give-2026",
+          "src-cambridge-verb-patterns-2026"
+        ]
       },
       {
         "group_id": "pronunciation",
         "title": "Pronunciation",
-        "purpose": "Pronunciation",
-        "status": "not_started",
-        "subtopics": [],
-        "content_refs": []
+        "purpose": "Initial source-informed coverage recorded; further depth and independent review remain.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "in_progress",
+            "explanation": "Source-informed draft coverage exists; independent review remains.",
+            "content_refs": []
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Initial coverage added in this editorial pass; further depth and review remain.",
+        "source_ids": [
+          "src-cambridge-give-2026",
+          "src-cambridge-verb-patterns-2026"
+        ]
       },
       {
         "group_id": "word_forms_inflections",
         "title": "Word Forms & Inflections",
-        "purpose": "Word Forms & Inflections",
-        "status": "not_started",
-        "subtopics": [],
-        "content_refs": []
+        "purpose": "Initial source-informed coverage recorded; further depth and independent review remain.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "in_progress",
+            "explanation": "Source-informed draft coverage exists; independent review remains.",
+            "content_refs": []
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Initial coverage added in this editorial pass; further depth and review remain.",
+        "source_ids": [
+          "src-cambridge-give-2026",
+          "src-cambridge-verb-patterns-2026"
+        ]
       },
       {
         "group_id": "grammar_word_patterns",
         "title": "Grammar & Word Patterns",
-        "purpose": "Grammar & Word Patterns",
+        "purpose": "Initial source-informed coverage recorded; further depth and independent review remain.",
         "status": "in_progress",
-        "subtopics": [],
-        "content_refs": []
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "in_progress",
+            "explanation": "Source-informed draft coverage exists; independent review remains.",
+            "content_refs": []
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Initial coverage added in this editorial pass; further depth and review remain.",
+        "source_ids": [
+          "src-cambridge-give-2026",
+          "src-cambridge-verb-patterns-2026"
+        ]
       },
       {
         "group_id": "examples_sentence_structure",
         "title": "Examples & Sentence Structure",
-        "purpose": "Examples & Sentence Structure",
+        "purpose": "Initial source-informed coverage recorded; further depth and independent review remain.",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "in_progress",
+            "explanation": "Source-informed draft coverage exists; independent review remains.",
+            "content_refs": []
+          }
+        ],
         "content_refs": [
           {
             "entity_type": "example",
-            "id": "ex-en-give-a1-0001"
+            "id": "ex-en-give-expanded-01",
+            "content_version": 1
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-give-expanded-02",
+            "content_version": 1
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-give-expanded-03",
+            "content_version": 1
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-give-expanded-04",
+            "content_version": 1
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-give-expanded-05",
+            "content_version": 1
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-give-expanded-06",
+            "content_version": 1
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-give-expanded-07",
+            "content_version": 1
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-give-expanded-08",
+            "content_version": 1
           }
+        ],
+        "explanation": "Initial coverage added in this editorial pass; further depth and review remain.",
+        "source_ids": [
+          "src-cambridge-give-2026",
+          "src-cambridge-verb-patterns-2026"
         ]
       },
       {
         "group_id": "expressions_idioms",
         "title": "Expressions & Idioms",
-        "purpose": "Expressions & Idioms",
-        "status": "not_started",
-        "subtopics": [],
-        "content_refs": []
+        "purpose": "Not yet researched; no completion claim is made.",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "not_researched",
+            "explanation": "No evidence-based decision recorded yet.",
+            "content_refs": []
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Not yet researched or developed for this entry; no completion is implied.",
+        "source_ids": []
       },
       {
         "group_id": "phrasal_verbs",
         "title": "Phrasal Verbs",
-        "purpose": "Phrasal Verbs",
-        "status": "not_started",
-        "subtopics": [],
-        "content_refs": []
+        "purpose": "Not yet researched; no completion claim is made.",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "not_researched",
+            "explanation": "No evidence-based decision recorded yet.",
+            "content_refs": []
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Not yet researched or developed for this entry; no completion is implied.",
+        "source_ids": []
       },
       {
         "group_id": "collocations",
         "title": "Collocations",
-        "purpose": "Collocations",
-        "status": "not_started",
-        "subtopics": [],
-        "content_refs": []
+        "purpose": "Not yet researched; no completion claim is made.",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "not_researched",
+            "explanation": "No evidence-based decision recorded yet.",
+            "content_refs": []
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Not yet researched or developed for this entry; no completion is implied.",
+        "source_ids": []
       },
       {
         "group_id": "word_formation_compounds",
         "title": "Word Formation & Compounds",
-        "purpose": "Word Formation & Compounds",
-        "status": "not_started",
-        "subtopics": [],
-        "content_refs": []
+        "purpose": "Not yet researched; no completion claim is made.",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "not_researched",
+            "explanation": "No evidence-based decision recorded yet.",
+            "content_refs": []
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Not yet researched or developed for this entry; no completion is implied.",
+        "source_ids": []
       },
       {
         "group_id": "semantic_relations",
         "title": "Semantic Relations",
-        "purpose": "Semantic Relations",
-        "status": "not_started",
-        "subtopics": [],
-        "content_refs": []
+        "purpose": "Not yet researched; no completion claim is made.",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "not_researched",
+            "explanation": "No evidence-based decision recorded yet.",
+            "content_refs": []
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Not yet researched or developed for this entry; no completion is implied.",
+        "source_ids": []
       },
       {
         "group_id": "homophones_confusables",
         "title": "Homophones & Confusables",
-        "purpose": "Homophones & Confusables",
-        "status": "not_started",
-        "subtopics": [],
-        "content_refs": []
+        "purpose": "Not yet researched; no completion claim is made.",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "not_researched",
+            "explanation": "No evidence-based decision recorded yet.",
+            "content_refs": []
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Not yet researched or developed for this entry; no completion is implied.",
+        "source_ids": []
       },
       {
         "group_id": "usage_register",
         "title": "Usage & Register",
-        "purpose": "Usage & Register",
-        "status": "in_progress",
-        "subtopics": [],
-        "content_refs": []
+        "purpose": "Initial source-informed coverage recorded; further depth and independent review remain.",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "not_researched",
+            "explanation": "Source-informed draft coverage exists; independent review remains.",
+            "content_refs": []
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Not yet researched or developed for this entry; no completion is implied.",
+        "source_ids": []
       },
       {
         "group_id": "regional_usage",
         "title": "Regional Usage",
-        "purpose": "Regional Usage",
+        "purpose": "Not yet researched; no completion claim is made.",
         "status": "not_researched",
-        "subtopics": [],
-        "content_refs": []
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "not_researched",
+            "explanation": "No evidence-based decision recorded yet.",
+            "content_refs": []
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Not yet researched or developed for this entry; no completion is implied.",
+        "source_ids": []
       },
       {
         "group_id": "domain_specific_usage",
         "title": "Domain-Specific Usage",
-        "purpose": "Domain-Specific Usage",
-        "status": "not_started",
-        "subtopics": [],
-        "content_refs": []
+        "purpose": "Not yet researched; no completion claim is made.",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "not_researched",
+            "explanation": "No evidence-based decision recorded yet.",
+            "content_refs": []
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Not yet researched or developed for this entry; no completion is implied.",
+        "source_ids": []
       },
       {
         "group_id": "etymology_history",
-        "title": "Etymology & History",
-        "purpose": "Etymology & History",
+        "title": "Etymology & Historical Usage",
+        "purpose": "Not yet researched; no completion claim is made.",
         "status": "not_researched",
-        "subtopics": [],
-        "content_refs": []
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "not_researched",
+            "explanation": "No evidence-based decision recorded yet.",
+            "content_refs": []
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Not yet researched or developed for this entry; no completion is implied.",
+        "source_ids": []
       },
       {
         "group_id": "culture_sensitive_usage",
         "title": "Culture & Sensitive Usage",
-        "purpose": "Culture & Sensitive Usage",
+        "purpose": "Not yet researched; no completion claim is made.",
         "status": "not_researched",
-        "subtopics": [],
-        "content_refs": []
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "not_researched",
+            "explanation": "No evidence-based decision recorded yet.",
+            "content_refs": []
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Not yet researched or developed for this entry; no completion is implied.",
+        "source_ids": []
       },
       {
         "group_id": "common_mistakes",
         "title": "Common Mistakes",
-        "purpose": "Common Mistakes",
-        "status": "not_started",
-        "subtopics": [],
-        "content_refs": []
+        "purpose": "Not yet researched; no completion claim is made.",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "not_researched",
+            "explanation": "No evidence-based decision recorded yet.",
+            "content_refs": []
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Not yet researched or developed for this entry; no completion is implied.",
+        "source_ids": []
       },
       {
         "group_id": "learning_support",
         "title": "Learning Support",
-        "purpose": "Learning Support",
-        "status": "in_progress",
-        "subtopics": [],
-        "content_refs": []
+        "purpose": "Not yet researched; no completion claim is made.",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "not_researched",
+            "explanation": "No evidence-based decision recorded yet.",
+            "content_refs": []
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Not yet researched or developed for this entry; no completion is implied.",
+        "source_ids": []
       }
     ],
     "overall_notes": [
-      "20-group coverage tracker; sections not researched are not marked complete."
+      "Initial source-informed expansion for give. Sections beyond core lexical, grammatical and example coverage remain outstanding and require separate research or editorial review."
     ]
   }
 }
