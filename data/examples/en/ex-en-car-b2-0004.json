@@ -1,0 +1,227 @@
+{
+  "id": "ex-en-car-b2-0004",
+  "entity_type": "example",
+  "schema_version": "1.0.0",
+  "content_version": 1,
+  "lifecycle_status": "draft",
+  "created_at": "2026-12-24T00:00:00Z",
+  "updated_at": "2026-12-24T00:00:00Z",
+  "language_context": {
+    "target_language": "en",
+    "supported_explanation_languages": [
+      "fa-IR"
+    ]
+  },
+  "provenance": {
+    "created_by": "Zabani editorial seed",
+    "sources": [],
+    "review": {
+      "review_status": "not_reviewed",
+      "notes": "Original editorial example; pending linguistic and pedagogical review."
+    }
+  },
+  "coverage": {
+    "educational": {
+      "status": "in_progress"
+    },
+    "research": {
+      "status": "not_researched"
+    },
+    "publication_readiness": {
+      "status": "not_started"
+    }
+  },
+  "primary": {
+    "text": "He would rather repair his old car than take out a loan to buy a new one.",
+    "target_language": "en",
+    "translations": [
+      {
+        "language": "fa-IR",
+        "text": "او ترجیح می‌دهد ماشین قدیمی‌اش را تعمیر کند تا اینکه برای خرید ماشین جدید وام بگیرد.",
+        "translation_style": "natural"
+      }
+    ],
+    "cefr": "B2",
+    "difficulty": "challenging",
+    "sense_refs": [
+      {
+        "entry_id": "voc-en-car-0001",
+        "sense_id": "sen-car-noun-001"
+      }
+    ]
+  },
+  "details": {
+    "tokens": [
+      {
+        "token_id": "tok-ex-en-car-b2-0004-1",
+        "surface": "He",
+        "normalized": "he",
+        "sequence": 0,
+        "start_offset": 0,
+        "end_offset": 2,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-b2-0004-2",
+        "surface": "would",
+        "normalized": "would",
+        "sequence": 1,
+        "start_offset": 3,
+        "end_offset": 8,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-b2-0004-3",
+        "surface": "rather",
+        "normalized": "rather",
+        "sequence": 2,
+        "start_offset": 9,
+        "end_offset": 15,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-b2-0004-4",
+        "surface": "repair",
+        "normalized": "repair",
+        "sequence": 3,
+        "start_offset": 16,
+        "end_offset": 22,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-b2-0004-5",
+        "surface": "his",
+        "normalized": "his",
+        "sequence": 4,
+        "start_offset": 23,
+        "end_offset": 26,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-b2-0004-6",
+        "surface": "old",
+        "normalized": "old",
+        "sequence": 5,
+        "start_offset": 27,
+        "end_offset": 30,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-b2-0004-7",
+        "surface": "car",
+        "normalized": "car",
+        "sequence": 6,
+        "start_offset": 31,
+        "end_offset": 34,
+        "token_kind": "word",
+        "vocabulary_ref": {
+          "entity_type": "vocabulary_entry",
+          "id": "voc-en-car-0001"
+        },
+        "sense_ref": {
+          "entry_id": "voc-en-car-0001",
+          "sense_id": "sen-car-noun-001"
+        }
+      },
+      {
+        "token_id": "tok-ex-en-car-b2-0004-8",
+        "surface": "than",
+        "normalized": "than",
+        "sequence": 7,
+        "start_offset": 35,
+        "end_offset": 39,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-b2-0004-9",
+        "surface": "take",
+        "normalized": "take",
+        "sequence": 8,
+        "start_offset": 40,
+        "end_offset": 44,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-b2-0004-10",
+        "surface": "out",
+        "normalized": "out",
+        "sequence": 9,
+        "start_offset": 45,
+        "end_offset": 48,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-b2-0004-11",
+        "surface": "a",
+        "normalized": "a",
+        "sequence": 10,
+        "start_offset": 49,
+        "end_offset": 50,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-b2-0004-12",
+        "surface": "loan",
+        "normalized": "loan",
+        "sequence": 11,
+        "start_offset": 51,
+        "end_offset": 55,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-b2-0004-13",
+        "surface": "to",
+        "normalized": "to",
+        "sequence": 12,
+        "start_offset": 56,
+        "end_offset": 58,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-b2-0004-14",
+        "surface": "buy",
+        "normalized": "buy",
+        "sequence": 13,
+        "start_offset": 59,
+        "end_offset": 62,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-b2-0004-15",
+        "surface": "a",
+        "normalized": "a",
+        "sequence": 14,
+        "start_offset": 63,
+        "end_offset": 64,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-b2-0004-16",
+        "surface": "new",
+        "normalized": "new",
+        "sequence": 15,
+        "start_offset": 65,
+        "end_offset": 68,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-b2-0004-17",
+        "surface": "one",
+        "normalized": "one",
+        "sequence": 16,
+        "start_offset": 69,
+        "end_offset": 72,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-b2-0004-18",
+        "surface": ".",
+        "sequence": 17,
+        "start_offset": 72,
+        "end_offset": 73,
+        "token_kind": "punctuation"
+      }
+    ]
+  },
+  "supplementary": {}
+}
