@@ -49,7 +49,7 @@
     "sense_refs": [
       {
         "entry_id": "voc-en-child-0001",
-        "sense_id": "Child's شکل ملکی مفرد است؛ شکل ملکی جمع children's است."
+        "sense_id": "sen-child-001"
       }
     ]
   },
@@ -57,7 +57,8 @@
     "teaching_notes": [
       {
         "language": "fa-IR",
-        "note_type": "grammar"
+        "note_type": "grammar",
+        "text": "child's شکل ملکی مفرد است و مالکیت یک کودک را نشان می‌دهد؛ شکل ملکی جمع children's است."
       }
     ]
   },
