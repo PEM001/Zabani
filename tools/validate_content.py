@@ -176,6 +176,88 @@ def main() -> int:
                     f"{entry_id}:{sense_id}"
                 )
 
+    # Verify the pilot manifest is an exact inventory of canonical content.
+    manifest_path = DATA_DIR / "pilot-manifest.json"
+    if manifest_path.exists():
+        try:
+            manifest = load_json(manifest_path)
+            manifest_records = manifest.get("records", [])
+            if not isinstance(manifest_records, list):
+                errors.append("data/pilot-manifest.json: records must be an array")
+                manifest_records = []
+
+            actual_by_path = {
+                path.relative_to(DATA_DIR).as_posix(): document
+                for path, document in records
+            }
+            seen_paths: set[str] = set()
+            seen_ids: set[str] = set()
+            manifest_counts: dict[str, int] = {}
+
+            for index, item in enumerate(manifest_records):
+                label = f"data/pilot-manifest.json: records[{index}]"
+                if not isinstance(item, dict):
+                    errors.append(f"{label} must be an object")
+                    continue
+                record_path = item.get("path")
+                record_id = item.get("id")
+                entity_type = item.get("entity_type")
+                if not all(isinstance(value, str) and value for value in
+                           (record_path, record_id, entity_type)):
+                    errors.append(f"{label} requires non-empty path, id, and entity_type")
+                    continue
+                if record_path in seen_paths:
+                    errors.append(f"{label}: duplicate path {record_path!r}")
+                seen_paths.add(record_path)
+                if record_id in seen_ids:
+                    errors.append(f"{label}: duplicate id {record_id!r}")
+                seen_ids.add(record_id)
+
+                candidate = (DATA_DIR / record_path).resolve()
+                try:
+                    candidate.relative_to(DATA_DIR.resolve())
+                except ValueError:
+                    errors.append(f"{label}: path escapes data/: {record_path!r}")
+                    continue
+
+                actual = actual_by_path.get(record_path)
+                if actual is None:
+                    errors.append(f"{label}: content file not found: {record_path!r}")
+                    continue
+                if actual.get("id") != record_id:
+                    errors.append(
+                        f"{label}: id mismatch for {record_path!r}; "
+                        f"manifest={record_id!r}, file={actual.get('id')!r}"
+                    )
+                if actual.get("entity_type") != entity_type:
+                    errors.append(
+                        f"{label}: entity_type mismatch for {record_path!r}; "
+                        f"manifest={entity_type!r}, file={actual.get('entity_type')!r}"
+                    )
+                manifest_counts[entity_type] = manifest_counts.get(entity_type, 0) + 1
+
+            for missing_path in sorted(set(actual_by_path) - seen_paths):
+                errors.append(
+                    f"data/pilot-manifest.json: content record is not listed: {missing_path}"
+                )
+
+            declared_counts = manifest.get("record_counts", {})
+            if not isinstance(declared_counts, dict):
+                errors.append("data/pilot-manifest.json: record_counts must be an object")
+            else:
+                normalized_declared = {
+                    key: value for key, value in declared_counts.items() if value != 0
+                }
+                if normalized_declared != manifest_counts:
+                    errors.append(
+                        "data/pilot-manifest.json: record_counts mismatch; "
+                        f"declared={normalized_declared}, actual={manifest_counts}"
+                    )
+        except Exception as exc:
+            errors.append(f"data/pilot-manifest.json: could not validate manifest: {exc}")
+    else:
+        errors.append("data/pilot-manifest.json: required pilot manifest is missing")
+
     if errors:
         print(f"Validation failed with {len(errors)} issue(s):")
         for error in errors:
