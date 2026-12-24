@@ -32,13 +32,13 @@
     }
   },
   "primary": {
-    "text": "I feel every day.",
+    "text": "I feel happy today.",
     "target_language": "en",
     "translations": [
       {
         "language": "fa-IR",
-        "text": "من هر روز احساس کردن.",
-        "translation_style": "learner_friendly"
+        "text": "امروز احساس خوشحالی می‌کنم.",
+        "translation_style": "natural"
       }
     ],
     "cefr": "A1",
