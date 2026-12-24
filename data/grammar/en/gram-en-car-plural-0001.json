@@ -1,0 +1,79 @@
+{
+  "id": "gram-en-car-plural-0001",
+  "entity_type": "grammar_concept",
+  "schema_version": "1.0.0",
+  "content_version": 1,
+  "lifecycle_status": "draft",
+  "created_at": "2026-12-24T00:00:00Z",
+  "updated_at": "2026-12-24T00:00:00Z",
+  "language_context": {
+    "target_language": "en",
+    "supported_explanation_languages": [
+      "fa-IR"
+    ]
+  },
+  "provenance": {
+    "created_by": "Zabani editorial seed",
+    "sources": [],
+    "review": {
+      "review_status": "not_reviewed",
+      "notes": "Original instructional grammar record; pending linguistic and pedagogical review."
+    }
+  },
+  "coverage": {
+    "educational": {
+      "status": "in_progress"
+    },
+    "research": {
+      "status": "not_researched"
+    },
+    "publication_readiness": {
+      "status": "not_started"
+    }
+  },
+  "primary": {
+    "title": "Regular plural: car → cars",
+    "topic": "noun_number",
+    "rule": "The regular plural of car is cars. Add -s when referring to more than one car.",
+    "formula": "one car; two or more cars",
+    "explanations": [
+      {
+        "language": "fa-IR",
+        "text": "جمع معمول car با افزودن s ساخته می‌شود: cars. پس از عددهای بزرگ‌تر از یک، در کاربرد معمول از cars استفاده می‌کنیم.",
+        "detail_level": "standard"
+      }
+    ],
+    "cefr": "A1",
+    "example_refs": [
+      {
+        "entity_type": "example",
+        "id": "ex-en-car-a2-0007"
+      }
+    ],
+    "vocabulary_refs": [
+      {
+        "entity_type": "vocabulary_entry",
+        "id": "voc-en-car-0001"
+      }
+    ],
+    "prerequisite_refs": [],
+    "source_ids": []
+  },
+  "details": {
+    "exceptions": [],
+    "common_errors": [
+      {
+        "entity_type": "common_mistake",
+        "id": "mist-en-car-0002"
+      }
+    ],
+    "related_concepts": [],
+    "notes": [
+      "This rule is scoped to the ordinary road-vehicle noun sense of car."
+    ]
+  },
+  "supplementary": {
+    "historical_notes": [],
+    "regional_variations": []
+  }
+}
