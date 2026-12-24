@@ -56,7 +56,7 @@
       "priority_tier": "unassigned",
       "content_path": "data/vocabulary/en/apple.json",
       "sense_count": 1,
-      "word_form_count": 0,
+      "word_form_count": 4,
       "coverage_status": {
         "educational": "in_progress",
         "research": "not_researched",
