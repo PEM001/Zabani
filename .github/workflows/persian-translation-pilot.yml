@@ -48,12 +48,14 @@ jobs:
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           ZABANI_LLM_MODEL: ${{ vars.ZABANI_LLM_MODEL || 'gpt-4.1-mini' }}
+          MAX_TASKS: ${{ inputs.max_tasks }}
+          REQUESTS_PER_MINUTE: ${{ inputs.requests_per_minute }}
         run: |
           python tools/translate_persian_batch.py \
             --queue build/translation-queue/persian-translation-tasks.jsonl \
             --output build/translation-output/machine-drafts.jsonl \
-            --max-tasks "${{ inputs.max_tasks }}" \
-            --requests-per-minute "${{ inputs.requests_per_minute }}" \
+            --max-tasks "$MAX_TASKS" \
+            --requests-per-minute "$REQUESTS_PER_MINUTE" \
             --checkpoint-every 5
       - name: Validate pilot submissions
         if: always() && hashFiles('build/translation-output/machine-drafts.jsonl') != ''
