@@ -191,42 +191,134 @@ def make_candidate(row: dict[str, Any], source_edition: str) -> dict[str, Any] |
         "canonical_promotion": "prohibited_until_license_review_and_editorial_validation",
     }
 
+def _source_identity(path: Path) -> dict[str, Any]:
+    stat = path.stat()
+    return {
+        "path": str(path.resolve()),
+        "size_bytes": stat.st_size,
+        "mtime_ns": stat.st_mtime_ns,
+    }
+
+
+def _write_checkpoint(path: Path, payload: dict[str, Any]) -> None:
+    temporary = path.with_name(path.name + ".tmp")
+    with temporary.open("w", encoding="utf-8") as handle:
+        json.dump(payload, handle, ensure_ascii=False, indent=2)
+        handle.write("\n")
+        handle.flush()
+    temporary.replace(path)
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--input", required=True, help="Wiktextract JSONL or JSONL.gz file")
     parser.add_argument("--output", required=True, help="Output candidate JSONL file")
     parser.add_argument("--limit", type=int, default=0, help="Maximum accepted candidates; 0 means no limit")
     parser.add_argument("--word", action="append", default=[], help="Only process this headword (repeatable)")
-    parser.add_argument("--edition", default="enwiktionary", help="Source Wiktionary edition label")
+    parser.add_argument("--edition", default="enwiktionary", choices=sorted(EDITION_CONFIG), help="Source Wiktionary edition label")
+    parser.add_argument("--checkpoint", help="Checkpoint JSON path; enables crash-safe resume")
+    parser.add_argument("--checkpoint-every", type=int, default=10000, help="Persist checkpoint every N scanned source rows")
+    parser.add_argument("--resume", action="store_true", help="Resume from an existing checkpoint and append to its output")
     args = parser.parse_args()
     source, target = Path(args.input), Path(args.output)
+    checkpoint = Path(args.checkpoint) if args.checkpoint else None
     if not source.is_file():
         parser.error(f"input file does not exist: {source}")
-    if target.exists():
+    if args.limit < 0 or args.checkpoint_every < 1:
+        parser.error("--limit must be >= 0 and --checkpoint-every must be >= 1")
+    if args.resume and checkpoint is None:
+        parser.error("--resume requires --checkpoint")
+    if checkpoint is None and args.resume:
+        parser.error("--resume requires --checkpoint")
+    if checkpoint is None and target.exists():
         parser.error(f"output already exists (refusing overwrite): {target}")
-    wanted = {norm(x) for x in args.word}
-    count = scanned = 0
+    if checkpoint is not None and checkpoint.exists() and not args.resume:
+        parser.error(f"checkpoint already exists (use --resume): {checkpoint}")
+    if args.resume and (not checkpoint.is_file() or not target.is_file()):
+        parser.error("--resume requires both an existing checkpoint and output file")
+
+    wanted = sorted({norm(x) for x in args.word})
+    config = {
+        "edition": args.edition,
+        "wanted_words": wanted,
+        "limit": args.limit,
+        "source": _source_identity(source),
+    }
+    scanned = count = output_bytes = 0
+    completed = False
+    if args.resume:
+        try:
+            state = json.loads(checkpoint.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError) as exc:
+            parser.error(f"cannot read checkpoint: {exc}")
+        if state.get("config") != config:
+            parser.error("checkpoint does not match input file, edition, word filter or limit")
+        if state.get("completed"):
+            parser.error("checkpoint is already complete; refusing duplicate processing")
+        scanned = int(state.get("scanned_rows", 0))
+        count = int(state.get("candidate_records", 0))
+        output_bytes = int(state.get("output_bytes", 0))
+        if min(scanned, count, output_bytes) < 0:
+            parser.error("checkpoint contains invalid negative counters")
+        if target.stat().st_size < output_bytes:
+            parser.error("output is shorter than the last committed checkpoint")
+        # Discard any writes made after the last durable checkpoint.
+        with target.open("r+b") as handle:
+            handle.truncate(output_bytes)
+
     target.parent.mkdir(parents=True, exist_ok=True)
+    if checkpoint:
+        checkpoint.parent.mkdir(parents=True, exist_ok=True)
+    mode = "a" if args.resume else "x"
+    since_checkpoint = 0
     try:
-        with target.open("x", encoding="utf-8") as out:
+        with target.open(mode, encoding="utf-8") as out:
             for row in iter_rows(source):
+                if scanned < (int(state.get("scanned_rows", 0)) if args.resume else 0):
+                    scanned += 1
+                    continue
                 scanned += 1
-                if wanted and norm(str(row.get("word", ""))) not in wanted:
-                    continue
-                candidate = make_candidate(row, args.edition)
-                if candidate is None:
-                    continue
-                out.write(json.dumps(candidate, ensure_ascii=False, separators=(",", ":")) + "\n")
-                count += 1
+                if not wanted or norm(str(row.get("word", ""))) in wanted:
+                    candidate = make_candidate(row, args.edition)
+                    if candidate is not None:
+                        out.write(json.dumps(candidate, ensure_ascii=False, separators=(",", ":")) + "\n")
+                        count += 1
+                since_checkpoint += 1
                 if args.limit and count >= args.limit:
+                    completed = True
                     break
+                if checkpoint and since_checkpoint >= args.checkpoint_every:
+                    out.flush()
+                    import os
+                    os.fsync(out.fileno())
+                    output_bytes = out.tell()
+                    _write_checkpoint(checkpoint, {
+                        "checkpoint_version": 1, "config": config,
+                        "scanned_rows": scanned, "candidate_records": count,
+                        "output_bytes": output_bytes, "completed": False,
+                    })
+                    since_checkpoint = 0
+            else:
+                completed = True
+            out.flush()
+            import os
+            os.fsync(out.fileno())
+            output_bytes = out.tell()
+        if checkpoint:
+            _write_checkpoint(checkpoint, {
+                "checkpoint_version": 1, "config": config,
+                "scanned_rows": scanned, "candidate_records": count,
+                "output_bytes": output_bytes, "completed": completed,
+            })
     except Exception:
-        if target.exists():
+        if checkpoint is None and target.exists():
             target.unlink()
         raise
     print(json.dumps({
         "source_file": str(source), "scanned_rows": scanned,
         "candidate_records": count, "output_file": str(target),
+        "checkpoint_file": str(checkpoint) if checkpoint else None,
+        "completed": completed,
         "status": "review_only_not_canonical",
         "license": SOURCE_LICENSE,
     }, ensure_ascii=False))
