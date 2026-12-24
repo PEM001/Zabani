@@ -1,0 +1,155 @@
+{
+  "id": "ex-en-car-c1-0004",
+  "entity_type": "example",
+  "schema_version": "1.0.0",
+  "content_version": 1,
+  "lifecycle_status": "draft",
+  "created_at": "2026-12-24T00:00:00Z",
+  "updated_at": "2026-12-24T00:00:00Z",
+  "language_context": {
+    "target_language": "en",
+    "supported_explanation_languages": [
+      "fa-IR"
+    ]
+  },
+  "provenance": {
+    "created_by": "Zabani editorial seed",
+    "sources": [],
+    "review": {
+      "review_status": "not_reviewed",
+      "notes": "Original editorial example; pending linguistic and pedagogical review."
+    }
+  },
+  "coverage": {
+    "educational": {
+      "status": "in_progress"
+    },
+    "research": {
+      "status": "not_researched"
+    },
+    "publication_readiness": {
+      "status": "not_started"
+    }
+  },
+  "primary": {
+    "text": "The legislation imposes stricter emissions standards on car manufacturers.",
+    "target_language": "en",
+    "translations": [
+      {
+        "language": "fa-IR",
+        "text": "این قانون استانداردهای سخت‌گیرانه‌تری برای آلایندگی بر خودروسازان اعمال می‌کند.",
+        "translation_style": "natural"
+      }
+    ],
+    "cefr": "C1",
+    "difficulty": "advanced",
+    "sense_refs": [
+      {
+        "entry_id": "voc-en-car-0001",
+        "sense_id": "sen-car-noun-001"
+      }
+    ]
+  },
+  "details": {
+    "tokens": [
+      {
+        "token_id": "tok-ex-en-car-c1-0004-1",
+        "surface": "The",
+        "normalized": "the",
+        "sequence": 0,
+        "start_offset": 0,
+        "end_offset": 3,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-c1-0004-2",
+        "surface": "legislation",
+        "normalized": "legislation",
+        "sequence": 1,
+        "start_offset": 4,
+        "end_offset": 15,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-c1-0004-3",
+        "surface": "imposes",
+        "normalized": "imposes",
+        "sequence": 2,
+        "start_offset": 16,
+        "end_offset": 23,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-c1-0004-4",
+        "surface": "stricter",
+        "normalized": "stricter",
+        "sequence": 3,
+        "start_offset": 24,
+        "end_offset": 32,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-c1-0004-5",
+        "surface": "emissions",
+        "normalized": "emissions",
+        "sequence": 4,
+        "start_offset": 33,
+        "end_offset": 42,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-c1-0004-6",
+        "surface": "standards",
+        "normalized": "standards",
+        "sequence": 5,
+        "start_offset": 43,
+        "end_offset": 52,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-c1-0004-7",
+        "surface": "on",
+        "normalized": "on",
+        "sequence": 6,
+        "start_offset": 53,
+        "end_offset": 55,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-c1-0004-8",
+        "surface": "car",
+        "normalized": "car",
+        "sequence": 7,
+        "start_offset": 56,
+        "end_offset": 59,
+        "token_kind": "word",
+        "vocabulary_ref": {
+          "entity_type": "vocabulary_entry",
+          "id": "voc-en-car-0001"
+        },
+        "sense_ref": {
+          "entry_id": "voc-en-car-0001",
+          "sense_id": "sen-car-noun-001"
+        }
+      },
+      {
+        "token_id": "tok-ex-en-car-c1-0004-9",
+        "surface": "manufacturers",
+        "normalized": "manufacturers",
+        "sequence": 8,
+        "start_offset": 60,
+        "end_offset": 73,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-c1-0004-10",
+        "surface": ".",
+        "sequence": 9,
+        "start_offset": 73,
+        "end_offset": 74,
+        "token_kind": "punctuation"
+      }
+    ]
+  },
+  "supplementary": {}
+}
