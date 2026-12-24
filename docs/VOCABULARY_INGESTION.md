@@ -124,3 +124,16 @@ The raw source is a rolling Kaikki.org download, not a version-pinned URL. The i
 
 
 To start the full import, open the repository's **Actions → Validate content → Run workflow**, enable `run_full_english_import`, and leave `resume_from_run_id` empty. If a run fails after the checkpoint artifact is saved, start another workflow run with the same full-import option and set `resume_from_run_id` to the failed run's numeric Actions run ID. The workflow downloads the saved candidate JSONL and checkpoint, downloads the current source again, verifies the exact SHA-256 snapshot, then resumes from the last durable checkpoint or reuses a completed candidate import. The failed run's checkpoint artifact is retained for seven days. Do not use a different source snapshot when resuming.
+
+
+### Completed full English-edition source import (2026-12-24)
+
+A full run against the Kaikki.org English Wiktionary raw Wiktextract snapshot completed successfully in GitHub Actions run [51537929639](https://github.com/PEM001/Zabani/actions/runs/51537929639). The downloaded compressed source snapshot SHA-256 was `5ff2c072f8099f2d2ce484bd6957bf179f046d2ad37bc36555edf8bb84cb5291`.
+
+The importer scanned 11,121,531 source rows and emitted 1,279,705 accepted English lexical candidate rows. Disk-backed grouping produced 1,262,291 lexical review packages, containing 1,495,025 distinct source senses and 706,464 source examples. This is a source snapshot count, not a claim that the project now has 1.26 million verified dictionary entries or publication-ready learner records.
+
+The resulting review-only package, candidate JSONL, checkpoint and source checksum are preserved in the [`wiktextract-en-review-batch` Actions artifact](https://github.com/PEM001/Zabani/actions/runs/51537929639/artifacts/17748487812), retained until 2027-01-23. The run created zero canonical vocabulary records, zero Persian translations and zero corpus-frequency ranks. All 1,495,025 sense-specific Persian translation tasks remain open; source/license and editorial review are still required.
+
+The 200,000-row bounded run was also completed successfully in [run 51537144457](https://github.com/PEM001/Zabani/actions/runs/51537144457), yielding 197,269 grouped lexical identities. It served as a capacity and throughput check before the full snapshot run.
+
+After the successful full import, the workflow's bulk job was returned to manual-only execution so ordinary pushes do not repeatedly download and process the full source dump. The first-200k validation job is pinned to its original commit and will not rerun on later pushes.
