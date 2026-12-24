@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Aggregate raw Wiktextract candidates into reviewable lexical dossiers.
+"""Aggregate raw Wiktextract candidates into reviewable dossiers with disk-backed grouping.
 
 This tool groups senses by lexical identity (headword, POS, edition, etymology
 number), deduplicates source payloads, and creates explicit Persian translation
@@ -163,51 +163,96 @@ def main() -> int:
     parser.add_argument("--input", required=True, help="Candidate JSONL from import_wiktextract.py")
     parser.add_argument("--output", required=True, help="Grouped review-package JSONL")
     parser.add_argument("--summary", required=True, help="Summary JSON")
+    parser.add_argument("--work-db", help="Optional SQLite work database path; otherwise a temporary on-disk database is used")
     args = parser.parse_args()
     source, output, summary = Path(args.input), Path(args.output), Path(args.summary)
     if not source.is_file():
         parser.error(f"input file does not exist: {source}")
     if output.exists() or summary.exists():
         parser.error("refusing to overwrite an existing output or summary")
-    groups: dict[tuple[str, str, str, str], list[dict[str, Any]]] = defaultdict(list)
-    scanned = 0
-    for row in read_jsonl(source):
-        if row.get("record_type") != "wiktextract_lexical_candidate":
-            raise ValueError(f"row {scanned + 1}: unexpected record_type")
-        if not row.get("headword") or not row.get("normalized_headword"):
-            raise ValueError(f"row {scanned + 1}: missing lexical identity")
-        groups[lexical_key(row)].append(row)
-        scanned += 1
-    packages = [make_group(rows) for _, rows in sorted(groups.items())]
-    packages.sort(key=lambda item: (-item["metrics"]["evidence_coverage_score"], item["normalized_headword"], item["part_of_speech"], item["candidate_id"]))
+    if args.work_db and Path(args.work_db).exists():
+        parser.error("refusing to overwrite an existing work database")
+
     output.parent.mkdir(parents=True, exist_ok=True)
     summary.parent.mkdir(parents=True, exist_ok=True)
+    temporary = tempfile.TemporaryDirectory(prefix="zabani-wiktextract-") if not args.work_db else None
+    db_path = Path(args.work_db) if args.work_db else Path(temporary.name) / "review.sqlite3"
+    scanned = 0
     try:
-        with output.open("x", encoding="utf-8") as handle:
-            for package in packages:
-                handle.write(json.dumps(package, ensure_ascii=False, separators=(",", ":")) + "\n")
-        totals = {
-            "input_candidate_rows": scanned,
-            "grouped_lexical_identities": len(packages),
-            "source_senses": sum(p["metrics"]["distinct_senses"] for p in packages),
-            "translation_tasks": sum(len(p["translation_tasks"]) for p in packages),
-            "source_examples": sum(p["metrics"]["source_examples"] for p in packages),
-            "canonical_records_created": 0,
-            "frequency_ranks_assigned": 0,
-            "translation_policy": "no_machine_or_human translation supplied by this tool; all tasks remain open",
-            "priority_policy": "evidence coverage heuristic only; not a frequency estimate",
-            "status": "review_only_not_canonical",
-            "output_file": str(output),
-        }
-        with summary.open("x", encoding="utf-8") as handle:
-            json.dump(totals, handle, ensure_ascii=False, indent=2)
-            handle.write("\n")
+        with sqlite3.connect(db_path) as db:
+            db.execute("PRAGMA journal_mode=WAL")
+            db.execute("PRAGMA synchronous=NORMAL")
+            db.execute("""CREATE TABLE candidates (
+                edition TEXT NOT NULL, headword TEXT NOT NULL, pos TEXT NOT NULL,
+                etymology TEXT NOT NULL, payload TEXT NOT NULL)""")
+            db.execute("""CREATE TABLE packages (
+                score INTEGER NOT NULL, normalized TEXT NOT NULL, pos TEXT NOT NULL,
+                candidate_id TEXT NOT NULL, payload TEXT NOT NULL)""")
+            insert = "INSERT INTO candidates VALUES (?, ?, ?, ?, ?)"
+            batch = []
+            for row in read_jsonl(source):
+                if row.get("record_type") != "wiktextract_lexical_candidate":
+                    raise ValueError(f"row {scanned + 1}: unexpected record_type")
+                if not row.get("headword") or not row.get("normalized_headword"):
+                    raise ValueError(f"row {scanned + 1}: missing lexical identity")
+                batch.append((*lexical_key(row), stable_json(row)))
+                scanned += 1
+                if len(batch) >= 1000:
+                    db.executemany(insert, batch)
+                    batch.clear()
+            if batch:
+                db.executemany(insert, batch)
+            db.execute("CREATE INDEX candidate_identity ON candidates(edition, headword, pos, etymology)")
+            identity_query = """SELECT edition, headword, pos, etymology
+                                FROM candidates GROUP BY edition, headword, pos, etymology
+                                ORDER BY edition, headword, pos, etymology"""
+            identity_count = 0
+            for key in db.execute(identity_query):
+                rows = [json.loads(item[0]) for item in db.execute(
+                    """SELECT payload FROM candidates
+                       WHERE edition=? AND headword=? AND pos=? AND etymology=?
+                       ORDER BY rowid""", key)]
+                package = make_group(rows)
+                metrics = package["metrics"]
+                db.execute("INSERT INTO packages VALUES (?, ?, ?, ?, ?)", (
+                    metrics["evidence_coverage_score"], package["normalized_headword"],
+                    str(package["part_of_speech"] or ""), package["candidate_id"],
+                    stable_json(package)))
+                identity_count += 1
+                if identity_count % 1000 == 0:
+                    db.commit()
+            db.commit()
+            totals = {
+                "input_candidate_rows": scanned,
+                "grouped_lexical_identities": identity_count,
+                "source_senses": db.execute("SELECT COALESCE(SUM(json_extract(payload, '$.metrics.distinct_senses')), 0) FROM packages").fetchone()[0],
+                "translation_tasks": db.execute("SELECT COALESCE(SUM(json_array_length(json_extract(payload, '$.translation_tasks'))), 0) FROM packages").fetchone()[0],
+                "source_examples": db.execute("SELECT COALESCE(SUM(json_extract(payload, '$.metrics.source_examples')), 0) FROM packages").fetchone()[0],
+                "canonical_records_created": 0,
+                "frequency_ranks_assigned": 0,
+                "translation_policy": "no machine_or_human translation supplied by this tool; all tasks remain open",
+                "priority_policy": "evidence coverage heuristic only; not a frequency estimate",
+                "status": "review_only_not_canonical",
+                "output_file": str(output),
+                "grouping_engine": "sqlite_disk_backed_one_lexical_identity_at_a_time",
+            }
+            with output.open("x", encoding="utf-8") as handle:
+                cursor = db.execute("""SELECT payload FROM packages
+                    ORDER BY score DESC, normalized ASC, pos ASC, candidate_id ASC""")
+                for (payload,) in cursor:
+                    handle.write(payload + "\\n")
+            with summary.open("x", encoding="utf-8") as handle:
+                json.dump(totals, handle, ensure_ascii=False, indent=2)
+                handle.write("\\n")
+        print(json.dumps(totals, ensure_ascii=False))
+        return 0
     except Exception:
         output.unlink(missing_ok=True)
         summary.unlink(missing_ok=True)
         raise
-    print(json.dumps(totals, ensure_ascii=False))
-    return 0
+    finally:
+        if temporary:
+            temporary.cleanup()
 
 if __name__ == "__main__":
     raise SystemExit(main())
