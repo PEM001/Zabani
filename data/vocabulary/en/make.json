@@ -1,0 +1,93 @@
+{
+  "id": "voc-en-make-0001",
+  "entity_type": "vocabulary_entry",
+  "schema_version": "1.0.0",
+  "content_version": 1,
+  "lifecycle_status": "draft",
+  "created_at": "2026-12-24T00:00:00Z",
+  "updated_at": "2026-12-24T00:00:00Z",
+  "language_context": {
+    "target_language": "en",
+    "supported_explanation_languages": [
+      "fa-IR"
+    ]
+  },
+  "provenance": {
+    "created_by": "Zabani editorial seed",
+    "sources": [],
+    "review": {
+      "review_status": "not_reviewed",
+      "notes": "Original learner-oriented draft; requires dictionary/corpus verification and editorial review."
+    }
+  },
+  "coverage": {
+    "educational": {
+      "status": "in_progress",
+      "notes": "Core learner sense, Persian translation and one linked example drafted; additional senses and learning sections remain to be developed."
+    },
+    "research": {
+      "status": "not_researched",
+      "notes": "No external dictionary or corpus evidence attached; frequency is not asserted."
+    },
+    "publication_readiness": {
+      "status": "not_started",
+      "notes": "Draft only; not approved for publication."
+    }
+  },
+  "primary": {
+    "headword": "make",
+    "normalized_headword": "make",
+    "entry_kind": "lexeme",
+    "senses": [
+      {
+        "sense_id": "sen-make-001",
+        "display_order": 1,
+        "part_of_speech": [
+          "verb"
+        ],
+        "definition": "To create, produce, or prepare something.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "ساختن؛ درست کردن"
+          }
+        ],
+        "register": [
+          "neutral"
+        ],
+        "countability": "not_applicable",
+        "transitivity": "unknown",
+        "educational_priority": "essential",
+        "cefr_relevance": [
+          "A1",
+          "A2"
+        ],
+        "example_policy": {
+          "target_count": 20,
+          "actual_count": 1,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 1,
+            "A2": 0,
+            "B1": 0,
+            "B2": 0,
+            "C1": 0,
+            "C2": 0
+          }
+        },
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-make-a1-0001"
+          }
+        ]
+      }
+    ]
+  },
+  "details": {},
+  "supplementary": {
+    "editorial_notes": [
+      "Initial high-utility vocabulary batch. Translation is sense-specific. No corpus rank is claimed."
+    ]
+  }
+}
