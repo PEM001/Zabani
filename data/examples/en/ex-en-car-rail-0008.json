@@ -1,0 +1,155 @@
+{
+  "id": "ex-en-car-rail-0008",
+  "entity_type": "example",
+  "schema_version": "1.0.0",
+  "content_version": 1,
+  "lifecycle_status": "draft",
+  "created_at": "2026-12-24T00:00:00Z",
+  "updated_at": "2026-12-24T00:00:00Z",
+  "language_context": {
+    "target_language": "en",
+    "supported_explanation_languages": [
+      "fa-IR"
+    ]
+  },
+  "provenance": {
+    "created_by": "Zabani editorial seed",
+    "sources": [],
+    "review": {
+      "review_status": "not_reviewed",
+      "notes": "Original editorial example; pending linguistic, domain and pedagogical review."
+    }
+  },
+  "coverage": {
+    "educational": {
+      "status": "in_progress"
+    },
+    "research": {
+      "status": "not_researched"
+    },
+    "publication_readiness": {
+      "status": "not_started"
+    }
+  },
+  "primary": {
+    "text": "A guard inspected every car before the train departed.",
+    "target_language": "en",
+    "translations": [
+      {
+        "language": "fa-IR",
+        "text": "مأمور پیش از حرکت قطار، تک‌تک واگن‌ها را بازرسی کرد.",
+        "translation_style": "natural"
+      }
+    ],
+    "cefr": "B2",
+    "difficulty": "challenging",
+    "sense_refs": [
+      {
+        "entry_id": "voc-en-car-0001",
+        "sense_id": "sen-car-noun-002"
+      }
+    ]
+  },
+  "details": {
+    "tokens": [
+      {
+        "token_id": "tok-ex-en-car-rail-0008-1",
+        "surface": "A",
+        "normalized": "a",
+        "sequence": 0,
+        "start_offset": 0,
+        "end_offset": 1,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-rail-0008-2",
+        "surface": "guard",
+        "normalized": "guard",
+        "sequence": 1,
+        "start_offset": 2,
+        "end_offset": 7,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-rail-0008-3",
+        "surface": "inspected",
+        "normalized": "inspected",
+        "sequence": 2,
+        "start_offset": 8,
+        "end_offset": 17,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-rail-0008-4",
+        "surface": "every",
+        "normalized": "every",
+        "sequence": 3,
+        "start_offset": 18,
+        "end_offset": 23,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-rail-0008-5",
+        "surface": "car",
+        "normalized": "car",
+        "sequence": 4,
+        "start_offset": 24,
+        "end_offset": 27,
+        "token_kind": "word",
+        "vocabulary_ref": {
+          "entity_type": "vocabulary_entry",
+          "id": "voc-en-car-0001"
+        },
+        "sense_ref": {
+          "entry_id": "voc-en-car-0001",
+          "sense_id": "sen-car-noun-002"
+        }
+      },
+      {
+        "token_id": "tok-ex-en-car-rail-0008-6",
+        "surface": "before",
+        "normalized": "before",
+        "sequence": 5,
+        "start_offset": 28,
+        "end_offset": 34,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-rail-0008-7",
+        "surface": "the",
+        "normalized": "the",
+        "sequence": 6,
+        "start_offset": 35,
+        "end_offset": 38,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-rail-0008-8",
+        "surface": "train",
+        "normalized": "train",
+        "sequence": 7,
+        "start_offset": 39,
+        "end_offset": 44,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-rail-0008-9",
+        "surface": "departed",
+        "normalized": "departed",
+        "sequence": 8,
+        "start_offset": 45,
+        "end_offset": 53,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-rail-0008-10",
+        "surface": ".",
+        "sequence": 9,
+        "start_offset": 53,
+        "end_offset": 54,
+        "token_kind": "punctuation"
+      }
+    ]
+  },
+  "supplementary": {}
+}
