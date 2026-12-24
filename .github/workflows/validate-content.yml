@@ -178,7 +178,7 @@ jobs:
           retention-days: 14
 
   wiktextract-en-bulk:
-    if: (github.event_name == 'workflow_dispatch' && inputs.run_full_english_import) || github.event_name == 'push'
+    if: github.event_name == 'workflow_dispatch' && inputs.run_full_english_import
     runs-on: ubuntu-latest
     timeout-minutes: 360
     steps:
