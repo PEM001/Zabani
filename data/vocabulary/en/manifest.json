@@ -4,7 +4,7 @@
   "schema_version": "1.0.0",
   "dataset_status": "pilot",
   "generated_at": "2026-12-23T00:00:00Z",
-  "description": "Five pilot lexical entries used to exercise the initial vocabulary model. These are draft records, not a complete or publication-approved dictionary dataset.",
+  "description": "Expanded English starter vocabulary dataset: foundational everyday nouns, verbs and adjectives. Draft records require review.",
   "entries": [
     {
       "id": "voc-en-break-0001",
@@ -34,6 +34,126 @@
       "id": "voc-en-leg-0001",
       "path": "leg.json",
       "headword": "leg",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-home-0001",
+      "path": "home.json",
+      "headword": "home",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-family-0001",
+      "path": "family.json",
+      "headword": "family",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-food-0001",
+      "path": "food.json",
+      "headword": "food",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-water-0001",
+      "path": "water.json",
+      "headword": "water",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-work-0001",
+      "path": "work.json",
+      "headword": "work",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-school-0001",
+      "path": "school.json",
+      "headword": "school",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-time-0001",
+      "path": "time.json",
+      "headword": "time",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-day-0001",
+      "path": "day.json",
+      "headword": "day",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-people-0001",
+      "path": "people.json",
+      "headword": "people",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-make-0001",
+      "path": "make.json",
+      "headword": "make",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-take-0001",
+      "path": "take.json",
+      "headword": "take",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-have-0001",
+      "path": "have.json",
+      "headword": "have",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-get-0001",
+      "path": "get.json",
+      "headword": "get",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-come-0001",
+      "path": "come.json",
+      "headword": "come",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-see-0001",
+      "path": "see.json",
+      "headword": "see",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-know-0001",
+      "path": "know.json",
+      "headword": "know",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-think-0001",
+      "path": "think.json",
+      "headword": "think",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-want-0001",
+      "path": "want.json",
+      "headword": "want",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-need-0001",
+      "path": "need.json",
+      "headword": "need",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-good-0001",
+      "path": "good.json",
+      "headword": "good",
       "status": "draft"
     }
   ],
