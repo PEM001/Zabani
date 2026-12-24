@@ -1,0 +1,119 @@
+{
+  "id": "ex-en-car-a1-0004",
+  "entity_type": "example",
+  "schema_version": "1.0.0",
+  "content_version": 1,
+  "lifecycle_status": "draft",
+  "created_at": "2026-12-24T00:00:00Z",
+  "updated_at": "2026-12-24T00:00:00Z",
+  "language_context": {
+    "target_language": "en",
+    "supported_explanation_languages": [
+      "fa-IR"
+    ]
+  },
+  "provenance": {
+    "created_by": "Zabani editorial seed",
+    "sources": [],
+    "review": {
+      "review_status": "not_reviewed",
+      "notes": "Original editorial example; pending linguistic and pedagogical review."
+    }
+  },
+  "coverage": {
+    "educational": {
+      "status": "in_progress"
+    },
+    "research": {
+      "status": "not_researched"
+    },
+    "publication_readiness": {
+      "status": "not_started"
+    }
+  },
+  "primary": {
+    "text": "We have a small car.",
+    "target_language": "en",
+    "translations": [
+      {
+        "language": "fa-IR",
+        "text": "ما یک ماشین کوچک داریم.",
+        "translation_style": "natural"
+      }
+    ],
+    "cefr": "A1",
+    "difficulty": "easy",
+    "sense_refs": [
+      {
+        "entry_id": "voc-en-car-0001",
+        "sense_id": "sen-car-noun-001"
+      }
+    ]
+  },
+  "details": {
+    "tokens": [
+      {
+        "token_id": "tok-ex-en-car-a1-0004-1",
+        "surface": "We",
+        "normalized": "we",
+        "sequence": 0,
+        "start_offset": 0,
+        "end_offset": 2,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-a1-0004-2",
+        "surface": "have",
+        "normalized": "have",
+        "sequence": 1,
+        "start_offset": 3,
+        "end_offset": 7,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-a1-0004-3",
+        "surface": "a",
+        "normalized": "a",
+        "sequence": 2,
+        "start_offset": 8,
+        "end_offset": 9,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-a1-0004-4",
+        "surface": "small",
+        "normalized": "small",
+        "sequence": 3,
+        "start_offset": 10,
+        "end_offset": 15,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-a1-0004-5",
+        "surface": "car",
+        "normalized": "car",
+        "sequence": 4,
+        "start_offset": 16,
+        "end_offset": 19,
+        "token_kind": "word",
+        "vocabulary_ref": {
+          "entity_type": "vocabulary_entry",
+          "id": "voc-en-car-0001"
+        },
+        "sense_ref": {
+          "entry_id": "voc-en-car-0001",
+          "sense_id": "sen-car-noun-001"
+        }
+      },
+      {
+        "token_id": "tok-ex-en-car-a1-0004-6",
+        "surface": ".",
+        "sequence": 5,
+        "start_offset": 19,
+        "end_offset": 20,
+        "token_kind": "punctuation"
+      }
+    ]
+  },
+  "supplementary": {}
+}
