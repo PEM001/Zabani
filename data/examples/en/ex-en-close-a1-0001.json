@@ -32,13 +32,13 @@
     }
   },
   "primary": {
-    "text": "I close every day.",
+    "text": "Please close the door quietly.",
     "target_language": "en",
     "translations": [
       {
         "language": "fa-IR",
-        "text": "من هر روز بستن.",
-        "translation_style": "learner_friendly"
+        "text": "لطفاً در را آرام ببند.",
+        "translation_style": "natural"
       }
     ],
     "cefr": "A1",
