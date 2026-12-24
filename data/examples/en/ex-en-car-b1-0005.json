@@ -1,0 +1,182 @@
+{
+  "id": "ex-en-car-b1-0005",
+  "entity_type": "example",
+  "schema_version": "1.0.0",
+  "content_version": 1,
+  "lifecycle_status": "draft",
+  "created_at": "2026-12-24T00:00:00Z",
+  "updated_at": "2026-12-24T00:00:00Z",
+  "language_context": {
+    "target_language": "en",
+    "supported_explanation_languages": [
+      "fa-IR"
+    ]
+  },
+  "provenance": {
+    "created_by": "Zabani editorial seed",
+    "sources": [],
+    "review": {
+      "review_status": "not_reviewed",
+      "notes": "Original editorial example; pending linguistic and pedagogical review."
+    }
+  },
+  "coverage": {
+    "educational": {
+      "status": "in_progress"
+    },
+    "research": {
+      "status": "not_researched"
+    },
+    "publication_readiness": {
+      "status": "not_started"
+    }
+  },
+  "primary": {
+    "text": "The car was damaged when a tree branch fell onto the roof.",
+    "target_language": "en",
+    "translations": [
+      {
+        "language": "fa-IR",
+        "text": "وقتی شاخهٔ درخت روی سقف افتاد، ماشین آسیب دید.",
+        "translation_style": "natural"
+      }
+    ],
+    "cefr": "B1",
+    "difficulty": "moderate",
+    "sense_refs": [
+      {
+        "entry_id": "voc-en-car-0001",
+        "sense_id": "sen-car-noun-001"
+      }
+    ]
+  },
+  "details": {
+    "tokens": [
+      {
+        "token_id": "tok-ex-en-car-b1-0005-1",
+        "surface": "The",
+        "normalized": "the",
+        "sequence": 0,
+        "start_offset": 0,
+        "end_offset": 3,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-b1-0005-2",
+        "surface": "car",
+        "normalized": "car",
+        "sequence": 1,
+        "start_offset": 4,
+        "end_offset": 7,
+        "token_kind": "word",
+        "vocabulary_ref": {
+          "entity_type": "vocabulary_entry",
+          "id": "voc-en-car-0001"
+        },
+        "sense_ref": {
+          "entry_id": "voc-en-car-0001",
+          "sense_id": "sen-car-noun-001"
+        }
+      },
+      {
+        "token_id": "tok-ex-en-car-b1-0005-3",
+        "surface": "was",
+        "normalized": "was",
+        "sequence": 2,
+        "start_offset": 8,
+        "end_offset": 11,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-b1-0005-4",
+        "surface": "damaged",
+        "normalized": "damaged",
+        "sequence": 3,
+        "start_offset": 12,
+        "end_offset": 19,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-b1-0005-5",
+        "surface": "when",
+        "normalized": "when",
+        "sequence": 4,
+        "start_offset": 20,
+        "end_offset": 24,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-b1-0005-6",
+        "surface": "a",
+        "normalized": "a",
+        "sequence": 5,
+        "start_offset": 25,
+        "end_offset": 26,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-b1-0005-7",
+        "surface": "tree",
+        "normalized": "tree",
+        "sequence": 6,
+        "start_offset": 27,
+        "end_offset": 31,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-b1-0005-8",
+        "surface": "branch",
+        "normalized": "branch",
+        "sequence": 7,
+        "start_offset": 32,
+        "end_offset": 38,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-b1-0005-9",
+        "surface": "fell",
+        "normalized": "fell",
+        "sequence": 8,
+        "start_offset": 39,
+        "end_offset": 43,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-b1-0005-10",
+        "surface": "onto",
+        "normalized": "onto",
+        "sequence": 9,
+        "start_offset": 44,
+        "end_offset": 48,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-b1-0005-11",
+        "surface": "the",
+        "normalized": "the",
+        "sequence": 10,
+        "start_offset": 49,
+        "end_offset": 52,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-b1-0005-12",
+        "surface": "roof",
+        "normalized": "roof",
+        "sequence": 11,
+        "start_offset": 53,
+        "end_offset": 57,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-b1-0005-13",
+        "surface": ".",
+        "sequence": 12,
+        "start_offset": 57,
+        "end_offset": 58,
+        "token_kind": "punctuation"
+      }
+    ]
+  },
+  "supplementary": {}
+}
