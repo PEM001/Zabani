@@ -86,3 +86,10 @@ The preparation step groups source rows by edition, normalized headword, part of
 The package priority metric is an editorial triage heuristic based on available source evidence (sense, example, form, pronunciation and relation coverage). It is **not** a corpus frequency score, CEFR level or learner-value claim. No ranking is represented as frequency. Source page, revision, dataset, license and attribution metadata are retained for audit.
 
 This command writes only review packages and a summary. It does not generate Persian translations, validate license compatibility, or promote records to the canonical dictionary. Translation tasks remain open until a translator supplies and a reviewer approves a sense-specific Persian rendering. Canonical promotion remains blocked pending source/license review, lexical identity review, Persian translation review and schema validation.
+
+
+## Live-source smoke test
+
+The CI workflow includes a bounded live-source smoke test using the small Simple English Wiktionary raw extract from Kaikki.org. It imports the first 1,000 accepted English lexical candidates, groups them, and audits provenance, pending Persian translations and promotion blocks. This tests the real source format without downloading the multi-gigabyte full English-edition dump or committing source data.
+
+The smoke-test edition is explicitly recorded as `simplewiktionary`, with its own source URL and Simple English Wiktionary page links. Its glosses are from the Simple English edition and are **not** treated as equivalent to the full English Wiktionary edition. The report is uploaded as a short-lived GitHub Actions artifact. Passing this smoke test validates the ingestion mechanics only; it does not establish lexical completeness, translation quality, corpus frequency or publication readiness.

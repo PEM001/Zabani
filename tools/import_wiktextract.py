@@ -18,6 +18,10 @@ from urllib.parse import quote
 
 SOURCE_NAME = "Wiktionary via Wiktextract / Kaikki.org"
 SOURCE_URL = "https://kaikki.org/dictionary/rawdata.html"
+EDITION_CONFIG = {
+    "enwiktionary": ("https://kaikki.org/dictionary/rawdata.html", "https://en.wiktionary.org/wiki/"),
+    "simplewiktionary": ("https://kaikki.org/simplewiktionary/rawdata.html", "https://simple.wiktionary.org/wiki/"),
+}
 SOURCE_LICENSE = "CC BY-SA 4.0 (Wiktionary text; verify applicable terms for each source contribution)"
 ATTRIBUTION = (
     "Derived from Wiktionary content extracted by Wiktextract. "
@@ -155,7 +159,10 @@ def make_candidate(row: dict[str, Any], source_edition: str) -> dict[str, Any] |
     senses = extract_senses(row)
     if not senses:
         return None
-    page = "https://en.wiktionary.org/wiki/" + quote(headword.replace(" ", "_"), safe="_()")
+    source_url, wiki_page_base = EDITION_CONFIG.get(
+        source_edition, (SOURCE_URL, "https://en.wiktionary.org/wiki/")
+    )
+    page = wiki_page_base + quote(headword.replace(" ", "_"), safe="_()")
     return {
         "candidate_schema_version": "1.0.0",
         "record_type": "wiktextract_lexical_candidate",
@@ -166,8 +173,8 @@ def make_candidate(row: dict[str, Any], source_edition: str) -> dict[str, Any] |
         "wiktionary_pos": pos_raw,
         "source_edition": source_edition,
         "source_page": page,
-        "source_dataset": SOURCE_NAME,
-        "source_dataset_url": SOURCE_URL,
+        "source_dataset": f"{SOURCE_NAME} ({source_edition})",
+        "source_dataset_url": source_url,
         "source_license": SOURCE_LICENSE,
         "attribution_notice": ATTRIBUTION,
         "source_revision": row.get("revision") or row.get("revision_id"),
