@@ -162,12 +162,13 @@ jobs:
           from pathlib import Path
           checkpoint = json.loads(Path("build/staging/import.checkpoint.json").read_text(encoding="utf-8"))
           source = Path("build/staging/enwiktionary-raw.jsonl.gz")
-          digest = hashlib.sha256(source.read_bytes()).hexdigest()
-          if checkpoint["config"]["source"]["sha256"] != digest:
+          digest = hashlib.sha256()
+          with source.open("rb") as handle:
+              for chunk in iter(lambda: handle.read(8 * 1024 * 1024), b""):
+                  digest.update(chunk)
+          if checkpoint["config"]["source"]["sha256"] != digest.hexdigest():
               raise SystemExit("Downloaded source snapshot differs from the saved checkpoint.")
-          if not checkpoint.get("completed"):
-              raise SystemExit("Checkpoint requires the importer resume command.")
-          print("The prior import completed; reusing its candidate JSONL.")
+          print("Source snapshot verified; continuing or reusing the saved import.")
           PY
           if [ "$(python -c "import json; print(str(json.load(open('build/staging/import.checkpoint.json'))['completed']).lower())")" = "false" ]; then
             python tools/import_wiktextract.py \
