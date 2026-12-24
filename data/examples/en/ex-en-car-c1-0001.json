@@ -1,0 +1,210 @@
+{
+  "id": "ex-en-car-c1-0001",
+  "entity_type": "example",
+  "schema_version": "1.0.0",
+  "content_version": 1,
+  "lifecycle_status": "draft",
+  "created_at": "2026-12-24T00:00:00Z",
+  "updated_at": "2026-12-24T00:00:00Z",
+  "language_context": {
+    "target_language": "en",
+    "supported_explanation_languages": [
+      "fa-IR"
+    ]
+  },
+  "provenance": {
+    "created_by": "Zabani editorial seed",
+    "sources": [],
+    "review": {
+      "review_status": "not_reviewed",
+      "notes": "Original editorial example; pending linguistic and pedagogical review."
+    }
+  },
+  "coverage": {
+    "educational": {
+      "status": "in_progress"
+    },
+    "research": {
+      "status": "not_researched"
+    },
+    "publication_readiness": {
+      "status": "not_started"
+    }
+  },
+  "primary": {
+    "text": "The car’s residual value depends not only on its mileage but also on its maintenance history.",
+    "target_language": "en",
+    "translations": [
+      {
+        "language": "fa-IR",
+        "text": "ارزش باقی‌ماندهٔ خودرو نه‌تنها به میزان کارکرد آن، بلکه به سابقهٔ نگهداری‌اش نیز بستگی دارد.",
+        "translation_style": "natural"
+      }
+    ],
+    "cefr": "C1",
+    "difficulty": "advanced",
+    "sense_refs": [
+      {
+        "entry_id": "voc-en-car-0001",
+        "sense_id": "sen-car-noun-001"
+      }
+    ]
+  },
+  "details": {
+    "tokens": [
+      {
+        "token_id": "tok-ex-en-car-c1-0001-1",
+        "surface": "The",
+        "normalized": "the",
+        "sequence": 0,
+        "start_offset": 0,
+        "end_offset": 3,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-c1-0001-2",
+        "surface": "car’s",
+        "normalized": "car’s",
+        "sequence": 1,
+        "start_offset": 4,
+        "end_offset": 9,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-c1-0001-3",
+        "surface": "residual",
+        "normalized": "residual",
+        "sequence": 2,
+        "start_offset": 10,
+        "end_offset": 18,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-c1-0001-4",
+        "surface": "value",
+        "normalized": "value",
+        "sequence": 3,
+        "start_offset": 19,
+        "end_offset": 24,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-c1-0001-5",
+        "surface": "depends",
+        "normalized": "depends",
+        "sequence": 4,
+        "start_offset": 25,
+        "end_offset": 32,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-c1-0001-6",
+        "surface": "not",
+        "normalized": "not",
+        "sequence": 5,
+        "start_offset": 33,
+        "end_offset": 36,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-c1-0001-7",
+        "surface": "only",
+        "normalized": "only",
+        "sequence": 6,
+        "start_offset": 37,
+        "end_offset": 41,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-c1-0001-8",
+        "surface": "on",
+        "normalized": "on",
+        "sequence": 7,
+        "start_offset": 42,
+        "end_offset": 44,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-c1-0001-9",
+        "surface": "its",
+        "normalized": "its",
+        "sequence": 8,
+        "start_offset": 45,
+        "end_offset": 48,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-c1-0001-10",
+        "surface": "mileage",
+        "normalized": "mileage",
+        "sequence": 9,
+        "start_offset": 49,
+        "end_offset": 56,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-c1-0001-11",
+        "surface": "but",
+        "normalized": "but",
+        "sequence": 10,
+        "start_offset": 57,
+        "end_offset": 60,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-c1-0001-12",
+        "surface": "also",
+        "normalized": "also",
+        "sequence": 11,
+        "start_offset": 61,
+        "end_offset": 65,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-c1-0001-13",
+        "surface": "on",
+        "normalized": "on",
+        "sequence": 12,
+        "start_offset": 66,
+        "end_offset": 68,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-c1-0001-14",
+        "surface": "its",
+        "normalized": "its",
+        "sequence": 13,
+        "start_offset": 69,
+        "end_offset": 72,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-c1-0001-15",
+        "surface": "maintenance",
+        "normalized": "maintenance",
+        "sequence": 14,
+        "start_offset": 73,
+        "end_offset": 84,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-c1-0001-16",
+        "surface": "history",
+        "normalized": "history",
+        "sequence": 15,
+        "start_offset": 85,
+        "end_offset": 92,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-c1-0001-17",
+        "surface": ".",
+        "sequence": 16,
+        "start_offset": 92,
+        "end_offset": 93,
+        "token_kind": "punctuation"
+      }
+    ]
+  },
+  "supplementary": {}
+}
