@@ -164,54 +164,20 @@
           }
         ]
       }
-    ],
-    "collocation_notes": [
-      {
-        "phrase": "read a book",
-        "sense_id": "sen-book-001",
-        "register": "neutral"
-      },
-      {
-        "phrase": "write a book",
-        "sense_id": "sen-book-001",
-        "register": "neutral"
-      },
-      {
-        "phrase": "open a book",
-        "sense_id": "sen-book-001",
-        "register": "neutral"
-      },
-      {
-        "phrase": "close a book",
-        "sense_id": "sen-book-001",
-        "register": "neutral"
-      },
-      {
-        "phrase": "book cover",
-        "sense_id": "sen-book-001",
-        "register": "neutral"
-      },
-      {
-        "phrase": "hardback book",
-        "sense_id": "sen-book-001",
-        "register": "neutral"
-      },
-      {
-        "phrase": "paperback book",
-        "sense_id": "sen-book-001",
-        "register": "neutral"
-      },
-      {
-        "phrase": "reference book",
-        "sense_id": "sen-book-001",
-        "register": "neutral"
-      }
     ]
   },
   "supplementary": {
     "editorial_notes": [
       "Collocations are learner-oriented candidates and require corpus/dictionary frequency verification before being labelled frequent.",
-      "Regional, historical, specialist and publication claims are not asserted without evidence."
+      "Regional, historical, specialist and publication claims are not asserted without evidence.",
+      "Collocation candidate: read a book. Frequency and sense fit require reference/corpus verification.",
+      "Collocation candidate: write a book. Frequency and sense fit require reference/corpus verification.",
+      "Collocation candidate: open a book. Frequency and sense fit require reference/corpus verification.",
+      "Collocation candidate: close a book. Frequency and sense fit require reference/corpus verification.",
+      "Collocation candidate: book cover. Frequency and sense fit require reference/corpus verification.",
+      "Collocation candidate: hardback book. Frequency and sense fit require reference/corpus verification.",
+      "Collocation candidate: paperback book. Frequency and sense fit require reference/corpus verification.",
+      "Collocation candidate: reference book. Frequency and sense fit require reference/corpus verification."
     ]
   },
   "vocabulary_dossier": {
@@ -414,6 +380,14 @@
           {
             "entity_type": "example",
             "id": "ex-en-book-a1-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-book-a1-0002"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-book-a2-0003"
           }
         ],
         "explanation": "Only explicitly authored content is represented; unresolved subtopics remain open."
@@ -460,25 +434,13 @@
         "group_id": "collocations",
         "title": "Collocations",
         "purpose": "Tracked coverage for Collocations",
-        "status": "in_progress",
+        "status": "pending_review",
         "subtopics": [
           {
-            "subtopic_id": "noun_collocations",
-            "title": "noun collocations",
-            "status": "not_researched",
-            "explanation": "Not yet independently researched or verified."
-          },
-          {
-            "subtopic_id": "verb_collocations",
-            "title": "verb collocations",
-            "status": "not_researched",
-            "explanation": "Not yet independently researched or verified."
-          },
-          {
-            "subtopic_id": "adjective_collocations",
-            "title": "adjective collocations",
-            "status": "not_researched",
-            "explanation": "Not yet independently researched or verified."
+            "subtopic_id": "collocation_candidates",
+            "title": "Learner-oriented collocation candidates",
+            "status": "pending_review",
+            "explanation": "Candidates recorded for review; no frequency claim is made."
           }
         ],
         "content_refs": [],
