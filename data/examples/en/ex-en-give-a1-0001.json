@@ -32,13 +32,13 @@
     }
   },
   "primary": {
-    "text": "I give every day.",
+    "text": "I give my friend a book.",
     "target_language": "en",
     "translations": [
       {
         "language": "fa-IR",
-        "text": "من هر روز دادن.",
-        "translation_style": "learner_friendly"
+        "text": "من به دوستم یک کتاب می‌دهم.",
+        "translation_style": "natural"
       }
     ],
     "cefr": "A1",
