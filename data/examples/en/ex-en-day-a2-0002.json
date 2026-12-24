@@ -1,0 +1,58 @@
+{
+  "id": "ex-en-day-a2-0002",
+  "entity_type": "example",
+  "schema_version": "1.0.0",
+  "content_version": 1,
+  "lifecycle_status": "draft",
+  "created_at": "2026-12-24T00:00:00Z",
+  "updated_at": "2026-12-24T00:00:00Z",
+  "language_context": {
+    "target_language": "en",
+    "supported_explanation_languages": [
+      "fa-IR"
+    ]
+  },
+  "provenance": {
+    "created_by": "Zabani editorial expansion",
+    "sources": [],
+    "review": {
+      "review_status": "not_reviewed",
+      "notes": "Draft example; independent language and translation review required."
+    }
+  },
+  "coverage": {
+    "educational": {
+      "status": "in_progress"
+    },
+    "research": {
+      "status": "not_researched"
+    },
+    "publication_readiness": {
+      "status": "not_started"
+    }
+  },
+  "primary": {
+    "text": "I called her the day after the meeting.",
+    "target_language": "en",
+    "translations": [
+      {
+        "language": "fa-IR",
+        "text": "روز بعد از جلسه به او زنگ زدم.",
+        "translation_style": "learner_friendly"
+      }
+    ],
+    "cefr": "A2",
+    "difficulty": "moderate",
+    "register": [
+      "neutral"
+    ],
+    "sense_refs": [
+      {
+        "entry_id": "voc-en-day-0001",
+        "sense_id": "sen-day-001"
+      }
+    ]
+  },
+  "details": {},
+  "supplementary": {}
+}
