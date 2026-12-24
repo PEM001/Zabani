@@ -32,13 +32,13 @@
     }
   },
   "primary": {
-    "text": "I do it usually.",
+    "text": "I usually take the bus to work.",
     "target_language": "en",
     "translations": [
       {
         "language": "fa-IR",
-        "text": "من این کار را معمولاً انجام می‌دهم.",
-        "translation_style": "learner_friendly"
+        "text": "من معمولاً برای رفتن به محل کار اتوبوس سوار می‌شوم.",
+        "translation_style": "natural"
       }
     ],
     "cefr": "A1",
