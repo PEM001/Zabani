@@ -28,6 +28,11 @@
           "type": "string",
           "minLength": 1
         },
+        "lexical_identity_key": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Stable editorial discriminator for genuinely independent homographs sharing the same normalized headword. Omit or use default for ordinary entries."
+        },
         "transliteration": {
           "type": "string"
         },
