@@ -59,12 +59,12 @@ class WiktextractAdapterTests(unittest.TestCase):
             second = self.sample()
             second["word"] = "samples"
             source.write_text(
-                json.dumps(first) + "\\n" + json.dumps(second) + "\\n",
+                json.dumps(first) + "\n" + json.dumps(second) + "\n",
                 encoding="utf-8",
             )
             first_candidate = module.make_candidate(first, "enwiktionary")
-            committed = json.dumps(first_candidate, ensure_ascii=False, separators=(",", ":")) + "\\n"
-            output.write_text(committed + '{"uncommitted":true}\\n', encoding="utf-8")
+            committed = json.dumps(first_candidate, ensure_ascii=False, separators=(",", ":")) + "\n"
+            output.write_text(committed + '{"uncommitted":true}\n', encoding="utf-8")
             config = {
                 "edition": "enwiktionary",
                 "wanted_words": [],
