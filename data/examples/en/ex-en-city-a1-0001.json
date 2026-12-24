@@ -32,13 +32,13 @@
     }
   },
   "primary": {
-    "text": "I have a city.",
+    "text": "I live in a busy city.",
     "target_language": "en",
     "translations": [
       {
         "language": "fa-IR",
-        "text": "من یک شهر دارم.",
-        "translation_style": "learner_friendly"
+        "text": "من در شهری شلوغ زندگی می‌کنم.",
+        "translation_style": "natural"
       }
     ],
     "cefr": "A1",
