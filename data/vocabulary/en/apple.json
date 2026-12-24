@@ -64,11 +64,11 @@
           "A2"
         ],
         "example_policy": {
-          "target_count": 6,
-          "actual_count": 6,
+          "target_count": 7,
+          "actual_count": 7,
           "coverage_status": "complete",
           "distribution": {
-            "A1": 3,
+            "A1": 4,
             "A2": 3,
             "B1": 0,
             "B2": 0,
@@ -80,6 +80,30 @@
           {
             "entity_type": "example",
             "id": "ex-en-apple-a1-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-apple-a1-0002"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-apple-a1-0003"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-apple-a1-0004"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-apple-a1-0005"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-apple-a1-0006"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-apple-a1-0007"
           }
         ],
         "notes": [
