@@ -1,0 +1,63 @@
+{
+  "id": "ex-en-close-deep-01",
+  "entity_type": "example",
+  "schema_version": "1.0.0",
+  "content_version": 1,
+  "lifecycle_status": "draft",
+  "created_at": "2026-12-24T16:50:00Z",
+  "updated_at": "2026-12-24T16:50:00Z",
+  "language_context": {
+    "target_language": "en",
+    "supported_explanation_languages": [
+      "fa-IR"
+    ]
+  },
+  "provenance": {
+    "created_by": "Zabani editorial",
+    "sources": [],
+    "review": {
+      "review_status": "not_reviewed",
+      "notes": "Original editorial example; independent naturalness and translation review remains pending."
+    }
+  },
+  "coverage": {
+    "educational": {
+      "status": "in_progress"
+    },
+    "research": {
+      "status": "not_researched"
+    },
+    "publication_readiness": {
+      "status": "not_started"
+    }
+  },
+  "primary": {
+    "text": "Please close the door when you leave.",
+    "target_language": "en",
+    "translations": [
+      {
+        "language": "fa-IR",
+        "text": "لطفاً وقتی بیرون می‌روی در را ببند.",
+        "translation_style": "natural"
+      }
+    ],
+    "cefr": "A1",
+    "difficulty": "easy",
+    "register": [
+      "neutral"
+    ],
+    "sense_refs": [
+      {
+        "entry_id": "voc-en-close-0001",
+        "sense_id": "sen-close-001"
+      }
+    ],
+    "source_ids": []
+  },
+  "details": {},
+  "supplementary": {
+    "context_notes": [
+      "Original Zabani example; sense assignment follows the cited dictionary distinction."
+    ]
+  }
+}
