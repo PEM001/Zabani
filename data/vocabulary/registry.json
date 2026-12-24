@@ -44,6 +44,106 @@
       }
     },
     {
+      "entry_id": "voc-en-come-0001",
+      "headword": "come",
+      "normalized_headword": "come",
+      "language_code": "en",
+      "entry_kind": "lexeme",
+      "lexical_identity_key": "default",
+      "duplicate_key": "en:come:default",
+      "lifecycle_status": "draft",
+      "production_status": "draft",
+      "priority_tier": "unassigned",
+      "content_path": "data/vocabulary/en/come.json",
+      "sense_count": 1,
+      "word_form_count": 0,
+      "coverage_status": {
+        "educational": "in_progress",
+        "research": "not_researched",
+        "publication_readiness": "not_started"
+      }
+    },
+    {
+      "entry_id": "voc-en-day-0001",
+      "headword": "day",
+      "normalized_headword": "day",
+      "language_code": "en",
+      "entry_kind": "lexeme",
+      "lexical_identity_key": "default",
+      "duplicate_key": "en:day:default",
+      "lifecycle_status": "draft",
+      "production_status": "draft",
+      "priority_tier": "unassigned",
+      "content_path": "data/vocabulary/en/day.json",
+      "sense_count": 1,
+      "word_form_count": 0,
+      "coverage_status": {
+        "educational": "in_progress",
+        "research": "not_researched",
+        "publication_readiness": "not_started"
+      }
+    },
+    {
+      "entry_id": "voc-en-family-0001",
+      "headword": "family",
+      "normalized_headword": "family",
+      "language_code": "en",
+      "entry_kind": "lexeme",
+      "lexical_identity_key": "default",
+      "duplicate_key": "en:family:default",
+      "lifecycle_status": "draft",
+      "production_status": "draft",
+      "priority_tier": "unassigned",
+      "content_path": "data/vocabulary/en/family.json",
+      "sense_count": 1,
+      "word_form_count": 0,
+      "coverage_status": {
+        "educational": "in_progress",
+        "research": "not_researched",
+        "publication_readiness": "not_started"
+      }
+    },
+    {
+      "entry_id": "voc-en-food-0001",
+      "headword": "food",
+      "normalized_headword": "food",
+      "language_code": "en",
+      "entry_kind": "lexeme",
+      "lexical_identity_key": "default",
+      "duplicate_key": "en:food:default",
+      "lifecycle_status": "draft",
+      "production_status": "draft",
+      "priority_tier": "unassigned",
+      "content_path": "data/vocabulary/en/food.json",
+      "sense_count": 1,
+      "word_form_count": 0,
+      "coverage_status": {
+        "educational": "in_progress",
+        "research": "not_researched",
+        "publication_readiness": "not_started"
+      }
+    },
+    {
+      "entry_id": "voc-en-get-0001",
+      "headword": "get",
+      "normalized_headword": "get",
+      "language_code": "en",
+      "entry_kind": "lexeme",
+      "lexical_identity_key": "default",
+      "duplicate_key": "en:get:default",
+      "lifecycle_status": "draft",
+      "production_status": "draft",
+      "priority_tier": "unassigned",
+      "content_path": "data/vocabulary/en/get.json",
+      "sense_count": 1,
+      "word_form_count": 0,
+      "coverage_status": {
+        "educational": "in_progress",
+        "research": "not_researched",
+        "publication_readiness": "not_started"
+      }
+    },
+    {
       "entry_id": "voc-en-go-0001",
       "headword": "go",
       "normalized_headword": "go",
@@ -57,6 +157,66 @@
       "content_path": "data/vocabulary/en/go.json",
       "sense_count": 5,
       "word_form_count": 5,
+      "coverage_status": {
+        "educational": "in_progress",
+        "research": "not_researched",
+        "publication_readiness": "not_started"
+      }
+    },
+    {
+      "entry_id": "voc-en-good-0001",
+      "headword": "good",
+      "normalized_headword": "good",
+      "language_code": "en",
+      "entry_kind": "lexeme",
+      "lexical_identity_key": "default",
+      "duplicate_key": "en:good:default",
+      "lifecycle_status": "draft",
+      "production_status": "draft",
+      "priority_tier": "unassigned",
+      "content_path": "data/vocabulary/en/good.json",
+      "sense_count": 1,
+      "word_form_count": 0,
+      "coverage_status": {
+        "educational": "in_progress",
+        "research": "not_researched",
+        "publication_readiness": "not_started"
+      }
+    },
+    {
+      "entry_id": "voc-en-have-0001",
+      "headword": "have",
+      "normalized_headword": "have",
+      "language_code": "en",
+      "entry_kind": "lexeme",
+      "lexical_identity_key": "default",
+      "duplicate_key": "en:have:default",
+      "lifecycle_status": "draft",
+      "production_status": "draft",
+      "priority_tier": "unassigned",
+      "content_path": "data/vocabulary/en/have.json",
+      "sense_count": 1,
+      "word_form_count": 0,
+      "coverage_status": {
+        "educational": "in_progress",
+        "research": "not_researched",
+        "publication_readiness": "not_started"
+      }
+    },
+    {
+      "entry_id": "voc-en-home-0001",
+      "headword": "home",
+      "normalized_headword": "home",
+      "language_code": "en",
+      "entry_kind": "lexeme",
+      "lexical_identity_key": "default",
+      "duplicate_key": "en:home:default",
+      "lifecycle_status": "draft",
+      "production_status": "draft",
+      "priority_tier": "unassigned",
+      "content_path": "data/vocabulary/en/home.json",
+      "sense_count": 1,
+      "word_form_count": 0,
       "coverage_status": {
         "educational": "in_progress",
         "research": "not_researched",
@@ -84,6 +244,26 @@
       }
     },
     {
+      "entry_id": "voc-en-know-0001",
+      "headword": "know",
+      "normalized_headword": "know",
+      "language_code": "en",
+      "entry_kind": "lexeme",
+      "lexical_identity_key": "default",
+      "duplicate_key": "en:know:default",
+      "lifecycle_status": "draft",
+      "production_status": "draft",
+      "priority_tier": "unassigned",
+      "content_path": "data/vocabulary/en/know.json",
+      "sense_count": 1,
+      "word_form_count": 0,
+      "coverage_status": {
+        "educational": "in_progress",
+        "research": "not_researched",
+        "publication_readiness": "not_started"
+      }
+    },
+    {
       "entry_id": "voc-en-leg-0001",
       "headword": "leg",
       "normalized_headword": "leg",
@@ -97,6 +277,226 @@
       "content_path": "data/vocabulary/en/leg.json",
       "sense_count": 3,
       "word_form_count": 2,
+      "coverage_status": {
+        "educational": "in_progress",
+        "research": "not_researched",
+        "publication_readiness": "not_started"
+      }
+    },
+    {
+      "entry_id": "voc-en-make-0001",
+      "headword": "make",
+      "normalized_headword": "make",
+      "language_code": "en",
+      "entry_kind": "lexeme",
+      "lexical_identity_key": "default",
+      "duplicate_key": "en:make:default",
+      "lifecycle_status": "draft",
+      "production_status": "draft",
+      "priority_tier": "unassigned",
+      "content_path": "data/vocabulary/en/make.json",
+      "sense_count": 1,
+      "word_form_count": 0,
+      "coverage_status": {
+        "educational": "in_progress",
+        "research": "not_researched",
+        "publication_readiness": "not_started"
+      }
+    },
+    {
+      "entry_id": "voc-en-need-0001",
+      "headword": "need",
+      "normalized_headword": "need",
+      "language_code": "en",
+      "entry_kind": "lexeme",
+      "lexical_identity_key": "default",
+      "duplicate_key": "en:need:default",
+      "lifecycle_status": "draft",
+      "production_status": "draft",
+      "priority_tier": "unassigned",
+      "content_path": "data/vocabulary/en/need.json",
+      "sense_count": 1,
+      "word_form_count": 0,
+      "coverage_status": {
+        "educational": "in_progress",
+        "research": "not_researched",
+        "publication_readiness": "not_started"
+      }
+    },
+    {
+      "entry_id": "voc-en-people-0001",
+      "headword": "people",
+      "normalized_headword": "people",
+      "language_code": "en",
+      "entry_kind": "lexeme",
+      "lexical_identity_key": "default",
+      "duplicate_key": "en:people:default",
+      "lifecycle_status": "draft",
+      "production_status": "draft",
+      "priority_tier": "unassigned",
+      "content_path": "data/vocabulary/en/people.json",
+      "sense_count": 1,
+      "word_form_count": 0,
+      "coverage_status": {
+        "educational": "in_progress",
+        "research": "not_researched",
+        "publication_readiness": "not_started"
+      }
+    },
+    {
+      "entry_id": "voc-en-school-0001",
+      "headword": "school",
+      "normalized_headword": "school",
+      "language_code": "en",
+      "entry_kind": "lexeme",
+      "lexical_identity_key": "default",
+      "duplicate_key": "en:school:default",
+      "lifecycle_status": "draft",
+      "production_status": "draft",
+      "priority_tier": "unassigned",
+      "content_path": "data/vocabulary/en/school.json",
+      "sense_count": 1,
+      "word_form_count": 0,
+      "coverage_status": {
+        "educational": "in_progress",
+        "research": "not_researched",
+        "publication_readiness": "not_started"
+      }
+    },
+    {
+      "entry_id": "voc-en-see-0001",
+      "headword": "see",
+      "normalized_headword": "see",
+      "language_code": "en",
+      "entry_kind": "lexeme",
+      "lexical_identity_key": "default",
+      "duplicate_key": "en:see:default",
+      "lifecycle_status": "draft",
+      "production_status": "draft",
+      "priority_tier": "unassigned",
+      "content_path": "data/vocabulary/en/see.json",
+      "sense_count": 1,
+      "word_form_count": 0,
+      "coverage_status": {
+        "educational": "in_progress",
+        "research": "not_researched",
+        "publication_readiness": "not_started"
+      }
+    },
+    {
+      "entry_id": "voc-en-take-0001",
+      "headword": "take",
+      "normalized_headword": "take",
+      "language_code": "en",
+      "entry_kind": "lexeme",
+      "lexical_identity_key": "default",
+      "duplicate_key": "en:take:default",
+      "lifecycle_status": "draft",
+      "production_status": "draft",
+      "priority_tier": "unassigned",
+      "content_path": "data/vocabulary/en/take.json",
+      "sense_count": 1,
+      "word_form_count": 0,
+      "coverage_status": {
+        "educational": "in_progress",
+        "research": "not_researched",
+        "publication_readiness": "not_started"
+      }
+    },
+    {
+      "entry_id": "voc-en-think-0001",
+      "headword": "think",
+      "normalized_headword": "think",
+      "language_code": "en",
+      "entry_kind": "lexeme",
+      "lexical_identity_key": "default",
+      "duplicate_key": "en:think:default",
+      "lifecycle_status": "draft",
+      "production_status": "draft",
+      "priority_tier": "unassigned",
+      "content_path": "data/vocabulary/en/think.json",
+      "sense_count": 1,
+      "word_form_count": 0,
+      "coverage_status": {
+        "educational": "in_progress",
+        "research": "not_researched",
+        "publication_readiness": "not_started"
+      }
+    },
+    {
+      "entry_id": "voc-en-time-0001",
+      "headword": "time",
+      "normalized_headword": "time",
+      "language_code": "en",
+      "entry_kind": "lexeme",
+      "lexical_identity_key": "default",
+      "duplicate_key": "en:time:default",
+      "lifecycle_status": "draft",
+      "production_status": "draft",
+      "priority_tier": "unassigned",
+      "content_path": "data/vocabulary/en/time.json",
+      "sense_count": 1,
+      "word_form_count": 0,
+      "coverage_status": {
+        "educational": "in_progress",
+        "research": "not_researched",
+        "publication_readiness": "not_started"
+      }
+    },
+    {
+      "entry_id": "voc-en-want-0001",
+      "headword": "want",
+      "normalized_headword": "want",
+      "language_code": "en",
+      "entry_kind": "lexeme",
+      "lexical_identity_key": "default",
+      "duplicate_key": "en:want:default",
+      "lifecycle_status": "draft",
+      "production_status": "draft",
+      "priority_tier": "unassigned",
+      "content_path": "data/vocabulary/en/want.json",
+      "sense_count": 1,
+      "word_form_count": 0,
+      "coverage_status": {
+        "educational": "in_progress",
+        "research": "not_researched",
+        "publication_readiness": "not_started"
+      }
+    },
+    {
+      "entry_id": "voc-en-water-0001",
+      "headword": "water",
+      "normalized_headword": "water",
+      "language_code": "en",
+      "entry_kind": "lexeme",
+      "lexical_identity_key": "default",
+      "duplicate_key": "en:water:default",
+      "lifecycle_status": "draft",
+      "production_status": "draft",
+      "priority_tier": "unassigned",
+      "content_path": "data/vocabulary/en/water.json",
+      "sense_count": 1,
+      "word_form_count": 0,
+      "coverage_status": {
+        "educational": "in_progress",
+        "research": "not_researched",
+        "publication_readiness": "not_started"
+      }
+    },
+    {
+      "entry_id": "voc-en-work-0001",
+      "headword": "work",
+      "normalized_headword": "work",
+      "language_code": "en",
+      "entry_kind": "lexeme",
+      "lexical_identity_key": "default",
+      "duplicate_key": "en:work:default",
+      "lifecycle_status": "draft",
+      "production_status": "draft",
+      "priority_tier": "unassigned",
+      "content_path": "data/vocabulary/en/work.json",
+      "sense_count": 1,
+      "word_form_count": 0,
       "coverage_status": {
         "educational": "in_progress",
         "research": "not_researched",
