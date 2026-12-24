@@ -7,7 +7,7 @@
   "created_at": "2026-12-23T00:00:00Z",
   "record_counts": {
     "vocabulary_entry": 5,
-    "example": 4,
+    "example": 13,
     "idiom": 2,
     "common_expression": 1,
     "phrasal_verb": 1
@@ -77,6 +77,51 @@
       "entity_type": "phrasal_verb",
       "id": "exp-en-go-on-0001",
       "path": "expressions/en/phrasal-verb-go-on.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-car-a1-0002",
+      "path": "examples/en/ex-en-car-a1-0002.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-car-a1-0003",
+      "path": "examples/en/ex-en-car-a1-0003.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-car-a1-0004",
+      "path": "examples/en/ex-en-car-a1-0004.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-car-a1-0005",
+      "path": "examples/en/ex-en-car-a1-0005.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-car-a2-0006",
+      "path": "examples/en/ex-en-car-a2-0006.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-car-a2-0007",
+      "path": "examples/en/ex-en-car-a2-0007.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-car-a2-0008",
+      "path": "examples/en/ex-en-car-a2-0008.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-car-a2-0009",
+      "path": "examples/en/ex-en-car-a2-0009.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-car-a2-0010",
+      "path": "examples/en/ex-en-car-a2-0010.json"
     }
   ],
   "notes": [
