@@ -186,3 +186,8 @@ Successful results are marked `pending_review`, identify the model in `translato
 ### GitHub Actions translation pilot
 
 The manual workflow `.github/workflows/persian-translation-pilot.yml` runs a bounded translation pilot against the archived queue artifact. Before dispatching it, add an Actions repository secret named `OPENAI_API_KEY` in the repository settings. Optionally define the Actions variable `ZABANI_LLM_MODEL`; the default is `gpt-4.1-mini`. The workflow accepts a task cap (default 25) and requests-per-minute limit (default 10), validates the generated rows, and uploads a 30-day review-only artifact. It does not commit generated translations or promote canonical records. Do not start a large run before manually checking the pilot output and provider costs.
+
+
+### Disk-backed translation at million-task scale
+
+The Persian translation worker builds a temporary SQLite index on local disk rather than loading the full queue and all completed task IDs into Python memory. Queue task payloads and completed IDs are indexed on disk; tasks are then read in deterministic queue order and written incrementally. On restart, the worker scans the existing output and reconstructs the completed-ID index, rejecting unknown or duplicate IDs before making further provider calls. The temporary index is discarded after the run; the JSONL output remains the durable resume record. This reduces RAM pressure, but requires free disk space for a SQLite copy of the queue and index. Provider calls remain opt-in, rate-limited and potentially billable; outputs remain machine drafts requiring human review.
