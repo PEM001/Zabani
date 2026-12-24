@@ -32,13 +32,13 @@
     }
   },
   "primary": {
-    "text": "I have a country.",
+    "text": "Canada is a large country.",
     "target_language": "en",
     "translations": [
       {
         "language": "fa-IR",
-        "text": "من یک کشور دارم.",
-        "translation_style": "learner_friendly"
+        "text": "کانادا کشور بزرگی است.",
+        "translation_style": "natural"
       }
     ],
     "cefr": "A1",
