@@ -1,0 +1,90 @@
+{
+  "id": "exp-en-friend-collocation-0001",
+  "entity_type": "collocation",
+  "schema_version": "1.0.0",
+  "content_version": 1,
+  "lifecycle_status": "draft",
+  "created_at": "2026-12-24T00:00:00Z",
+  "updated_at": "2026-12-24T00:00:00Z",
+  "language_context": {
+    "target_language": "en",
+    "supported_explanation_languages": [
+      "fa-IR"
+    ]
+  },
+  "provenance": {
+    "created_by": "Zabani editorial team",
+    "sources": [
+      {
+        "source_id": "cambridge-friend-dictionary",
+        "source_type": "dictionary",
+        "title": "FRIEND | English meaning - Cambridge Dictionary",
+        "author_or_publisher": "Cambridge University Press & Assessment",
+        "url": "https://dictionary.cambridge.org/dictionary/english/friend",
+        "accessed_at": "2026-12-24T00:00:00Z",
+        "notes": "Collocation/usage pattern supported by the learner and English dictionary entry; frequency not asserted."
+      }
+    ],
+    "review": {
+      "review_status": "not_reviewed",
+      "notes": "Learner-oriented collocation draft; independent usage and pedagogical review remains."
+    }
+  },
+  "coverage": {
+    "educational": {
+      "status": "in_progress"
+    },
+    "research": {
+      "status": "in_progress"
+    },
+    "publication_readiness": {
+      "status": "not_started"
+    }
+  },
+  "primary": {
+    "expression": "close friend",
+    "normalized_expression": "close friend",
+    "expression_type": "collocation",
+    "meaning": "A friend with whom someone has a strong personal connection.",
+    "translations": [
+      {
+        "language": "fa-IR",
+        "text": "دوست صمیمی"
+      }
+    ],
+    "component_refs": [
+      {
+        "entity_type": "vocabulary_entry",
+        "id": "voc-en-friend-0001"
+      }
+    ],
+    "cefr": "A2",
+    "register": [
+      "neutral"
+    ],
+    "regions": [
+      "en"
+    ],
+    "usage_contexts": [
+      "friendship",
+      "everyday communication"
+    ],
+    "source_ids": [
+      "cambridge-friend-dictionary"
+    ],
+    "sense_refs": [
+      {
+        "entry_id": "voc-en-friend-0001",
+        "sense_id": "sen-friend-001",
+        "content_version": 3
+      }
+    ]
+  },
+  "details": {
+    "grammar_pattern": "adjective + noun",
+    "usage_notes": [
+      "No corpus frequency or ranking is claimed."
+    ]
+  },
+  "supplementary": {}
+}

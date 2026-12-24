@@ -2,7 +2,7 @@
   "id": "voc-en-friend-0001",
   "entity_type": "vocabulary_entry",
   "schema_version": "1.0.0",
-  "content_version": 2,
+  "content_version": 3,
   "lifecycle_status": "draft",
   "created_at": "2026-12-24T00:00:00Z",
   "updated_at": "2026-12-24T00:00:00Z",
@@ -14,20 +14,30 @@
   },
   "provenance": {
     "created_by": "Zabani editorial seed",
-    "sources": [],
+    "sources": [
+      {
+        "source_id": "cambridge-friend-dictionary",
+        "source_type": "dictionary",
+        "title": "FRIEND | English meaning - Cambridge Dictionary",
+        "author_or_publisher": "Cambridge University Press & Assessment",
+        "url": "https://dictionary.cambridge.org/dictionary/english/friend",
+        "accessed_at": "2026-12-24T00:00:00Z",
+        "notes": "Consulted for core noun meaning, countability, IPA, collocations, the supporter sense, and informal social-network verb. Zabani example sentences are original."
+      }
+    ],
     "review": {
       "review_status": "not_reviewed",
-      "notes": "Draft seed; linguistic and reference verification required."
+      "notes": "Dictionary source consulted; this is still an unreviewed editorial draft and requires independent linguistic review."
     }
   },
   "coverage": {
     "educational": {
       "status": "in_progress",
-      "notes": "Expanded with a refined sense definition, inflectional forms, IPA entries, usage pattern and three linked translated examples. Further senses, research and review remain open."
+      "notes": "Expanded noun senses, informal social-network verb, inflectional forms, learner patterns, five collocation records and nine sense-linked translated examples. Wider CEFR coverage, learner-error review, independent editorial review and remaining dossier areas are still open."
     },
     "research": {
-      "status": "not_researched",
-      "notes": "No dictionary/corpus evidence; frequency and etymology not asserted."
+      "status": "in_progress",
+      "notes": "Cambridge Dictionary consulted for the core learner sense, supporter sense, informal social-network verb, IPA, countability and attested usage patterns. Corpus frequency, etymology, historical development and regional comparison have not been researched."
     },
     "publication_readiness": {
       "status": "not_started",
@@ -61,16 +71,20 @@
         "educational_priority": "essential",
         "cefr_relevance": [
           "A1",
-          "A2"
+          "A2",
+          "B1"
+        ],
+        "source_ids": [
+          "cambridge-friend-dictionary"
         ],
         "example_policy": {
           "target_count": 8,
-          "actual_count": 3,
+          "actual_count": 6,
           "coverage_status": "in_progress",
           "distribution": {
             "A1": 2,
-            "A2": 1,
-            "B1": 0,
+            "A2": 2,
+            "B1": 2,
             "B2": 0,
             "C1": 0,
             "C2": 0
@@ -88,6 +102,140 @@
           {
             "entity_type": "example",
             "id": "ex-en-friend-a2-0003"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-friend-a2-0004"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-friend-b1-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-friend-b1-0002"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-friend-a2-0004"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-friend-b1-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-friend-b1-0002"
+          }
+        ]
+      },
+      {
+        "sense_id": "sen-friend-002",
+        "display_order": 2,
+        "part_of_speech": [
+          "noun"
+        ],
+        "definition": "A person or organization that supports a particular group, cause, activity, or interest.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "حامی؛ پشتیبان؛ دوستدار"
+          }
+        ],
+        "register": [
+          "neutral"
+        ],
+        "countability": "countable",
+        "transitivity": "not_applicable",
+        "comparability": "not_applicable",
+        "educational_priority": "medium",
+        "cefr_relevance": [
+          "B2",
+          "C1"
+        ],
+        "source_ids": [
+          "cambridge-friend-dictionary"
+        ],
+        "example_policy": {
+          "target_count": 3,
+          "actual_count": 1,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 0,
+            "A2": 0,
+            "B1": 0,
+            "B2": 1,
+            "C1": 0,
+            "C2": 0
+          }
+        },
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-friend-b2-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-friend-b2-0001"
+          }
+        ]
+      },
+      {
+        "sense_id": "sen-friend-003",
+        "display_order": 3,
+        "part_of_speech": [
+          "verb"
+        ],
+        "definition": "To add someone as a friend on a social-networking website or platform.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "به فهرست دوستان در شبکهٔ اجتماعی افزود؛ در شبکهٔ اجتماعی دوست شدن"
+          }
+        ],
+        "register": [
+          "informal"
+        ],
+        "countability": "not_applicable",
+        "transitivity": "transitive",
+        "comparability": "not_applicable",
+        "educational_priority": "low",
+        "cefr_relevance": [
+          "B1",
+          "B2"
+        ],
+        "source_ids": [
+          "cambridge-friend-dictionary"
+        ],
+        "example_policy": {
+          "target_count": 3,
+          "actual_count": 2,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 0,
+            "A2": 0,
+            "B1": 1,
+            "B2": 1,
+            "C1": 0,
+            "C2": 0
+          }
+        },
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-friend-b1-0003"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-friend-b2-0002"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-friend-b1-0003"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-friend-b2-0002"
           }
         ]
       }
@@ -109,6 +257,36 @@
         "form": "friend's",
         "form_type": "possessive",
         "is_irregular": false
+      },
+      {
+        "form": "friends'",
+        "form_type": "other",
+        "is_irregular": false,
+        "notes": "Plural possessive form."
+      },
+      {
+        "form": "friends",
+        "form_type": "third_person_singular",
+        "is_irregular": false,
+        "notes": "Verb form; identical in spelling to the noun plural."
+      },
+      {
+        "form": "friended",
+        "form_type": "past",
+        "is_irregular": false,
+        "notes": "Informal social-network verb."
+      },
+      {
+        "form": "friended",
+        "form_type": "past_participle",
+        "is_irregular": false,
+        "notes": "Informal social-network verb."
+      },
+      {
+        "form": "friending",
+        "form_type": "present_participle",
+        "is_irregular": false,
+        "notes": "Informal social-network verb."
       }
     ],
     "pronunciations": [
@@ -116,19 +294,25 @@
         "notation": "IPA",
         "value": "/frend/",
         "locale": "en-US",
-        "accent": "General American"
+        "accent": "General American",
+        "source_ids": [
+          "cambridge-friend-dictionary"
+        ]
       },
       {
         "notation": "IPA",
         "value": "/frend/",
         "locale": "en-GB",
-        "accent": "Standard British English"
+        "accent": "Standard British English",
+        "source_ids": [
+          "cambridge-friend-dictionary"
+        ]
       }
     ],
     "word_behavior_patterns": [
       {
-        "pattern": "a friend of + person",
-        "explanation": "Use of to identify the person a friend is connected to.",
+        "pattern": "a friend of + possessive pronoun/noun",
+        "explanation": "Use a friend of mine/yours/his/hers/ours/theirs or a friend of + noun phrase to identify whose friend someone is.",
         "sense_id": "sen-friend-001",
         "examples": [
           {
@@ -136,19 +320,86 @@
             "id": "ex-en-friend-a1-0002"
           }
         ]
+      },
+      {
+        "pattern": "be friends (with + person)",
+        "explanation": "Use the plural form friends after be to describe an existing friendship: be friends with someone.",
+        "sense_id": "sen-friend-001",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-friend-a2-0004"
+          }
+        ]
+      },
+      {
+        "pattern": "make friends (with + person)",
+        "explanation": "Use make friends, not get friends, to describe beginning a friendship.",
+        "sense_id": "sen-friend-001",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-friend-b1-0001"
+          }
+        ]
+      },
+      {
+        "pattern": "a friend to/of + group, cause or organization",
+        "explanation": "In this use, friend means a supporter or someone beneficial to the group or cause.",
+        "sense_id": "sen-friend-002",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-friend-b2-0001"
+          }
+        ]
+      },
+      {
+        "pattern": "friend + person (direct object)",
+        "explanation": "Informal transitive verb used for adding a person on a social-networking platform.",
+        "sense_id": "sen-friend-003",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-friend-b1-0003"
+          }
+        ]
+      }
+    ],
+    "collocation_refs": [
+      {
+        "entity_type": "collocation",
+        "id": "exp-en-friend-collocation-0001"
+      },
+      {
+        "entity_type": "collocation",
+        "id": "exp-en-friend-collocation-0002"
+      },
+      {
+        "entity_type": "collocation",
+        "id": "exp-en-friend-collocation-0003"
+      },
+      {
+        "entity_type": "collocation",
+        "id": "exp-en-friend-collocation-0004"
+      },
+      {
+        "entity_type": "collocation",
+        "id": "exp-en-friend-collocation-0005"
       }
     ]
   },
   "supplementary": {
     "editorial_notes": [
-      "Initial core entry only; add verified pronunciations, extended senses, collocations, usage notes and research sources before publication.",
-      "Collocation candidate: close friend. Frequency and sense fit require reference/corpus verification.",
-      "Collocation candidate: best friend. Frequency and sense fit require reference/corpus verification.",
-      "Collocation candidate: make friends. Frequency and sense fit require reference/corpus verification.",
-      "Collocation candidate: old friend. Frequency and sense fit require reference/corpus verification.",
-      "Collocation candidate: family friend. Frequency and sense fit require reference/corpus verification.",
-      "Collocation candidate: friend of mine. Frequency and sense fit require reference/corpus verification.",
-      "Regional, historical, specialist and publication claims remain unverified."
+      "Cambridge Dictionary confirms friend is a countable noun for a person known and liked; the learner sense is A1.",
+      "Cambridge also records friend as a person or organization that supports a group or interest; retained as a distinct noun sense.",
+      "Cambridge records an informal transitive verb for adding someone as a friend on a social-networking website; this is a separate verb sense.",
+      "The noun plural friends and verb third-person singular friends are homographic forms with different grammatical functions.",
+      "Core combinations supported by the consulted dictionary include best friend, close friend, old friend, family friend, friend of mine, be friends and make friends.",
+      "The common learner error is *get friends; use make friends. Frequency rankings are not asserted.",
+      "IPA /frend/ is the same in the consulted standard US and UK entries. Audio assets are not yet available.",
+      "No corpus frequency, etymological, historical or broad regional claims are made.",
+      "Five collocations are represented as separate records: close friend, best friend, childhood friend, mutual friend and make friends. They are not frequency-ranked."
     ]
   },
   "vocabulary_dossier": {
@@ -157,14 +408,14 @@
       {
         "group_id": "identity_spelling",
         "title": "Identity & Spelling",
-        "purpose": "Headword identity and spelling",
+        "purpose": "Core spelling and lexical identity confirmed against Cambridge Dictionary; capitalization and variant spelling review remains.",
         "status": "in_progress",
         "subtopics": [
           {
-            "subtopic_id": "core_entry",
-            "title": "Core learner information",
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
             "status": "in_progress",
-            "explanation": "Core content drafted; reference review remains."
+            "explanation": "Core spelling and lexical identity confirmed against Cambridge Dictionary; capitalization and variant spelling review remains."
           }
         ],
         "content_refs": []
@@ -172,14 +423,14 @@
       {
         "group_id": "meanings_senses",
         "title": "Meanings & Senses",
-        "purpose": "Core sense; further senses pending",
+        "purpose": "Three learner-relevant uses recorded: person you know and like; supporter; informal social-network verb. Further specialist and corpus review remains.",
         "status": "in_progress",
         "subtopics": [
           {
-            "subtopic_id": "core_entry",
-            "title": "Core learner information",
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
             "status": "in_progress",
-            "explanation": "Core content drafted; reference review remains."
+            "explanation": "Three learner-relevant uses recorded: person you know and like; supporter; informal social-network verb. Further specialist and corpus review remains."
           }
         ],
         "content_refs": []
@@ -187,14 +438,14 @@
       {
         "group_id": "translations",
         "title": "Translations",
-        "purpose": "Persian translation",
+        "purpose": "Persian glosses supplied separately for each of the three senses; translation review remains.",
         "status": "in_progress",
         "subtopics": [
           {
-            "subtopic_id": "core_entry",
-            "title": "Core learner information",
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
             "status": "in_progress",
-            "explanation": "Core content drafted; reference review remains."
+            "explanation": "Persian glosses supplied separately for each of the three senses; translation review remains."
           }
         ],
         "content_refs": []
@@ -202,14 +453,14 @@
       {
         "group_id": "pronunciation",
         "title": "Pronunciation",
-        "purpose": "Verified IPA and audio",
+        "purpose": "Cambridge gives /frend/ for both US and UK; audio and phonetic teaching review remain.",
         "status": "in_progress",
         "subtopics": [
           {
-            "subtopic_id": "core_entry",
-            "title": "Core learner information",
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
             "status": "in_progress",
-            "explanation": "Core content drafted; reference review remains."
+            "explanation": "Cambridge gives /frend/ for both US and UK; audio and phonetic teaching review remain."
           }
         ],
         "content_refs": []
@@ -217,14 +468,14 @@
       {
         "group_id": "word_forms_inflections",
         "title": "Word Forms & Inflections",
-        "purpose": "Inflectional forms",
+        "purpose": "Noun singular, plural and possessives plus regular informal verb inflections recorded; independent morphology review remains.",
         "status": "in_progress",
         "subtopics": [
           {
-            "subtopic_id": "core_entry",
-            "title": "Core learner information",
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
             "status": "in_progress",
-            "explanation": "Core content drafted; reference review remains."
+            "explanation": "Noun singular, plural and possessives plus regular informal verb inflections recorded; independent morphology review remains."
           }
         ],
         "content_refs": []
@@ -232,14 +483,14 @@
       {
         "group_id": "grammar_word_patterns",
         "title": "Grammar & Word Patterns",
-        "purpose": "Part of speech and basic grammar",
+        "purpose": "Patterns for friend of mine, be friends with, make friends, friend to/of and transitive social-network verb recorded.",
         "status": "in_progress",
         "subtopics": [
           {
-            "subtopic_id": "core_entry",
-            "title": "Core learner information",
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
             "status": "in_progress",
-            "explanation": "Core content drafted; reference review remains."
+            "explanation": "Patterns for friend of mine, be friends with, make friends, friend to/of and transitive social-network verb recorded."
           }
         ],
         "content_refs": []
@@ -247,14 +498,14 @@
       {
         "group_id": "examples_sentence_structure",
         "title": "Examples & Sentence Structure",
-        "purpose": "One translated linked example",
+        "purpose": "Nine total examples are linked across three senses; CEFR breadth and editorial review remain.",
         "status": "in_progress",
         "subtopics": [
           {
-            "subtopic_id": "linked_examples",
-            "title": "Sense-linked translated examples",
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
             "status": "in_progress",
-            "explanation": "Three examples drafted; expanded CEFR coverage and review remain."
+            "explanation": "Nine original examples across three senses, A1-B2; further CEFR expansion and editorial review remain."
           }
         ],
         "content_refs": [
@@ -269,20 +520,68 @@
           {
             "entity_type": "example",
             "id": "ex-en-friend-a2-0003"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-friend-a2-0004"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-friend-b1-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-friend-b1-0002"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-friend-a2-0004"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-friend-b1-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-friend-b1-0002"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-friend-b2-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-friend-b2-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-friend-b1-0003"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-friend-b2-0002"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-friend-b1-0003"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-friend-b2-0002"
           }
         ]
       },
       {
         "group_id": "expressions_idioms",
         "title": "Expressions & Idioms",
-        "purpose": "Idioms and fixed expressions",
-        "status": "not_researched",
+        "purpose": "Relevant fixed expressions such as a friend in need is a friend indeed and have friends in high places are identified in Cambridge; separate expression records not yet researched.",
+        "status": "in_progress",
         "subtopics": [
           {
-            "subtopic_id": "coverage_review",
-            "title": "Coverage review",
-            "status": "not_researched",
-            "explanation": "Not independently researched."
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Relevant fixed expressions such as a friend in need is a friend indeed and have friends in high places are identified in Cambridge; separate expression records not yet researched."
           }
         ],
         "content_refs": []
@@ -290,14 +589,14 @@
       {
         "group_id": "phrasal_verbs",
         "title": "Phrasal Verbs",
-        "purpose": "Related phrasal verbs",
+        "purpose": "No canonical phrasal verb formed with friend identified in the consulted learner entry; broader phrasal-verb inventory not researched.",
         "status": "not_researched",
         "subtopics": [
           {
-            "subtopic_id": "coverage_review",
-            "title": "Coverage review",
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
             "status": "not_researched",
-            "explanation": "Not independently researched."
+            "explanation": "No canonical phrasal verb formed with friend identified in the consulted learner entry; broader phrasal-verb inventory not researched."
           }
         ],
         "content_refs": []
@@ -305,29 +604,50 @@
       {
         "group_id": "collocations",
         "title": "Collocations",
-        "purpose": "Common combinations",
-        "status": "pending_review",
+        "purpose": "Five learner-relevant collocations recorded as independent content entities; usage/frequency review remains.",
+        "status": "in_progress",
         "subtopics": [
           {
-            "subtopic_id": "collocation_candidates",
-            "title": "Learner-oriented collocation candidates",
-            "status": "pending_review",
-            "explanation": "Candidates recorded without frequency claims."
+            "subtopic_id": "core_collocations",
+            "title": "Learner-oriented collocations",
+            "status": "in_progress",
+            "explanation": "Five independent collocation records created; broader validation and frequency research remain."
           }
         ],
-        "content_refs": []
+        "content_refs": [
+          {
+            "entity_type": "collocation",
+            "id": "exp-en-friend-collocation-0001"
+          },
+          {
+            "entity_type": "collocation",
+            "id": "exp-en-friend-collocation-0002"
+          },
+          {
+            "entity_type": "collocation",
+            "id": "exp-en-friend-collocation-0003"
+          },
+          {
+            "entity_type": "collocation",
+            "id": "exp-en-friend-collocation-0004"
+          },
+          {
+            "entity_type": "collocation",
+            "id": "exp-en-friend-collocation-0005"
+          }
+        ]
       },
       {
         "group_id": "word_formation_compounds",
         "title": "Word Formation & Compounds",
-        "purpose": "Derivation and compounds",
+        "purpose": "Friendship/friendly and compounds require a separate derivational review.",
         "status": "not_researched",
         "subtopics": [
           {
-            "subtopic_id": "coverage_review",
-            "title": "Coverage review",
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
             "status": "not_researched",
-            "explanation": "Not independently researched."
+            "explanation": "Friendship/friendly and compounds require a separate derivational review."
           }
         ],
         "content_refs": []
@@ -335,14 +655,14 @@
       {
         "group_id": "semantic_relations",
         "title": "Semantic Relations",
-        "purpose": "Synonyms and semantic relations",
-        "status": "not_researched",
+        "purpose": "Acquaintance, companion, buddy, pal and mate are related terms with register/region distinctions; contrastive review remains.",
+        "status": "in_progress",
         "subtopics": [
           {
-            "subtopic_id": "coverage_review",
-            "title": "Coverage review",
-            "status": "not_researched",
-            "explanation": "Not independently researched."
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Acquaintance, companion, buddy, pal and mate are related terms with register/region distinctions; contrastive review remains."
           }
         ],
         "content_refs": []
@@ -350,14 +670,14 @@
       {
         "group_id": "homophones_confusables",
         "title": "Homophones & Confusables",
-        "purpose": "Confusable words",
+        "purpose": "No likely high-priority homophone identified; systematic confusable review remains.",
         "status": "not_researched",
         "subtopics": [
           {
-            "subtopic_id": "coverage_review",
-            "title": "Coverage review",
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
             "status": "not_researched",
-            "explanation": "Not independently researched."
+            "explanation": "No likely high-priority homophone identified; systematic confusable review remains."
           }
         ],
         "content_refs": []
@@ -365,14 +685,14 @@
       {
         "group_id": "usage_register",
         "title": "Usage & Register",
-        "purpose": "Basic neutral register",
-        "status": "not_researched",
+        "purpose": "Core noun is neutral; social-network verb is informal. Other senses/register distinctions require review.",
+        "status": "in_progress",
         "subtopics": [
           {
-            "subtopic_id": "coverage_review",
-            "title": "Coverage review",
-            "status": "not_researched",
-            "explanation": "Not independently researched."
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Core noun is neutral; social-network verb is informal. Other senses/register distinctions require review."
           }
         ],
         "content_refs": []
@@ -380,14 +700,14 @@
       {
         "group_id": "regional_usage",
         "title": "Regional Usage",
-        "purpose": "Regional variation",
+        "purpose": "Cambridge labels mate and several synonyms regionally, but full US/UK comparison for friend itself is outstanding.",
         "status": "not_researched",
         "subtopics": [
           {
-            "subtopic_id": "coverage_review",
-            "title": "Coverage review",
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
             "status": "not_researched",
-            "explanation": "Not independently researched."
+            "explanation": "Cambridge labels mate and several synonyms regionally, but full US/UK comparison for friend itself is outstanding."
           }
         ],
         "content_refs": []
@@ -395,14 +715,14 @@
       {
         "group_id": "domain_specific_usage",
         "title": "Domain-Specific Usage",
-        "purpose": "Specialist use",
-        "status": "not_researched",
+        "purpose": "Supporter sense appears in organizational and charitable contexts; specialist domain inventory remains open.",
+        "status": "in_progress",
         "subtopics": [
           {
-            "subtopic_id": "coverage_review",
-            "title": "Coverage review",
-            "status": "not_researched",
-            "explanation": "Not independently researched."
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Supporter sense appears in organizational and charitable contexts; specialist domain inventory remains open."
           }
         ],
         "content_refs": []
@@ -410,14 +730,14 @@
       {
         "group_id": "etymology_history",
         "title": "Etymology & History",
-        "purpose": "Verified origin and history",
+        "purpose": "Etymology and historical development not researched; no unsupported origin claim added.",
         "status": "not_researched",
         "subtopics": [
           {
-            "subtopic_id": "coverage_review",
-            "title": "Coverage review",
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
             "status": "not_researched",
-            "explanation": "Not independently researched."
+            "explanation": "Etymology and historical development not researched; no unsupported origin claim added."
           }
         ],
         "content_refs": []
@@ -425,14 +745,14 @@
       {
         "group_id": "culture_sensitive_usage",
         "title": "Culture & Sensitive Usage",
-        "purpose": "Cultural context",
+        "purpose": "Relationship labels may be context-sensitive; no broad cultural generalization asserted. Dedicated review remains.",
         "status": "not_researched",
         "subtopics": [
           {
-            "subtopic_id": "coverage_review",
-            "title": "Coverage review",
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
             "status": "not_researched",
-            "explanation": "Not independently researched."
+            "explanation": "Relationship labels may be context-sensitive; no broad cultural generalization asserted. Dedicated review remains."
           }
         ],
         "content_refs": []
@@ -440,14 +760,14 @@
       {
         "group_id": "common_mistakes",
         "title": "Common Mistakes",
-        "purpose": "Learner errors",
-        "status": "not_researched",
+        "purpose": "Cambridge-published learner material documents make friends rather than *get friends; a full Persian-learner error inventory remains.",
+        "status": "in_progress",
         "subtopics": [
           {
-            "subtopic_id": "coverage_review",
-            "title": "Coverage review",
-            "status": "not_researched",
-            "explanation": "Not independently researched."
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Cambridge-published learner material documents make friends rather than *get friends; a full Persian-learner error inventory remains."
           }
         ],
         "content_refs": []
@@ -455,22 +775,22 @@
       {
         "group_id": "learning_support",
         "title": "Learning Support",
-        "purpose": "Learning support",
-        "status": "not_researched",
+        "purpose": "Persian translations, patterns and sense-linked examples added; exercises, pronunciation audio and spaced-repetition metadata remain.",
+        "status": "in_progress",
         "subtopics": [
           {
-            "subtopic_id": "coverage_review",
-            "title": "Coverage review",
-            "status": "not_researched",
-            "explanation": "Not independently researched."
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Persian translations, patterns and sense-linked examples added; exercises, pronunciation audio and spaced-repetition metadata remain."
           }
         ],
         "content_refs": []
       }
     ],
     "overall_notes": [
-      "Expanded draft; not complete or approved for publication.",
-      "No corpus frequency, etymology or regional claims are asserted without sources."
+      "Expanded, source-informed draft; not complete or approved for publication.",
+      "Cambridge Dictionary consulted for three senses, IPA, learner patterns and selected collocations; broader corpus, etymology and independent review remain outstanding."
     ]
   }
 }
