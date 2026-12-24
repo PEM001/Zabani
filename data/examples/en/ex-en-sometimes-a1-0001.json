@@ -32,13 +32,13 @@
     }
   },
   "primary": {
-    "text": "I do it sometimes.",
+    "text": "We sometimes eat outside.",
     "target_language": "en",
     "translations": [
       {
         "language": "fa-IR",
-        "text": "من این کار را گاهی انجام می‌دهم.",
-        "translation_style": "learner_friendly"
+        "text": "ما گاهی بیرون غذا می‌خوریم.",
+        "translation_style": "natural"
       }
     ],
     "cefr": "A1",
