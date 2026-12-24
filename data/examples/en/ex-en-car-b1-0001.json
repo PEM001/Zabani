@@ -1,0 +1,146 @@
+{
+  "id": "ex-en-car-b1-0001",
+  "entity_type": "example",
+  "schema_version": "1.0.0",
+  "content_version": 1,
+  "lifecycle_status": "draft",
+  "created_at": "2026-12-24T00:00:00Z",
+  "updated_at": "2026-12-24T00:00:00Z",
+  "language_context": {
+    "target_language": "en",
+    "supported_explanation_languages": [
+      "fa-IR"
+    ]
+  },
+  "provenance": {
+    "created_by": "Zabani editorial seed",
+    "sources": [],
+    "review": {
+      "review_status": "not_reviewed",
+      "notes": "Original editorial example; pending linguistic and pedagogical review."
+    }
+  },
+  "coverage": {
+    "educational": {
+      "status": "in_progress"
+    },
+    "research": {
+      "status": "not_researched"
+    },
+    "publication_readiness": {
+      "status": "not_started"
+    }
+  },
+  "primary": {
+    "text": "The car broke down halfway through the journey.",
+    "target_language": "en",
+    "translations": [
+      {
+        "language": "fa-IR",
+        "text": "ماشین در میانهٔ مسیر خراب شد.",
+        "translation_style": "natural"
+      }
+    ],
+    "cefr": "B1",
+    "difficulty": "moderate",
+    "sense_refs": [
+      {
+        "entry_id": "voc-en-car-0001",
+        "sense_id": "sen-car-noun-001"
+      }
+    ]
+  },
+  "details": {
+    "tokens": [
+      {
+        "token_id": "tok-ex-en-car-b1-0001-1",
+        "surface": "The",
+        "normalized": "the",
+        "sequence": 0,
+        "start_offset": 0,
+        "end_offset": 3,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-b1-0001-2",
+        "surface": "car",
+        "normalized": "car",
+        "sequence": 1,
+        "start_offset": 4,
+        "end_offset": 7,
+        "token_kind": "word",
+        "vocabulary_ref": {
+          "entity_type": "vocabulary_entry",
+          "id": "voc-en-car-0001"
+        },
+        "sense_ref": {
+          "entry_id": "voc-en-car-0001",
+          "sense_id": "sen-car-noun-001"
+        }
+      },
+      {
+        "token_id": "tok-ex-en-car-b1-0001-3",
+        "surface": "broke",
+        "normalized": "broke",
+        "sequence": 2,
+        "start_offset": 8,
+        "end_offset": 13,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-b1-0001-4",
+        "surface": "down",
+        "normalized": "down",
+        "sequence": 3,
+        "start_offset": 14,
+        "end_offset": 18,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-b1-0001-5",
+        "surface": "halfway",
+        "normalized": "halfway",
+        "sequence": 4,
+        "start_offset": 19,
+        "end_offset": 26,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-b1-0001-6",
+        "surface": "through",
+        "normalized": "through",
+        "sequence": 5,
+        "start_offset": 27,
+        "end_offset": 34,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-b1-0001-7",
+        "surface": "the",
+        "normalized": "the",
+        "sequence": 6,
+        "start_offset": 35,
+        "end_offset": 38,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-b1-0001-8",
+        "surface": "journey",
+        "normalized": "journey",
+        "sequence": 7,
+        "start_offset": 39,
+        "end_offset": 46,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-b1-0001-9",
+        "surface": ".",
+        "sequence": 8,
+        "start_offset": 46,
+        "end_offset": 47,
+        "token_kind": "punctuation"
+      }
+    ]
+  },
+  "supplementary": {}
+}
