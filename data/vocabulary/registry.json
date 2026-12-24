@@ -155,11 +155,11 @@
       "production_status": "draft",
       "priority_tier": "unassigned",
       "content_path": "data/vocabulary/en/bread.json",
-      "sense_count": 1,
-      "word_form_count": 0,
+      "sense_count": 2,
+      "word_form_count": 2,
       "coverage_status": {
         "educational": "in_progress",
-        "research": "not_researched",
+        "research": "in_progress",
         "publication_readiness": "not_started"
       }
     },
@@ -195,11 +195,11 @@
       "production_status": "draft",
       "priority_tier": "unassigned",
       "content_path": "data/vocabulary/en/bring.json",
-      "sense_count": 1,
-      "word_form_count": 0,
+      "sense_count": 3,
+      "word_form_count": 5,
       "coverage_status": {
         "educational": "in_progress",
-        "research": "not_researched",
+        "research": "in_progress",
         "publication_readiness": "not_started"
       }
     },
@@ -215,11 +215,11 @@
       "production_status": "draft",
       "priority_tier": "unassigned",
       "content_path": "data/vocabulary/en/bus.json",
-      "sense_count": 1,
-      "word_form_count": 0,
+      "sense_count": 2,
+      "word_form_count": 10,
       "coverage_status": {
         "educational": "in_progress",
-        "research": "not_researched",
+        "research": "in_progress",
         "publication_readiness": "not_started"
       }
     },

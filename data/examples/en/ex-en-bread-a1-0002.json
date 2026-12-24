@@ -1,0 +1,67 @@
+{
+  "id": "ex-en-bread-a1-0002",
+  "entity_type": "example",
+  "schema_version": "1.0.0",
+  "content_version": 1,
+  "lifecycle_status": "draft",
+  "created_at": "2026-12-24T00:00:00Z",
+  "updated_at": "2026-12-24T09:00:00Z",
+  "language_context": {
+    "target_language": "en",
+    "supported_explanation_languages": [
+      "fa-IR"
+    ]
+  },
+  "provenance": {
+    "created_by": "Zabani editorial",
+    "sources": [
+      {
+        "source_id": "src-cambridge-bread-2026",
+        "source_type": "dictionary",
+        "title": "Cambridge Learner's Dictionary: bread",
+        "author_or_publisher": "Cambridge University Press",
+        "url": "https://dictionary.cambridge.org/dictionary/learner-english/bread",
+        "accessed_at": "2026-12-24T09:00:00Z"
+      }
+    ],
+    "review": {
+      "review_status": "not_reviewed",
+      "notes": "Original Zabani example; independent editorial review remains required."
+    }
+  },
+  "coverage": {
+    "educational": {
+      "status": "in_progress"
+    },
+    "research": {
+      "status": "in_progress"
+    },
+    "publication_readiness": {
+      "status": "not_started"
+    }
+  },
+  "primary": {
+    "text": "Would you like a slice of bread with your soup?",
+    "target_language": "en",
+    "translations": [
+      {
+        "language": "fa-IR",
+        "text": "با سوپتان یک برش نان میل دارید؟",
+        "translation_style": "natural"
+      }
+    ],
+    "cefr": "A1",
+    "difficulty": "easy",
+    "register": [
+      "neutral"
+    ],
+    "sense_refs": [
+      {
+        "entry_id": "voc-en-bread-0001",
+        "sense_id": "sen-bread-001"
+      }
+    ]
+  },
+  "details": {},
+  "supplementary": {}
+}
