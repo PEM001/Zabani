@@ -32,13 +32,13 @@
     }
   },
   "primary": {
-    "text": "I call every day.",
+    "text": "I call my mother every evening.",
     "target_language": "en",
     "translations": [
       {
         "language": "fa-IR",
-        "text": "من هر روز تماس گرفتن.",
-        "translation_style": "learner_friendly"
+        "text": "من هر شب به مادرم زنگ می‌زنم.",
+        "translation_style": "natural"
       }
     ],
     "cefr": "A1",
