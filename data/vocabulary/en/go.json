@@ -394,7 +394,6 @@
     ]
   },
   "vocabulary_dossier": {
-    "standard": "Zabani 20-group vocabulary dossier",
     "groups": [
       {
         "group_id": "identity_spelling",
@@ -725,6 +724,7 @@
     "overall_notes": [
       "Source-informed draft; not complete or approved for publication.",
       "Cambridge Learner's Dictionary consulted; corpus frequency, etymology, and independent editorial review remain outstanding."
-    ]
+    ],
+    "dossier_version": "1.0.0"
   }
 }
