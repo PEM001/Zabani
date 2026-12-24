@@ -1,0 +1,66 @@
+{
+  "id": "ex-en-book-verb-a2-0001",
+  "entity_type": "example",
+  "schema_version": "1.0.0",
+  "content_version": 1,
+  "lifecycle_status": "draft",
+  "created_at": "2026-12-24T00:00:00Z",
+  "updated_at": "2026-12-24T00:00:00Z",
+  "language_context": {
+    "target_language": "en",
+    "supported_explanation_languages": [
+      "fa-IR"
+    ]
+  },
+  "provenance": {
+    "created_by": "Zabani editorial expansion",
+    "sources": [],
+    "review": {
+      "review_status": "not_reviewed",
+      "notes": "Original contextual example based on the documented verb sense; independent editorial and Persian translation review remains required."
+    }
+  },
+  "coverage": {
+    "educational": {
+      "status": "in_progress"
+    },
+    "research": {
+      "status": "not_researched"
+    },
+    "publication_readiness": {
+      "status": "not_started"
+    }
+  },
+  "primary": {
+    "text": "I booked two seats for the evening train.",
+    "target_language": "en",
+    "translations": [
+      {
+        "language": "fa-IR",
+        "text": "من برای قطار عصر دو صندلی رزرو کردم.",
+        "translation_style": "learner_friendly"
+      }
+    ],
+    "cefr": "A2",
+    "difficulty": "easy",
+    "register": [
+      "neutral"
+    ],
+    "sense_refs": [
+      {
+        "entry_id": "voc-en-book-0001",
+        "sense_id": "sen-book-002"
+      }
+    ]
+  },
+  "details": {
+    "teaching_notes": [
+      {
+        "language": "fa-IR",
+        "note_type": "grammar",
+        "text": "الگوی کاربردی این معنی: book + an object (ticket/seat/room). در این جمله book فعل است، نه اسم."
+      }
+    ]
+  },
+  "supplementary": {}
+}

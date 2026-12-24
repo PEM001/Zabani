@@ -2,7 +2,7 @@
   "id": "voc-en-book-0001",
   "entity_type": "vocabulary_entry",
   "schema_version": "1.0.0",
-  "content_version": 2,
+  "content_version": 3,
   "lifecycle_status": "draft",
   "created_at": "2026-12-24T00:00:00Z",
   "updated_at": "2026-12-24T00:00:00Z",
@@ -14,20 +14,30 @@
   },
   "provenance": {
     "created_by": "Zabani editorial seed",
-    "sources": [],
+    "sources": [
+      {
+        "source_id": "cambridge-book-verb",
+        "source_type": "dictionary",
+        "title": "BOOK | English meaning - Cambridge Dictionary",
+        "author_or_publisher": "Cambridge University Press & Assessment",
+        "url": "https://dictionary.cambridge.org/dictionary/english/book",
+        "accessed_at": "2026-12-24T00:00:00Z",
+        "notes": "Consulted for the verb sense meaning to arrange a seat, room, ticket or appointment in advance; original Zabani examples."
+      }
+    ],
     "review": {
       "review_status": "not_reviewed",
-      "notes": "Editorial expansion only; dictionary and corpus verification and independent review remain outstanding."
+      "notes": "Editorial expansion only; dictionary and corpus verification and independent review remain outstanding. A Cambridge dictionary entry was consulted for the added verb sense; the entry remains unreviewed."
     }
   },
   "coverage": {
     "educational": {
       "status": "in_progress",
-      "notes": "Expanded with a precise learner definition, inflectional forms, US/UK IPA entries, usage patterns, collocation candidates and three linked translated examples. Full sense inventory and editorial review remain outstanding."
+      "notes": "Expanded with a precise learner definition, inflectional forms, US/UK IPA entries, usage patterns, collocation candidates and three linked translated examples. Full sense inventory and editorial review remain outstanding. A separately modelled verb sense with two translated examples and verb patterns has been added; full coverage and review remain outstanding."
     },
     "research": {
-      "status": "not_researched",
-      "notes": "No dictionary/corpus evidence; frequency and etymology not asserted."
+      "status": "in_progress",
+      "notes": "Cambridge Dictionary consulted for the book verb sense; broader corpus, learner-error and specialist research remain outstanding."
     },
     "publication_readiness": {
       "status": "not_started",
@@ -90,6 +100,57 @@
             "id": "ex-en-book-a2-0003"
           }
         ]
+      },
+      {
+        "sense_id": "sen-book-002",
+        "display_order": 2,
+        "part_of_speech": [
+          "verb"
+        ],
+        "definition": "To arrange to have a seat, room, ticket, performer, or appointment available for you at a particular future time.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "رزرو کردن؛ از پیش جا، بلیت، اتاق یا وقت گرفتن"
+          }
+        ],
+        "register": [
+          "neutral"
+        ],
+        "countability": "not_applicable",
+        "transitivity": "both",
+        "comparability": "not_applicable",
+        "educational_priority": "high",
+        "cefr_relevance": [
+          "A2",
+          "B1"
+        ],
+        "example_policy": {
+          "target_count": 8,
+          "actual_count": 2,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 0,
+            "A2": 1,
+            "B1": 1,
+            "B2": 0,
+            "C1": 0,
+            "C2": 0
+          }
+        },
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-book-verb-a2-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-book-verb-b1-0001"
+          }
+        ],
+        "source_ids": [
+          "cambridge-book-verb"
+        ]
       }
     ]
   },
@@ -113,6 +174,26 @@
       {
         "form": "books'",
         "form_type": "other",
+        "is_irregular": false
+      },
+      {
+        "form": "books",
+        "form_type": "third_person_singular",
+        "is_irregular": false
+      },
+      {
+        "form": "booked",
+        "form_type": "past",
+        "is_irregular": false
+      },
+      {
+        "form": "booked",
+        "form_type": "past_participle",
+        "is_irregular": false
+      },
+      {
+        "form": "booking",
+        "form_type": "present_participle",
         "is_irregular": false
       }
     ],
@@ -163,6 +244,28 @@
             "id": "ex-en-book-a2-0003"
           }
         ]
+      },
+      {
+        "pattern": "book + a seat/room/ticket",
+        "explanation": "Use book with the thing you arrange to have available.",
+        "sense_id": "sen-book-002",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-book-verb-a2-0001"
+          }
+        ]
+      },
+      {
+        "pattern": "book an appointment",
+        "explanation": "Use book an appointment to arrange a time to meet a professional.",
+        "sense_id": "sen-book-002",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-book-verb-b1-0001"
+          }
+        ]
       }
     ]
   },
@@ -177,7 +280,8 @@
       "Collocation candidate: book cover. Frequency and sense fit require reference/corpus verification.",
       "Collocation candidate: hardback book. Frequency and sense fit require reference/corpus verification.",
       "Collocation candidate: paperback book. Frequency and sense fit require reference/corpus verification.",
-      "Collocation candidate: reference book. Frequency and sense fit require reference/corpus verification."
+      "Collocation candidate: reference book. Frequency and sense fit require reference/corpus verification.",
+      "Verb sense sen-book-002 is supported by https://dictionary.cambridge.org/dictionary/english/book; the noun and verb senses are kept distinct. Examples are original Zabani material and remain unreviewed."
     ]
   },
   "vocabulary_dossier": {
@@ -236,7 +340,12 @@
             "explanation": "Not yet independently researched or verified."
           }
         ],
-        "content_refs": [],
+        "content_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-book-verb-a2-0001"
+          }
+        ],
         "explanation": "Only explicitly authored content is represented; unresolved subtopics remain open."
       },
       {
@@ -320,7 +429,12 @@
             "explanation": "Not yet independently researched or verified."
           }
         ],
-        "content_refs": [],
+        "content_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-book-verb-a2-0001"
+          }
+        ],
         "explanation": "Only explicitly authored content is represented; unresolved subtopics remain open."
       },
       {
@@ -348,7 +462,16 @@
             "explanation": "Not yet independently researched or verified."
           }
         ],
-        "content_refs": [],
+        "content_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-book-verb-a2-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-book-verb-b1-0001"
+          }
+        ],
         "explanation": "Only explicitly authored content is represented; unresolved subtopics remain open."
       },
       {
@@ -388,6 +511,14 @@
           {
             "entity_type": "example",
             "id": "ex-en-book-a2-0003"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-book-verb-a2-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-book-verb-b1-0001"
           }
         ],
         "explanation": "Only explicitly authored content is represented; unresolved subtopics remain open."

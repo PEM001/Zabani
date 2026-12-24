@@ -2,7 +2,7 @@
   "id": "voc-en-water-0001",
   "entity_type": "vocabulary_entry",
   "schema_version": "1.0.0",
-  "content_version": 2,
+  "content_version": 3,
   "lifecycle_status": "draft",
   "created_at": "2026-12-24T00:00:00Z",
   "updated_at": "2026-12-24T00:00:00Z",
@@ -14,20 +14,30 @@
   },
   "provenance": {
     "created_by": "Zabani editorial seed",
-    "sources": [],
+    "sources": [
+      {
+        "source_id": "cambridge-water-verb",
+        "source_type": "dictionary",
+        "title": "WATER | definition in the Cambridge English Dictionary",
+        "author_or_publisher": "Cambridge University Press & Assessment",
+        "url": "https://dictionary.cambridge.org/us/dictionary/english/water",
+        "accessed_at": "2026-12-24T00:00:00Z",
+        "notes": "Consulted for the transitive verb sense of giving water to plants or animals; original Zabani examples."
+      }
+    ],
     "review": {
       "review_status": "not_reviewed",
-      "notes": "Original learner-oriented draft; requires dictionary/corpus verification and editorial review."
+      "notes": "Original learner-oriented draft; requires dictionary/corpus verification and editorial review. A Cambridge dictionary entry was consulted for the added verb sense; the entry remains unreviewed."
     }
   },
   "coverage": {
     "educational": {
       "status": "in_progress",
-      "notes": "Expanded with a refined definition, countability guidance, inflectional notes, IPA entries, a serving-size pattern and three linked translated examples. Further senses and review remain open."
+      "notes": "Expanded with a refined definition, countability guidance, inflectional notes, IPA entries, a serving-size pattern and three linked translated examples. Further senses and review remain open. A separately modelled verb sense with two translated examples and verb patterns has been added; full coverage and review remain outstanding."
     },
     "research": {
-      "status": "not_researched",
-      "notes": "No external dictionary or corpus evidence attached; frequency is not asserted."
+      "status": "in_progress",
+      "notes": "Cambridge Dictionary consulted for the water verb sense; broader corpus, learner-error and specialist research remain outstanding."
     },
     "publication_readiness": {
       "status": "not_started",
@@ -89,6 +99,56 @@
             "id": "ex-en-water-a2-0003"
           }
         ]
+      },
+      {
+        "sense_id": "sen-water-002",
+        "display_order": 2,
+        "part_of_speech": [
+          "verb"
+        ],
+        "definition": "To give water to a plant or animal, especially by pouring water onto the soil or making drinking water available.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "آب دادن؛ آبیاری کردن؛ به حیوان آب دادن"
+          }
+        ],
+        "register": [
+          "neutral"
+        ],
+        "countability": "not_applicable",
+        "transitivity": "transitive",
+        "comparability": "not_applicable",
+        "educational_priority": "high",
+        "cefr_relevance": [
+          "B2"
+        ],
+        "example_policy": {
+          "target_count": 8,
+          "actual_count": 2,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 0,
+            "A2": 0,
+            "B1": 0,
+            "B2": 2,
+            "C1": 0,
+            "C2": 0
+          }
+        },
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-water-verb-b2-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-water-verb-b2-0002"
+          }
+        ],
+        "source_ids": [
+          "cambridge-water-verb"
+        ]
       }
     ]
   },
@@ -108,6 +168,26 @@
       {
         "form": "water's",
         "form_type": "possessive",
+        "is_irregular": false
+      },
+      {
+        "form": "waters",
+        "form_type": "third_person_singular",
+        "is_irregular": false
+      },
+      {
+        "form": "watered",
+        "form_type": "past",
+        "is_irregular": false
+      },
+      {
+        "form": "watered",
+        "form_type": "past_participle",
+        "is_irregular": false
+      },
+      {
+        "form": "watering",
+        "form_type": "present_participle",
         "is_irregular": false
       }
     ],
@@ -136,6 +216,28 @@
             "id": "ex-en-water-a1-0002"
           }
         ]
+      },
+      {
+        "pattern": "water + a plant/tree",
+        "explanation": "Use water as a transitive verb for giving plants the water they need.",
+        "sense_id": "sen-water-002",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-water-verb-b2-0001"
+          }
+        ]
+      },
+      {
+        "pattern": "water + an animal",
+        "explanation": "Use water to mean give an animal water to drink.",
+        "sense_id": "sen-water-002",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-water-verb-b2-0002"
+          }
+        ]
       }
     ]
   },
@@ -144,7 +246,8 @@
       "Initial high-utility vocabulary batch. Translation is sense-specific. No corpus rank is claimed.",
       "Collocation candidates: drink water; tap water; bottled water; running water; boiling water. Frequency and context require reference/corpus verification.",
       "The verb use of water (to give water to plants) is not yet represented as a separate sense.",
-      "Regional and historical claims remain unverified."
+      "Regional and historical claims remain unverified.",
+      "Verb sense sen-water-002 is supported by https://dictionary.cambridge.org/us/dictionary/english/water; the noun and verb senses are kept distinct. Examples are original Zabani material and remain unreviewed."
     ]
   },
   "vocabulary_dossier": {
@@ -178,7 +281,12 @@
             "explanation": "Drafted; further verification remains."
           }
         ],
-        "content_refs": []
+        "content_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-water-verb-b2-0001"
+          }
+        ]
       },
       {
         "group_id": "translations",
@@ -223,7 +331,12 @@
             "explanation": "Drafted; further verification remains."
           }
         ],
-        "content_refs": []
+        "content_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-water-verb-b2-0001"
+          }
+        ]
       },
       {
         "group_id": "grammar_word_patterns",
@@ -238,7 +351,16 @@
             "explanation": "Drafted; further verification remains."
           }
         ],
-        "content_refs": []
+        "content_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-water-verb-b2-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-water-verb-b2-0002"
+          }
+        ]
       },
       {
         "group_id": "examples_sentence_structure",
@@ -265,6 +387,14 @@
           {
             "entity_type": "example",
             "id": "ex-en-water-a2-0003"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-water-verb-b2-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-water-verb-b2-0002"
           }
         ]
       },

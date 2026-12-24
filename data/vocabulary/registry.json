@@ -135,11 +135,11 @@
       "production_status": "draft",
       "priority_tier": "unassigned",
       "content_path": "data/vocabulary/en/book.json",
-      "sense_count": 1,
-      "word_form_count": 4,
+      "sense_count": 2,
+      "word_form_count": 8,
       "coverage_status": {
         "educational": "in_progress",
-        "research": "not_researched",
+        "research": "in_progress",
         "publication_readiness": "not_started"
       }
     },
@@ -835,11 +835,11 @@
       "production_status": "draft",
       "priority_tier": "unassigned",
       "content_path": "data/vocabulary/en/house.json",
-      "sense_count": 1,
-      "word_form_count": 4,
+      "sense_count": 2,
+      "word_form_count": 8,
       "coverage_status": {
         "educational": "in_progress",
-        "research": "not_researched",
+        "research": "in_progress",
         "publication_readiness": "not_started"
       }
     },
@@ -1875,11 +1875,11 @@
       "production_status": "draft",
       "priority_tier": "unassigned",
       "content_path": "data/vocabulary/en/water.json",
-      "sense_count": 1,
-      "word_form_count": 3,
+      "sense_count": 2,
+      "word_form_count": 7,
       "coverage_status": {
         "educational": "in_progress",
-        "research": "not_researched",
+        "research": "in_progress",
         "publication_readiness": "not_started"
       }
     },

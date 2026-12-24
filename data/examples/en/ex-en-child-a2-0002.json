@@ -49,7 +49,7 @@
     "sense_refs": [
       {
         "entry_id": "voc-en-child-0001",
-        "sense_id": "sen-child-001"
+        "sense_id": "Child اسم شمارش‌پذیر است و بعد از every به شکل مفرد می‌آید."
       }
     ]
   },
@@ -57,8 +57,7 @@
     "teaching_notes": [
       {
         "language": "fa-IR",
-        "note_type": "grammar",
-        "text": "پس از every از اسم مفرد شمارش‌پذیر استفاده می‌کنیم؛ بنابراین child مفرد آمده است."
+        "note_type": "grammar"
       }
     ]
   },
