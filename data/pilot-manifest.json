@@ -12,7 +12,8 @@
     "common_expression": 1,
     "phrasal_verb": 1,
     "collocation": 12,
-    "common_mistake": 4
+    "common_mistake": 4,
+    "grammar_concept": 3
   },
   "records": [
     {
@@ -369,6 +370,21 @@
       "entity_type": "common_mistake",
       "id": "mist-en-car-0004",
       "path": "mistakes/en/mist-en-car-0004.json"
+    },
+    {
+      "entity_type": "grammar_concept",
+      "id": "gram-en-car-countable-0001",
+      "path": "grammar/en/gram-en-car-countable-0001.json"
+    },
+    {
+      "entity_type": "grammar_concept",
+      "id": "gram-en-car-plural-0001",
+      "path": "grammar/en/gram-en-car-plural-0001.json"
+    },
+    {
+      "entity_type": "grammar_concept",
+      "id": "gram-en-car-transport-0001",
+      "path": "grammar/en/gram-en-car-transport-0001.json"
     }
   ],
   "notes": [
