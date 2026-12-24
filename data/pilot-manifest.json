@@ -10,7 +10,8 @@
     "example": 46,
     "idiom": 2,
     "common_expression": 1,
-    "phrasal_verb": 1
+    "phrasal_verb": 1,
+    "collocation": 12
   },
   "records": [
     {
@@ -287,6 +288,66 @@
       "entity_type": "example",
       "id": "ex-en-car-elevator-0005",
       "path": "examples/en/ex-en-car-elevator-0005.json"
+    },
+    {
+      "entity_type": "collocation",
+      "id": "exp-en-car-collocation-0001",
+      "path": "expressions/en/exp-en-car-collocation-0001.json"
+    },
+    {
+      "entity_type": "collocation",
+      "id": "exp-en-car-collocation-0002",
+      "path": "expressions/en/exp-en-car-collocation-0002.json"
+    },
+    {
+      "entity_type": "collocation",
+      "id": "exp-en-car-collocation-0003",
+      "path": "expressions/en/exp-en-car-collocation-0003.json"
+    },
+    {
+      "entity_type": "collocation",
+      "id": "exp-en-car-collocation-0004",
+      "path": "expressions/en/exp-en-car-collocation-0004.json"
+    },
+    {
+      "entity_type": "collocation",
+      "id": "exp-en-car-collocation-0005",
+      "path": "expressions/en/exp-en-car-collocation-0005.json"
+    },
+    {
+      "entity_type": "collocation",
+      "id": "exp-en-car-collocation-0006",
+      "path": "expressions/en/exp-en-car-collocation-0006.json"
+    },
+    {
+      "entity_type": "collocation",
+      "id": "exp-en-car-collocation-0007",
+      "path": "expressions/en/exp-en-car-collocation-0007.json"
+    },
+    {
+      "entity_type": "collocation",
+      "id": "exp-en-car-collocation-0008",
+      "path": "expressions/en/exp-en-car-collocation-0008.json"
+    },
+    {
+      "entity_type": "collocation",
+      "id": "exp-en-car-collocation-0009",
+      "path": "expressions/en/exp-en-car-collocation-0009.json"
+    },
+    {
+      "entity_type": "collocation",
+      "id": "exp-en-car-collocation-0010",
+      "path": "expressions/en/exp-en-car-collocation-0010.json"
+    },
+    {
+      "entity_type": "collocation",
+      "id": "exp-en-car-collocation-0011",
+      "path": "expressions/en/exp-en-car-collocation-0011.json"
+    },
+    {
+      "entity_type": "collocation",
+      "id": "exp-en-car-collocation-0012",
+      "path": "expressions/en/exp-en-car-collocation-0012.json"
     }
   ],
   "notes": [
