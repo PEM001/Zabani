@@ -2,7 +2,7 @@
   "id": "voc-en-family-0001",
   "entity_type": "vocabulary_entry",
   "schema_version": "1.0.0",
-  "content_version": 1,
+  "content_version": 2,
   "lifecycle_status": "draft",
   "created_at": "2026-12-24T00:00:00Z",
   "updated_at": "2026-12-24T00:00:00Z",
@@ -14,10 +14,20 @@
   },
   "provenance": {
     "created_by": "Zabani editorial seed",
-    "sources": [],
+    "sources": [
+      {
+        "source_id": "cambridge-family-dictionary",
+        "source_type": "dictionary",
+        "title": "FAMILY | English meaning - Cambridge Dictionary",
+        "author_or_publisher": "Cambridge University Press & Assessment",
+        "url": "https://dictionary.cambridge.org/dictionary/english/family",
+        "accessed_at": "2026-12-24T00:00:00Z",
+        "notes": "Consulted for the documented lexical senses, grammar and pronunciation; Zabani examples are original."
+      }
+    ],
     "review": {
       "review_status": "not_reviewed",
-      "notes": "Original learner-oriented draft; requires dictionary/corpus verification and editorial review."
+      "notes": "Cambridge references consulted for documented linguistic points; original examples still require independent editorial review."
     }
   },
   "coverage": {
@@ -26,8 +36,8 @@
       "notes": "Core learner sense, Persian translation and one linked example drafted; additional senses and learning sections remain to be developed."
     },
     "research": {
-      "status": "not_researched",
-      "notes": "No external dictionary or corpus evidence attached; frequency is not asserted."
+      "status": "in_progress",
+      "notes": "Cambridge dictionary consulted for social-group countability and biological classification sense; corpus frequency and specialist review remain outstanding."
     },
     "publication_readiness": {
       "status": "not_started",
@@ -45,7 +55,7 @@
         "part_of_speech": [
           "noun"
         ],
-        "definition": "A group of people related to one another, especially parents and children.",
+        "definition": "A group of people who are related to one another, such as parents, children and other relatives.",
         "translations": [
           {
             "language": "fa-IR",
@@ -55,7 +65,7 @@
         "register": [
           "neutral"
         ],
-        "countability": "unknown",
+        "countability": "both",
         "transitivity": "not_applicable",
         "educational_priority": "essential",
         "cefr_relevance": [
@@ -63,12 +73,12 @@
           "A2"
         ],
         "example_policy": {
-          "target_count": 20,
-          "actual_count": 1,
+          "target_count": 12,
+          "actual_count": 3,
           "coverage_status": "in_progress",
           "distribution": {
             "A1": 1,
-            "A2": 0,
+            "A2": 2,
             "B1": 0,
             "B2": 0,
             "C1": 0,
@@ -79,15 +89,313 @@
           {
             "entity_type": "example",
             "id": "ex-en-family-a1-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-family-a2-0002"
+          }
+        ]
+      },
+      {
+        "sense_id": "sen-family-002",
+        "display_order": 2,
+        "part_of_speech": [
+          "noun"
+        ],
+        "definition": "A group of related animals or plants in biological classification.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "خانواده؛ تیره (در رده‌بندی زیستی)"
+          }
+        ],
+        "register": [
+          "neutral",
+          "technical"
+        ],
+        "countability": "countable",
+        "transitivity": "not_applicable",
+        "educational_priority": "medium",
+        "cefr_relevance": [
+          "B1",
+          "B2"
+        ],
+        "example_policy": {
+          "target_count": 6,
+          "actual_count": 1,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 0,
+            "A2": 0,
+            "B1": 1,
+            "B2": 0,
+            "C1": 0,
+            "C2": 0
+          }
+        },
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-family-b1-0001"
+          }
+        ],
+        "notes": [
+          "Biological classification use; translate the taxonomic rank as تیره in Persian biology contexts."
+        ]
+      }
+    ]
+  },
+  "details": {
+    "word_forms": [
+      {
+        "form": "family",
+        "form_type": "singular",
+        "is_irregular": false
+      },
+      {
+        "form": "families",
+        "form_type": "plural",
+        "is_irregular": true
+      },
+      {
+        "form": "family's",
+        "form_type": "possessive",
+        "is_irregular": false
+      },
+      {
+        "form": "families'",
+        "form_type": "other",
+        "is_irregular": true
+      }
+    ],
+    "pronunciations": [
+      {
+        "notation": "IPA",
+        "value": "/ˈfæm.ə.li/",
+        "locale": "en-US",
+        "accent": "General American"
+      },
+      {
+        "notation": "IPA",
+        "value": "/ˈfæm.ə.li/",
+        "locale": "en-GB",
+        "accent": "British English"
+      }
+    ],
+    "word_behavior_patterns": [
+      {
+        "pattern": "a family / families",
+        "explanation": "Use the countable noun for one or more family groups.",
+        "sense_id": "sen-family-001",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-family-a1-0001"
+          }
+        ]
+      },
+      {
+        "pattern": "family + singular or plural verb",
+        "explanation": "Collective family can take singular agreement when treated as one unit; plural agreement is also used, especially in British English, when focusing on members.",
+        "sense_id": "sen-family-001",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-family-a2-0002"
+          }
+        ]
+      },
+      {
+        "pattern": "the ... family",
+        "explanation": "In biology, family names identify related groups of organisms.",
+        "sense_id": "sen-family-002",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-family-b1-0001"
           }
         ]
       }
     ]
   },
-  "details": {},
   "supplementary": {
     "editorial_notes": [
-      "Initial high-utility vocabulary batch. Translation is sense-specific. No corpus rank is claimed."
+      "Initial high-utility vocabulary batch. Translation is sense-specific. No corpus rank is claimed.",
+      "Added the biological classification sense and collective-noun agreement note; independent review remains outstanding."
+    ]
+  },
+  "vocabulary_dossier": {
+    "dossier_version": "1.0.0",
+    "groups": [
+      {
+        "group_id": "identity_spelling",
+        "title": "Identity & Spelling",
+        "purpose": "Headword identity and spelling",
+        "status": "in_progress",
+        "subtopics": [],
+        "content_refs": []
+      },
+      {
+        "group_id": "meanings_senses",
+        "title": "Meanings & Senses",
+        "purpose": "Core sense; further senses pending",
+        "status": "in_progress",
+        "subtopics": [],
+        "content_refs": []
+      },
+      {
+        "group_id": "translations",
+        "title": "Translations",
+        "purpose": "Persian translation",
+        "status": "in_progress",
+        "subtopics": [],
+        "content_refs": []
+      },
+      {
+        "group_id": "pronunciation",
+        "title": "Pronunciation",
+        "purpose": "Verified IPA and audio",
+        "status": "in_progress",
+        "subtopics": [],
+        "content_refs": []
+      },
+      {
+        "group_id": "word_forms_inflections",
+        "title": "Word Forms & Inflections",
+        "purpose": "Inflectional forms",
+        "status": "in_progress",
+        "subtopics": [],
+        "content_refs": []
+      },
+      {
+        "group_id": "grammar_word_patterns",
+        "title": "Grammar & Word Patterns",
+        "purpose": "Part of speech and basic grammar",
+        "status": "in_progress",
+        "subtopics": [],
+        "content_refs": []
+      },
+      {
+        "group_id": "examples_sentence_structure",
+        "title": "Examples & Sentence Structure",
+        "purpose": "One translated linked example",
+        "status": "in_progress",
+        "subtopics": [],
+        "content_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-child-a1-0001"
+          }
+        ]
+      },
+      {
+        "group_id": "expressions_idioms",
+        "title": "Expressions & Idioms",
+        "purpose": "Idioms and fixed expressions",
+        "status": "not_started",
+        "subtopics": [],
+        "content_refs": []
+      },
+      {
+        "group_id": "phrasal_verbs",
+        "title": "Phrasal Verbs",
+        "purpose": "Related phrasal verbs",
+        "status": "not_started",
+        "subtopics": [],
+        "content_refs": []
+      },
+      {
+        "group_id": "collocations",
+        "title": "Collocations",
+        "purpose": "Common combinations",
+        "status": "not_started",
+        "subtopics": [],
+        "content_refs": []
+      },
+      {
+        "group_id": "word_formation_compounds",
+        "title": "Word Formation & Compounds",
+        "purpose": "Derivation and compounds",
+        "status": "not_started",
+        "subtopics": [],
+        "content_refs": []
+      },
+      {
+        "group_id": "semantic_relations",
+        "title": "Semantic Relations",
+        "purpose": "Synonyms and semantic relations",
+        "status": "not_started",
+        "subtopics": [],
+        "content_refs": []
+      },
+      {
+        "group_id": "homophones_confusables",
+        "title": "Homophones & Confusables",
+        "purpose": "Confusable words",
+        "status": "not_started",
+        "subtopics": [],
+        "content_refs": []
+      },
+      {
+        "group_id": "usage_register",
+        "title": "Usage & Register",
+        "purpose": "Basic neutral register",
+        "status": "in_progress",
+        "subtopics": [],
+        "content_refs": []
+      },
+      {
+        "group_id": "regional_usage",
+        "title": "Regional Usage",
+        "purpose": "Regional variation",
+        "status": "not_researched",
+        "subtopics": [],
+        "content_refs": []
+      },
+      {
+        "group_id": "domain_specific_usage",
+        "title": "Domain-Specific Usage",
+        "purpose": "Specialist use",
+        "status": "not_started",
+        "subtopics": [],
+        "content_refs": []
+      },
+      {
+        "group_id": "etymology_history",
+        "title": "Etymology & History",
+        "purpose": "Verified origin and history",
+        "status": "not_researched",
+        "subtopics": [],
+        "content_refs": []
+      },
+      {
+        "group_id": "culture_sensitive_usage",
+        "title": "Culture & Sensitive Usage",
+        "purpose": "Cultural context",
+        "status": "not_researched",
+        "subtopics": [],
+        "content_refs": []
+      },
+      {
+        "group_id": "common_mistakes",
+        "title": "Common Mistakes",
+        "purpose": "Learner errors",
+        "status": "not_started",
+        "subtopics": [],
+        "content_refs": []
+      },
+      {
+        "group_id": "learning_support",
+        "title": "Learning Support",
+        "purpose": "Learning support",
+        "status": "in_progress",
+        "subtopics": [],
+        "content_refs": []
+      }
+    ],
+    "overall_notes": [
+      "20-group coverage tracker initialized; not all groups are populated.",
+      "Research and publication status remain open; no missing information is fabricated."
     ]
   }
 }
