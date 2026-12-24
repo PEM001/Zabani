@@ -2,10 +2,10 @@
   "id": "voc-en-come-0001",
   "entity_type": "vocabulary_entry",
   "schema_version": "1.0.0",
-  "content_version": 2,
+  "content_version": 3,
   "lifecycle_status": "draft",
   "created_at": "2026-12-24T00:00:00Z",
-  "updated_at": "2026-12-24T12:00:00Z",
+  "updated_at": "2026-12-24T14:00:00Z",
   "language_context": {
     "target_language": "en",
     "supported_explanation_languages": [
@@ -34,17 +34,17 @@
     ],
     "review": {
       "review_status": "not_reviewed",
-      "notes": "Dictionary and grammar references consulted for this editorial expansion. Independent review and corpus verification remain outstanding."
+      "notes": "Cambridge dictionary and grammar references consulted. New original sense-linked examples and expanded usage patterns added; independent editorial review and corpus verification remain outstanding."
     }
   },
   "coverage": {
     "educational": {
       "status": "in_progress",
-      "notes": "Core senses, Persian glosses, inflectional forms, IPA, grammar patterns and original sense-linked examples expanded. Phraseology inventory, collocations, learner exercises, common-error coverage and editorial review remain."
+      "notes": "Core senses, translations, inflections, IPA, grammar patterns and expanded original sense-linked examples are present. Full phrasal-verb and expression inventories, systematic collocations, common-error explanations, exercises and independent review remain outstanding."
     },
     "research": {
       "status": "in_progress",
-      "notes": "Cambridge/Oxford dictionary and grammar sources attached. Corpus frequency, etymology and broader regional evidence have not been established."
+      "notes": "Dictionary and grammar references are attached. Corpus frequency, comprehensive regional usage and etymology are not claimed as researched."
     },
     "publication_readiness": {
       "status": "not_started",
@@ -81,11 +81,11 @@
         ],
         "example_policy": {
           "target_count": 20,
-          "actual_count": 3,
+          "actual_count": 5,
           "coverage_status": "in_progress",
           "distribution": {
-            "A1": 2,
-            "A2": 1,
+            "A1": 3,
+            "A2": 2,
             "B1": 0,
             "B2": 0,
             "C1": 0,
@@ -104,6 +104,14 @@
           {
             "entity_type": "example",
             "id": "ex-en-come-expanded-02"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-come-deep-01"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-come-deep-02"
           }
         ],
         "source_ids": [
@@ -137,11 +145,11 @@
         ],
         "example_policy": {
           "target_count": 10,
-          "actual_count": 2,
+          "actual_count": 4,
           "coverage_status": "in_progress",
           "distribution": {
-            "A1": 1,
-            "A2": 1,
+            "A1": 2,
+            "A2": 2,
             "B1": 0,
             "B2": 0,
             "C1": 0,
@@ -156,6 +164,14 @@
           {
             "entity_type": "example",
             "id": "ex-en-come-expanded-04"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-come-deep-03"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-come-deep-04"
           }
         ],
         "source_ids": [
@@ -191,12 +207,12 @@
         ],
         "example_policy": {
           "target_count": 10,
-          "actual_count": 2,
+          "actual_count": 4,
           "coverage_status": "in_progress",
           "distribution": {
             "A1": 0,
             "A2": 0,
-            "B1": 2,
+            "B1": 4,
             "B2": 0,
             "C1": 0,
             "C2": 0
@@ -210,6 +226,14 @@
           {
             "entity_type": "example",
             "id": "ex-en-come-expanded-06"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-come-deep-05"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-come-deep-06"
           }
         ],
         "source_ids": [
@@ -246,12 +270,12 @@
         ],
         "example_policy": {
           "target_count": 10,
-          "actual_count": 2,
+          "actual_count": 4,
           "coverage_status": "in_progress",
           "distribution": {
             "A1": 0,
-            "A2": 1,
-            "B1": 1,
+            "A2": 2,
+            "B1": 2,
             "B2": 0,
             "C1": 0,
             "C2": 0
@@ -265,6 +289,14 @@
           {
             "entity_type": "example",
             "id": "ex-en-come-expanded-08"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-come-deep-07"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-come-deep-08"
           }
         ],
         "source_ids": [
@@ -347,6 +379,36 @@
         "pattern": "come + time expression",
         "explanation": "Use come to describe an event or occasion arriving.",
         "sense_id": "sen-come-003"
+      },
+      {
+        "pattern": "come along",
+        "explanation": "Invite someone to accompany you or describe someone joining an activity.",
+        "sense_id": "sen-come-001"
+      },
+      {
+        "pattern": "come back",
+        "explanation": "Return to the place where the speaker is or was.",
+        "sense_id": "sen-come-001"
+      },
+      {
+        "pattern": "come across + noun",
+        "explanation": "Meet or find someone or something by chance.",
+        "sense_id": "sen-come-001"
+      },
+      {
+        "pattern": "come into effect",
+        "explanation": "Begin to operate or be applied, especially for a rule or law.",
+        "sense_id": "sen-come-003"
+      },
+      {
+        "pattern": "come to an end",
+        "explanation": "Reach the point at which an event or period finishes.",
+        "sense_id": "sen-come-003"
+      },
+      {
+        "pattern": "come true",
+        "explanation": "Become real or happen as hoped or expected.",
+        "sense_id": "sen-come-004"
       }
     ]
   },
@@ -525,9 +587,45 @@
             "entity_type": "example",
             "id": "ex-en-come-expanded-08",
             "content_version": 1
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-come-deep-01"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-come-deep-02"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-come-deep-03"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-come-deep-04"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-come-deep-05"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-come-deep-06"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-come-deep-07"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-come-deep-08"
           }
         ],
-        "explanation": "Initial pass completed only where supported by the current dictionary and grammar references. Further dedicated work and review are required."
+        "explanation": "Initial pass completed only where supported by the current dictionary and grammar references. Further dedicated work and review are required.",
+        "source_ids": [
+          "src-cambridge-come-2026",
+          "src-cambridge-come-grammar-2026"
+        ]
       },
       {
         "group_id": "expressions_idioms",
@@ -543,7 +641,11 @@
           }
         ],
         "content_refs": [],
-        "explanation": "Initial pass completed only where supported by the current dictionary and grammar references. Further dedicated work and review are required."
+        "explanation": "Initial pass completed only where supported by the current dictionary and grammar references. Further dedicated work and review are required.",
+        "source_ids": [
+          "src-cambridge-come-2026",
+          "src-cambridge-come-grammar-2026"
+        ]
       },
       {
         "group_id": "phrasal_verbs",
@@ -559,7 +661,11 @@
           }
         ],
         "content_refs": [],
-        "explanation": "Initial pass completed only where supported by the current dictionary and grammar references. Further dedicated work and review are required."
+        "explanation": "Initial pass completed only where supported by the current dictionary and grammar references. Further dedicated work and review are required.",
+        "source_ids": [
+          "src-cambridge-come-2026",
+          "src-cambridge-come-grammar-2026"
+        ]
       },
       {
         "group_id": "collocations",
@@ -575,7 +681,11 @@
           }
         ],
         "content_refs": [],
-        "explanation": "Initial pass completed only where supported by the current dictionary and grammar references. Further dedicated work and review are required."
+        "explanation": "Initial pass completed only where supported by the current dictionary and grammar references. Further dedicated work and review are required.",
+        "source_ids": [
+          "src-cambridge-come-2026",
+          "src-cambridge-come-grammar-2026"
+        ]
       },
       {
         "group_id": "word_formation_compounds",
