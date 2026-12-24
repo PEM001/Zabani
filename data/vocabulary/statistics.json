@@ -6,13 +6,13 @@
   "senses": 16,
   "word_forms": 14,
   "content_entities_by_type": {
+    "collocation": 12,
     "common_expression": 1,
+    "common_mistake": 4,
     "example": 46,
     "idiom": 2,
     "phrasal_verb": 1,
-    "vocabulary_entry": 5,
-    "collocation": 12,
-    "common_mistake": 4
+    "vocabulary_entry": 5
   },
   "examples_by_cefr": {
     "A1": 6,
