@@ -41,6 +41,9 @@ def audit(path: Path) -> list[str]:
     senses = primary.get("senses", [])
     if not senses:
         errors.append("no senses")
+    sense_ids = [sense.get("sense_id") for sense in senses]
+    if len(sense_ids) != len(set(sense_ids)):
+        errors.append("duplicate sense_id values")
     for i, sense in enumerate(senses, 1):
         prefix = f"sense[{i}]"
         definition = sense.get("definition", "")
@@ -48,9 +51,16 @@ def audit(path: Path) -> list[str]:
             errors.append(f"{prefix}: definition is missing, too short, or templated")
         if not sense.get("translations"):
             errors.append(f"{prefix}: no translation")
-        if not sense.get("example_refs"):
+        example_refs = sense.get("example_refs", [])
+        if not example_refs:
             errors.append(f"{prefix}: no sense-linked examples")
-        if sense.get("part_of_speech") == ["noun"] and sense.get("countability") in (None, "unknown"):
+        example_ids = [ref.get("id") for ref in example_refs]
+        if len(example_ids) != len(set(example_ids)):
+            errors.append(f"{prefix}: duplicate example references")
+        policy = sense.get("example_policy", {})
+        if policy and policy.get("actual_count") != len(example_refs):
+            errors.append(f"{prefix}: example_policy.actual_count does not match unique example_refs")
+        if "noun" in sense.get("part_of_speech", []) and sense.get("countability") in (None, "unknown"):
             errors.append(f"{prefix}: noun countability unresolved")
         if "verb" in sense.get("part_of_speech", []) and sense.get("transitivity") in (None, "unknown"):
             errors.append(f"{prefix}: verb transitivity unresolved")
@@ -66,6 +76,9 @@ def audit(path: Path) -> list[str]:
     ids = [g.get("group_id") for g in groups]
     if len(ids) != 20 or set(ids) != GROUPS:
         errors.append("dossier must contain the 20 unique groups")
+    group_ids = [g.get("group_id") for g in groups]
+    if len(group_ids) != len(set(group_ids)):
+        errors.append("duplicate dossier group_id values")
     for group in groups:
         gid = group.get("group_id", "<missing>")
         if group.get("status") not in TERMINAL:
