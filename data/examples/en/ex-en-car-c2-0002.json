@@ -1,0 +1,210 @@
+{
+  "id": "ex-en-car-c2-0002",
+  "entity_type": "example",
+  "schema_version": "1.0.0",
+  "content_version": 1,
+  "lifecycle_status": "draft",
+  "created_at": "2026-12-24T00:00:00Z",
+  "updated_at": "2026-12-24T00:00:00Z",
+  "language_context": {
+    "target_language": "en",
+    "supported_explanation_languages": [
+      "fa-IR"
+    ]
+  },
+  "provenance": {
+    "created_by": "Zabani editorial seed",
+    "sources": [],
+    "review": {
+      "review_status": "not_reviewed",
+      "notes": "Original editorial example; pending linguistic and pedagogical review."
+    }
+  },
+  "coverage": {
+    "educational": {
+      "status": "in_progress"
+    },
+    "research": {
+      "status": "not_researched"
+    },
+    "publication_readiness": {
+      "status": "not_started"
+    }
+  },
+  "primary": {
+    "text": "Any assessment of the car’s efficiency must account for the energy consumed throughout its life cycle.",
+    "target_language": "en",
+    "translations": [
+      {
+        "language": "fa-IR",
+        "text": "هر ارزیابی از بهره‌وری خودرو باید انرژی مصرف‌شده در سراسر چرخهٔ عمر آن را در نظر بگیرد.",
+        "translation_style": "natural"
+      }
+    ],
+    "cefr": "C2",
+    "difficulty": "advanced",
+    "sense_refs": [
+      {
+        "entry_id": "voc-en-car-0001",
+        "sense_id": "sen-car-noun-001"
+      }
+    ]
+  },
+  "details": {
+    "tokens": [
+      {
+        "token_id": "tok-ex-en-car-c2-0002-1",
+        "surface": "Any",
+        "normalized": "any",
+        "sequence": 0,
+        "start_offset": 0,
+        "end_offset": 3,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-c2-0002-2",
+        "surface": "assessment",
+        "normalized": "assessment",
+        "sequence": 1,
+        "start_offset": 4,
+        "end_offset": 14,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-c2-0002-3",
+        "surface": "of",
+        "normalized": "of",
+        "sequence": 2,
+        "start_offset": 15,
+        "end_offset": 17,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-c2-0002-4",
+        "surface": "the",
+        "normalized": "the",
+        "sequence": 3,
+        "start_offset": 18,
+        "end_offset": 21,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-c2-0002-5",
+        "surface": "car’s",
+        "normalized": "car’s",
+        "sequence": 4,
+        "start_offset": 22,
+        "end_offset": 27,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-c2-0002-6",
+        "surface": "efficiency",
+        "normalized": "efficiency",
+        "sequence": 5,
+        "start_offset": 28,
+        "end_offset": 38,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-c2-0002-7",
+        "surface": "must",
+        "normalized": "must",
+        "sequence": 6,
+        "start_offset": 39,
+        "end_offset": 43,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-c2-0002-8",
+        "surface": "account",
+        "normalized": "account",
+        "sequence": 7,
+        "start_offset": 44,
+        "end_offset": 51,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-c2-0002-9",
+        "surface": "for",
+        "normalized": "for",
+        "sequence": 8,
+        "start_offset": 52,
+        "end_offset": 55,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-c2-0002-10",
+        "surface": "the",
+        "normalized": "the",
+        "sequence": 9,
+        "start_offset": 56,
+        "end_offset": 59,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-c2-0002-11",
+        "surface": "energy",
+        "normalized": "energy",
+        "sequence": 10,
+        "start_offset": 60,
+        "end_offset": 66,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-c2-0002-12",
+        "surface": "consumed",
+        "normalized": "consumed",
+        "sequence": 11,
+        "start_offset": 67,
+        "end_offset": 75,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-c2-0002-13",
+        "surface": "throughout",
+        "normalized": "throughout",
+        "sequence": 12,
+        "start_offset": 76,
+        "end_offset": 86,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-c2-0002-14",
+        "surface": "its",
+        "normalized": "its",
+        "sequence": 13,
+        "start_offset": 87,
+        "end_offset": 90,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-c2-0002-15",
+        "surface": "life",
+        "normalized": "life",
+        "sequence": 14,
+        "start_offset": 91,
+        "end_offset": 95,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-c2-0002-16",
+        "surface": "cycle",
+        "normalized": "cycle",
+        "sequence": 15,
+        "start_offset": 96,
+        "end_offset": 101,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-c2-0002-17",
+        "surface": ".",
+        "sequence": 16,
+        "start_offset": 101,
+        "end_offset": 102,
+        "token_kind": "punctuation"
+      }
+    ]
+  },
+  "supplementary": {}
+}
