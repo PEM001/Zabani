@@ -20,6 +20,7 @@ def main():
     parser.add_argument("--packages", required=True)
     parser.add_argument("--summary", required=True)
     parser.add_argument("--expected-candidates", type=int, default=1000)
+    parser.add_argument("--report", default="build/staging/wiktextract-live-report.json")
     args = parser.parse_args()
     candidates = list(read_jsonl(Path(args.candidates)))
     packages = list(read_jsonl(Path(args.packages)))
@@ -61,8 +62,4 @@ def main():
     Path(args.report).write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 if __name__ == "__main__":
-    # report path is required separately so the workflow can retain it as an artifact.
-    import sys
-    if "--report" not in sys.argv:
-        sys.argv.extend(["--report", "build/staging/wiktextract-live-report.json"])
     main()
