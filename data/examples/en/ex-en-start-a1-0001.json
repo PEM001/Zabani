@@ -2,10 +2,10 @@
   "id": "ex-en-start-a1-0001",
   "entity_type": "example",
   "schema_version": "1.0.0",
-  "content_version": 1,
+  "content_version": 2,
   "lifecycle_status": "draft",
   "created_at": "2026-12-24T00:00:00Z",
-  "updated_at": "2026-12-24T00:00:00Z",
+  "updated_at": "2026-12-24T17:05:00Z",
   "language_context": {
     "target_language": "en",
     "supported_explanation_languages": [
@@ -17,7 +17,7 @@
     "sources": [],
     "review": {
       "review_status": "not_reviewed",
-      "notes": "Template-based initial example; requires editorial review for naturalness."
+      "notes": "Original seed example corrected for naturalness and accurate Persian translation; independent editorial review remains pending."
     }
   },
   "coverage": {
@@ -32,13 +32,13 @@
     }
   },
   "primary": {
-    "text": "I start every day.",
+    "text": "I start work at eight every day.",
     "target_language": "en",
     "translations": [
       {
         "language": "fa-IR",
-        "text": "من هر روز شروع کردن.",
-        "translation_style": "learner_friendly"
+        "text": "من هر روز ساعت هشت کارم را شروع می‌کنم.",
+        "translation_style": "natural"
       }
     ],
     "cefr": "A1",
