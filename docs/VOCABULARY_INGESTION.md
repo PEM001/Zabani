@@ -161,3 +161,23 @@ python tools/validate_persian_translations.py \\
 ```
 
 The validator is a structural and basic-script check, **not** a semantic translation evaluator. Valid submissions remain review data; even an approved translation cannot enter canonical vocabulary through this tool. Promotion requires a separate editorial and schema-validation process. Invalid rows are reported with task IDs and reasons; the command exits non-zero if any row is invalid.
+
+
+### Batch machine-translation worker (drafts only)
+
+`tools/translate_persian_batch.py` is an opt-in worker for an OpenAI-compatible Chat Completions endpoint. It reads the sense-level JSONL queue, sends each sense with its POS, glosses, tags and up to five same-sense examples, and writes one draft submission per successful task. It does **not** overwrite the source queue or write canonical vocabulary.
+
+Set credentials outside the repository and run a small pilot first:
+
+```bash
+export OPENAI_API_KEY="..."
+export ZABANI_LLM_MODEL="gpt-4.1-mini"
+python tools/translate_persian_batch.py \
+  --queue build/translation-queue/persian-translation-tasks.jsonl \
+  --output build/translation-queue/machine-drafts.jsonl \
+  --max-tasks 25 --requests-per-minute 10
+```
+
+The worker requires HTTPS (except localhost), supports compatible custom endpoints through `ZABANI_LLM_BASE_URL`, retries transient failures with backoff, limits request rate, flushes durable output checkpoints, and resumes by skipping task IDs already present in the output file. Keep the output file between runs to resume. Never commit API keys, raw provider responses, or private credentials.
+
+Successful results are marked `pending_review`, identify the model in `translator`, and include a prompt version and source-task digest. The worker performs only a basic Persian-script check; it cannot establish translation correctness. Failed tasks are reported to stdout and remain eligible for a later retry. Use `tools/validate_persian_translations.py` after generation to check structural consistency. Human review remains mandatory, and canonical promotion remains blocked. Start with a small sample, manually inspect terminology and sense alignment, then scale only after the pilot is accepted. Provider usage may incur charges.
