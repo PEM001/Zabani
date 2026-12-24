@@ -419,7 +419,7 @@
       "word_form_count": 4,
       "coverage_status": {
         "educational": "in_progress",
-        "research": "not_researched",
+        "research": "in_progress",
         "publication_readiness": "not_started"
       }
     },
@@ -639,7 +639,7 @@
       "word_form_count": 2,
       "coverage_status": {
         "educational": "in_progress",
-        "research": "not_researched",
+        "research": "in_progress",
         "publication_readiness": "not_started"
       }
     },
@@ -1479,7 +1479,7 @@
       "word_form_count": 4,
       "coverage_status": {
         "educational": "in_progress",
-        "research": "not_researched",
+        "research": "in_progress",
         "publication_readiness": "not_started"
       }
     },
@@ -1719,7 +1719,7 @@
       "word_form_count": 4,
       "coverage_status": {
         "educational": "in_progress",
-        "research": "not_researched",
+        "research": "in_progress",
         "publication_readiness": "not_started"
       }
     },
