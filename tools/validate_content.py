@@ -15,6 +15,16 @@ ROOT = Path(__file__).resolve().parents[1]
 SCHEMA_DIR = ROOT / "schemas"
 DATA_DIR = ROOT / "data"
 
+REQUIRED_VOCABULARY_DOSSIER_GROUPS = {
+    "identity_spelling", "meanings_senses", "translations", "pronunciation",
+    "word_forms_inflections", "grammar_word_patterns",
+    "examples_sentence_structure", "expressions_idioms", "phrasal_verbs",
+    "collocations", "word_formation_compounds", "semantic_relations",
+    "homophones_confusables", "usage_register", "regional_usage",
+    "domain_specific_usage", "etymology_history", "culture_sensitive_usage",
+    "common_mistakes", "learning_support",
+}
+
 ENTITY_SCHEMAS = {
     "vocabulary_entry": "vocabulary/vocabulary-entry.schema.json",
     "example": "content/example.schema.json",
@@ -129,6 +139,22 @@ def main() -> int:
                 for sense in document.get("primary", {}).get("senses", [])
                 if isinstance(sense, dict) and isinstance(sense.get("sense_id"), str)
             }
+            dossier = document.get("vocabulary_dossier")
+            if dossier is not None:
+                groups = dossier.get("groups", []) if isinstance(dossier, dict) else []
+                group_ids = [
+                    group.get("group_id")
+                    for group in groups
+                    if isinstance(group, dict)
+                ]
+                if len(group_ids) != 20 or set(group_ids) != REQUIRED_VOCABULARY_DOSSIER_GROUPS:
+                    missing = sorted(REQUIRED_VOCABULARY_DOSSIER_GROUPS - set(group_ids))
+                    unexpected = sorted(set(group_ids) - REQUIRED_VOCABULARY_DOSSIER_GROUPS)
+                    errors.append(
+                        f"{path.relative_to(ROOT)}: vocabulary dossier must contain each of "
+                        f"the 20 reference groups exactly once; missing={missing}, "
+                        f"unexpected={unexpected}, total={len(group_ids)}"
+                    )
 
     # Resolve explicit entity references across the canonical data tree.
     for path, document in records:
