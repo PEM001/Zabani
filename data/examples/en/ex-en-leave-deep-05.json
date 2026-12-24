@@ -1,0 +1,79 @@
+{
+  "id": "ex-en-leave-deep-05",
+  "entity_type": "example",
+  "schema_version": "1.0.0",
+  "content_version": 1,
+  "lifecycle_status": "draft",
+  "created_at": "2026-12-24T09:00:00Z",
+  "updated_at": "2026-12-24T09:00:00Z",
+  "language_context": {
+    "target_language": "en",
+    "supported_explanation_languages": [
+      "fa-IR"
+    ]
+  },
+  "provenance": {
+    "created_by": "Zabani editorial",
+    "sources": [
+      {
+        "source_id": "src-cambridge-leave-2026",
+        "source_type": "dictionary",
+        "title": "Cambridge Dictionary: leave",
+        "author_or_publisher": "Cambridge University Press",
+        "url": "https://dictionary.cambridge.org/dictionary/english/leave",
+        "accessed_at": "2026-12-24T09:00:00Z"
+      },
+      {
+        "source_id": "src-cambridge-leave-behind-2026",
+        "source_type": "dictionary",
+        "title": "Cambridge Dictionary: leave something/someone behind",
+        "author_or_publisher": "Cambridge University Press",
+        "url": "https://dictionary.cambridge.org/us/dictionary/english/leave-behind",
+        "accessed_at": "2026-12-24T09:00:00Z"
+      }
+    ],
+    "review": {
+      "review_status": "not_reviewed",
+      "notes": "Original Zabani example informed by cited dictionary sources; independent review remains pending."
+    }
+  },
+  "coverage": {
+    "educational": {
+      "status": "in_progress"
+    },
+    "research": {
+      "status": "in_progress"
+    },
+    "publication_readiness": {
+      "status": "not_started"
+    }
+  },
+  "primary": {
+    "text": "I left the children playing in the garden.",
+    "target_language": "en",
+    "translations": [
+      {
+        "language": "fa-IR",
+        "text": "بچه‌ها را در حالی که در باغ بازی می‌کردند ترک کردم.",
+        "translation_style": "natural"
+      }
+    ],
+    "cefr": "B1",
+    "difficulty": "challenging",
+    "register": [
+      "neutral"
+    ],
+    "sense_refs": [
+      {
+        "entry_id": "voc-en-leave-0001",
+        "sense_id": "sen-leave-003"
+      }
+    ],
+    "source_ids": [
+      "src-cambridge-leave-2026",
+      "src-cambridge-leave-behind-2026"
+    ]
+  },
+  "details": {},
+  "supplementary": {}
+}
