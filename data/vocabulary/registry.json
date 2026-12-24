@@ -975,11 +975,11 @@
       "production_status": "draft",
       "priority_tier": "unassigned",
       "content_path": "data/vocabulary/en/leg.json",
-      "sense_count": 3,
-      "word_form_count": 2,
+      "sense_count": 5,
+      "word_form_count": 4,
       "coverage_status": {
         "educational": "in_progress",
-        "research": "not_researched",
+        "research": "in_progress",
         "publication_readiness": "not_started"
       }
     },

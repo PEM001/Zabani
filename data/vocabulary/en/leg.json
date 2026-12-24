@@ -2,10 +2,10 @@
   "id": "voc-en-leg-0001",
   "entity_type": "vocabulary_entry",
   "schema_version": "1.0.0",
-  "content_version": 1,
+  "content_version": 2,
   "lifecycle_status": "draft",
   "created_at": "2026-12-23T00:00:00Z",
-  "updated_at": "2026-12-23T00:00:00Z",
+  "updated_at": "2026-12-24T00:00:00Z",
   "language_context": {
     "target_language": "en",
     "supported_explanation_languages": [
@@ -14,24 +14,43 @@
   },
   "provenance": {
     "created_by": "Zabani editorial seed",
-    "sources": [],
+    "sources": [
+      {
+        "source_id": "cambridge-leg-learner",
+        "source_type": "dictionary",
+        "title": "LEG | meaning - Cambridge Learner's Dictionary",
+        "author_or_publisher": "Cambridge University Press & Assessment",
+        "url": "https://dictionary.cambridge.org/dictionary/learner-english/leg",
+        "accessed_at": "2026-12-24T00:00:00Z",
+        "notes": "Consulted for body, animal, food, furniture, clothing and journey/competition senses. Zabani examples are original."
+      },
+      {
+        "source_id": "cambridge-leg-english",
+        "source_type": "dictionary",
+        "title": "LEG | English meaning - Cambridge Dictionary",
+        "author_or_publisher": "Cambridge University Press & Assessment",
+        "url": "https://dictionary.cambridge.org/dictionary/english/leg",
+        "accessed_at": "2026-12-24T00:00:00Z",
+        "notes": "Consulted for the core body, clothing, furniture and journey-stage senses."
+      }
+    ],
     "review": {
       "review_status": "not_reviewed",
-      "notes": "Pilot record; factual and linguistic review required before publication."
+      "notes": "Cambridge Learner's Dictionary and Cambridge Dictionary consulted. Persian glosses, sense boundaries and examples require independent editorial review."
     }
   },
   "coverage": {
     "educational": {
       "status": "in_progress",
-      "notes": "Initial structural pilot; full educational dossier not yet authored."
+      "notes": "Five countable noun senses, IPA, regular plural and six translated examples drafted; exercises, broader examples and audio remain."
     },
     "research": {
-      "status": "not_researched",
-      "notes": "Corpus statistics, etymology and specialist claims are not populated."
+      "status": "in_progress",
+      "notes": "Cambridge sources consulted; corpus frequency, etymology, regional terminology and specialist anatomy/food contexts remain."
     },
     "publication_readiness": {
       "status": "not_started",
-      "notes": "Draft pilot only; not approved for learner-facing release."
+      "notes": "Draft only; independent review and remaining dossier sections outstanding."
     }
   },
   "primary": {
@@ -45,14 +64,49 @@
         "part_of_speech": [
           "noun"
         ],
-        "definition": "One of the two lower limbs of a person, or one of the limbs of an animal, used for standing and walking.",
+        "definition": "One of the limbs of a person or animal used for standing, walking, or running.",
         "translations": [
           {
             "language": "fa-IR",
             "text": "پا؛ اندام حرکتی"
           }
         ],
-        "countability": "countable"
+        "countability": "countable",
+        "register": [
+          "neutral"
+        ],
+        "educational_priority": "essential",
+        "cefr_relevance": [
+          "A1",
+          "A2"
+        ],
+        "example_policy": {
+          "target_count": 20,
+          "actual_count": 2,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 2,
+            "A2": 0,
+            "B1": 0,
+            "B2": 0,
+            "C1": 0,
+            "C2": 0
+          }
+        },
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-leg-a1-0002"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-leg-a1-0003"
+          }
+        ],
+        "notes": [
+          "The plural is legs. The word can refer to human or animal limbs.",
+          "A leg may be injured, broken, painful, or tired."
+        ]
       },
       {
         "sense_id": "sen-leg-noun-002",
@@ -60,14 +114,44 @@
         "part_of_speech": [
           "noun"
         ],
-        "definition": "One of the parts that support a table, chair, or other piece of furniture.",
+        "definition": "One of the vertical parts that support a piece of furniture or another object.",
         "translations": [
           {
             "language": "fa-IR",
-            "text": "پایهٔ میز یا صندلی"
+            "text": "پایه؛ پایهٔ میز یا صندلی"
           }
         ],
-        "countability": "countable"
+        "countability": "countable",
+        "register": [
+          "neutral"
+        ],
+        "educational_priority": "high",
+        "cefr_relevance": [
+          "A2",
+          "B1"
+        ],
+        "example_policy": {
+          "target_count": 8,
+          "actual_count": 1,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 0,
+            "A2": 1,
+            "B1": 0,
+            "B2": 0,
+            "C1": 0,
+            "C2": 0
+          }
+        },
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-leg-a2-0001"
+          }
+        ],
+        "notes": [
+          "Common compounds include table leg and chair leg."
+        ]
       },
       {
         "sense_id": "sen-leg-noun-003",
@@ -75,14 +159,137 @@
         "part_of_speech": [
           "noun"
         ],
-        "definition": "A section of a journey or race between two points.",
+        "definition": "One part or stage of a longer journey, race, or competition.",
         "translations": [
           {
             "language": "fa-IR",
-            "text": "مرحله‌ای از سفر یا مسابقه"
+            "text": "مرحله؛ بخش؛ مسیرِ یک مرحله از سفر یا مسابقه"
           }
         ],
-        "countability": "countable"
+        "countability": "countable",
+        "register": [
+          "neutral"
+        ],
+        "educational_priority": "high",
+        "cefr_relevance": [
+          "B1",
+          "B2"
+        ],
+        "example_policy": {
+          "target_count": 8,
+          "actual_count": 2,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 0,
+            "A2": 0,
+            "B1": 1,
+            "B2": 1,
+            "C1": 0,
+            "C2": 0
+          }
+        },
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-leg-b1-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-leg-b2-0001"
+          }
+        ],
+        "notes": [
+          "Often used with first, second, final, or last."
+        ]
+      },
+      {
+        "sense_id": "sen-leg-noun-004",
+        "display_order": 4,
+        "part_of_speech": [
+          "noun"
+        ],
+        "definition": "The part of a pair of trousers or similar clothing that covers one leg.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "پاچهٔ شلوار"
+          }
+        ],
+        "countability": "countable",
+        "register": [
+          "neutral"
+        ],
+        "educational_priority": "medium",
+        "cefr_relevance": [
+          "B1"
+        ],
+        "example_policy": {
+          "target_count": 5,
+          "actual_count": 1,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 0,
+            "A2": 0,
+            "B1": 1,
+            "B2": 0,
+            "C1": 0,
+            "C2": 0
+          }
+        },
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-leg-b1-0002"
+          }
+        ],
+        "notes": [
+          "Usually appears in the plural when referring to both sides of trousers."
+        ]
+      },
+      {
+        "sense_id": "sen-leg-noun-005",
+        "display_order": 5,
+        "part_of_speech": [
+          "noun"
+        ],
+        "definition": "The meat from the leg of an animal, eaten as food.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "گوشت ران؛ رانِ خوراکیِ حیوان"
+          }
+        ],
+        "countability": "both",
+        "register": [
+          "neutral"
+        ],
+        "educational_priority": "medium",
+        "cefr_relevance": [
+          "A2",
+          "B1"
+        ],
+        "example_policy": {
+          "target_count": 5,
+          "actual_count": 1,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 0,
+            "A2": 0,
+            "B1": 1,
+            "B2": 0,
+            "C1": 0,
+            "C2": 0
+          }
+        },
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-leg-b1-0003"
+          }
+        ],
+        "notes": [
+          "Often used in food names such as chicken leg or leg of lamb."
+        ]
       }
     ]
   },
@@ -97,6 +304,17 @@
         "form": "legs",
         "form_type": "plural",
         "is_irregular": false
+      },
+      {
+        "form": "leg's",
+        "form_type": "possessive",
+        "is_irregular": false
+      },
+      {
+        "form": "legs'",
+        "form_type": "other",
+        "is_irregular": false,
+        "notes": "Plural possessive spelling."
       }
     ],
     "pronunciations": [
@@ -118,11 +336,408 @@
         "entity_type": "idiom",
         "id": "exp-en-cost-arm-leg-0001"
       }
+    ],
+    "word_behavior_patterns": [
+      {
+        "pattern": "leg/legs + body-part verbs",
+        "explanation": "Use the countable noun with articles or possessives: hurt a leg, stretch your legs.",
+        "sense_id": "sen-leg-noun-001",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-leg-a1-0002"
+          }
+        ]
+      },
+      {
+        "pattern": "table/chair + leg",
+        "explanation": "A compound noun naming a supporting part of furniture.",
+        "sense_id": "sen-leg-noun-002",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-leg-a2-0001"
+          }
+        ]
+      },
+      {
+        "pattern": "the first/last leg of + journey/race",
+        "explanation": "Names a stage within a longer route or competition.",
+        "sense_id": "sen-leg-noun-003",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-leg-b1-0001"
+          }
+        ]
+      },
+      {
+        "pattern": "trouser/pant legs",
+        "explanation": "Names the two sections of trousers that cover the legs; regional wording varies.",
+        "sense_id": "sen-leg-noun-004",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-leg-b1-0002"
+          }
+        ]
+      },
+      {
+        "pattern": "a chicken leg / leg of lamb",
+        "explanation": "Names a cut of meat from an animal's leg.",
+        "sense_id": "sen-leg-noun-005",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-leg-b1-0003"
+          }
+        ]
+      }
     ]
   },
   "supplementary": {
     "editorial_notes": [
-      "Idioms such as 'cost an arm and a leg' belong in independent expression records linked to this entry."
+      "Leg has several distinct countable noun senses; do not merge the body-part, furniture, clothing, food and journey uses.",
+      "The clothing sense commonly appears in the plural (trouser legs/pant legs); terminology varies by region.",
+      "No corpus frequency or etymology claim is made."
+    ]
+  },
+  "vocabulary_dossier": {
+    "dossier_version": "1.0.0",
+    "groups": [
+      {
+        "group_id": "identity_spelling",
+        "title": "Identity & Spelling",
+        "purpose": "Headword and regular spelling verified against Cambridge.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Headword and regular spelling verified against Cambridge."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "meanings_senses",
+        "title": "Meanings & Senses",
+        "purpose": "Five countable noun senses: limb, support, clothing section, journey stage and meat cut.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Five countable noun senses: limb, support, clothing section, journey stage and meat cut."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "translations",
+        "title": "Translations",
+        "purpose": "Persian glosses supplied per sense; contextual review remains.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Persian glosses supplied per sense; contextual review remains."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "pronunciation",
+        "title": "Pronunciation",
+        "purpose": "IPA /leɡ/ recorded for UK and US; audio review remains.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "IPA /leɡ/ recorded for UK and US; audio review remains."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "word_forms_inflections",
+        "title": "Word Forms & Inflections",
+        "purpose": "Regular plural legs and possessive spellings recorded.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Regular plural legs and possessive spellings recorded."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "grammar_word_patterns",
+        "title": "Grammar & Word Patterns",
+        "purpose": "Compound and stage patterns documented.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Compound and stage patterns documented."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "examples_sentence_structure",
+        "title": "Examples & Sentence Structure",
+        "purpose": "Seven original translated examples linked to five senses.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Seven original translated examples linked to five senses."
+          }
+        ],
+        "content_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-leg-a1-0002"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-leg-a1-0003"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-leg-a2-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-leg-b1-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-leg-b1-0002"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-leg-b1-0003"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-leg-b2-0001"
+          }
+        ]
+      },
+      {
+        "group_id": "expressions_idioms",
+        "title": "Expressions & Idioms",
+        "purpose": "Existing cost an arm and a leg reference retained; further expressions require review.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Existing cost an arm and a leg reference retained; further expressions require review."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "phrasal_verbs",
+        "title": "Phrasal Verbs",
+        "purpose": "No core phrasal-verb inventory identified; not forced.",
+        "status": "not_applicable",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "not_applicable",
+            "explanation": "No core phrasal-verb inventory identified; not forced."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "collocations",
+        "title": "Collocations",
+        "purpose": "broken leg, table leg, first leg, trouser leg and chicken leg identified.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "broken leg, table leg, first leg, trouser leg and chicken leg identified."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "word_formation_compounds",
+        "title": "Word Formation & Compounds",
+        "purpose": "Leg-related compounds and derivatives need research.",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "not_researched",
+            "explanation": "Leg-related compounds and derivatives need research."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "semantic_relations",
+        "title": "Semantic Relations",
+        "purpose": "Limb, foot, thigh, support and stage are related but distinct.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Limb, foot, thigh, support and stage are related but distinct."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "homophones_confusables",
+        "title": "Homophones & Confusables",
+        "purpose": "No major homophone identified; leg/foot distinction requires teaching notes.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "No major homophone identified; leg/foot distinction requires teaching notes."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "usage_register",
+        "title": "Usage & Register",
+        "purpose": "Core senses neutral; food and competition uses need contextual review.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Core senses neutral; food and competition uses need contextual review."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "regional_usage",
+        "title": "Regional Usage",
+        "purpose": "Trouser/pant variation noted; broader UK/US review remains.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Trouser/pant variation noted; broader UK/US review remains."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "domain_specific_usage",
+        "title": "Domain-Specific Usage",
+        "purpose": "Anatomy, food, furniture and competition contexts represented; specialist terminology remains.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Anatomy, food, furniture and competition contexts represented; specialist terminology remains."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "etymology_history",
+        "title": "Etymology & History",
+        "purpose": "Not researched; no historical claims added.",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "not_researched",
+            "explanation": "Not researched; no historical claims added."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "culture_sensitive_usage",
+        "title": "Culture & Sensitive Usage",
+        "purpose": "Body and food references need context-sensitive editorial review.",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "not_researched",
+            "explanation": "Body and food references need context-sensitive editorial review."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "common_mistakes",
+        "title": "Common Mistakes",
+        "purpose": "Leg vs foot and singular/plural forms flagged; learner-error evidence remains.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Leg vs foot and singular/plural forms flagged; learner-error evidence remains."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "learning_support",
+        "title": "Learning Support",
+        "purpose": "Five sense glosses, patterns and translations drafted; exercises/audio remain.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Five sense glosses, patterns and translations drafted; exercises/audio remain."
+          }
+        ],
+        "content_refs": []
+      }
+    ],
+    "overall_notes": [
+      "Source-informed draft; not complete or approved for publication.",
+      "Cambridge learner and English dictionaries consulted; corpus frequency, etymology, full idiom inventory and independent editorial review remain outstanding."
     ]
   }
 }
