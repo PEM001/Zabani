@@ -18,6 +18,7 @@ All contracts use JSON Schema Draft 2020-12. The canonical schemas are versioned
 - `common/relationship.schema.json` — typed cross-entity links.
 - `common/media-asset.schema.json` — reusable media metadata and rights.
 - `vocabulary/vocabulary-entry.schema.json` — lexical entry and sense model.
+- `vocabulary/vocabulary-dossier.schema.json` — the 20-group vocabulary dossier, section statuses, subtopics and links to independent content entities.
 - `content/example.schema.json` — example sentence, tokens and syntax analysis.
 - `content/expression.schema.json` — idioms, collocations, phrasal verbs and fixed expressions.
 - `content/grammar-concept.schema.json` — grammar rules, patterns and references.
