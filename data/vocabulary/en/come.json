@@ -428,8 +428,6 @@
         "explanation": "Initial pass completed only where supported by the current dictionary and grammar references. Further dedicated work and review are required.",
         "source_ids": [
           "src-cambridge-come-2026",
-          "src-cambridge-come-grammar-2026",
-          "src-cambridge-come-2026",
           "src-cambridge-come-grammar-2026"
         ]
       },
