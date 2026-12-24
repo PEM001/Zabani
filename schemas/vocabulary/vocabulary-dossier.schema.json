@@ -1,0 +1,213 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://zabani.app/schemas/vocabulary/vocabulary-dossier.schema.json",
+  "title": "Zabani Vocabulary Dossier",
+  "description": "The 20-group educational and research dossier attached to a canonical vocabulary entry. It tracks section-level explanations, content references and coverage without duplicating independent entities.",
+  "type": "object",
+  "required": [
+    "dossier_version",
+    "groups"
+  ],
+  "properties": {
+    "dossier_version": {
+      "type": "string"
+    },
+    "groups": {
+      "type": "array",
+      "minItems": 20,
+      "maxItems": 20,
+      "items": {
+        "$ref": "#/$defs/group"
+      }
+    },
+    "overall_notes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "group": {
+      "type": "object",
+      "required": [
+        "group_id",
+        "title",
+        "purpose",
+        "status",
+        "subtopics",
+        "content_refs"
+      ],
+      "properties": {
+        "group_id": {
+          "enum": [
+            "identity_spelling",
+            "meanings_senses",
+            "translations",
+            "pronunciation",
+            "word_forms_inflections",
+            "grammar_word_patterns",
+            "examples_sentence_structure",
+            "expressions_idioms",
+            "phrasal_verbs",
+            "collocations",
+            "word_formation_compounds",
+            "semantic_relations",
+            "homophones_confusables",
+            "usage_register",
+            "regional_usage",
+            "domain_specific_usage",
+            "etymology_history",
+            "culture_sensitive_usage",
+            "common_mistakes",
+            "learning_support"
+          ]
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "purpose": {
+          "type": "string",
+          "minLength": 1
+        },
+        "status": {
+          "enum": [
+            "complete",
+            "in_progress",
+            "pending_review",
+            "not_started",
+            "not_applicable",
+            "not_researched",
+            "unavailable",
+            "rejected"
+          ]
+        },
+        "explanation": {
+          "type": "string"
+        },
+        "subtopics": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/subtopic"
+          }
+        },
+        "content_refs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "entity_type",
+              "id"
+            ],
+            "properties": {
+              "entity_type": {
+                "type": "string"
+              },
+              "id": {
+                "type": "string"
+              },
+              "content_version": {
+                "type": "integer",
+                "minimum": 1
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "source_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "target_metrics": {
+          "type": "object",
+          "additionalProperties": {
+            "type": [
+              "integer",
+              "number",
+              "string"
+            ]
+          }
+        },
+        "actual_metrics": {
+          "type": "object",
+          "additionalProperties": {
+            "type": [
+              "integer",
+              "number",
+              "string"
+            ]
+          }
+        },
+        "editorial_notes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "subtopic": {
+      "type": "object",
+      "required": [
+        "subtopic_id",
+        "title",
+        "status"
+      ],
+      "properties": {
+        "subtopic_id": {
+          "type": "string",
+          "minLength": 2
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "status": {
+          "enum": [
+            "complete",
+            "in_progress",
+            "pending_review",
+            "not_started",
+            "not_applicable",
+            "not_researched",
+            "unavailable",
+            "rejected"
+          ]
+        },
+        "explanation": {
+          "type": "string"
+        },
+        "content_refs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "entity_type",
+              "id"
+            ],
+            "properties": {
+              "entity_type": {
+                "type": "string"
+              },
+              "id": {
+                "type": "string"
+              },
+              "content_version": {
+                "type": "integer",
+                "minimum": 1
+              }
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}
