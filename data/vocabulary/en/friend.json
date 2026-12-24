@@ -2,7 +2,7 @@
   "id": "voc-en-friend-0001",
   "entity_type": "vocabulary_entry",
   "schema_version": "1.0.0",
-  "content_version": 3,
+  "content_version": 4,
   "lifecycle_status": "draft",
   "created_at": "2026-12-24T00:00:00Z",
   "updated_at": "2026-12-24T00:00:00Z",
@@ -114,18 +114,6 @@
           {
             "entity_type": "example",
             "id": "ex-en-friend-b1-0002"
-          },
-          {
-            "entity_type": "example",
-            "id": "ex-en-friend-a2-0004"
-          },
-          {
-            "entity_type": "example",
-            "id": "ex-en-friend-b1-0001"
-          },
-          {
-            "entity_type": "example",
-            "id": "ex-en-friend-b1-0002"
           }
         ]
       },
@@ -173,10 +161,6 @@
           {
             "entity_type": "example",
             "id": "ex-en-friend-b2-0001"
-          },
-          {
-            "entity_type": "example",
-            "id": "ex-en-friend-b2-0001"
           }
         ]
       },
@@ -221,14 +205,6 @@
           }
         },
         "example_refs": [
-          {
-            "entity_type": "example",
-            "id": "ex-en-friend-b1-0003"
-          },
-          {
-            "entity_type": "example",
-            "id": "ex-en-friend-b2-0002"
-          },
           {
             "entity_type": "example",
             "id": "ex-en-friend-b1-0003"
@@ -399,7 +375,8 @@
       "The common learner error is *get friends; use make friends. Frequency rankings are not asserted.",
       "IPA /frend/ is the same in the consulted standard US and UK entries. Audio assets are not yet available.",
       "No corpus frequency, etymological, historical or broad regional claims are made.",
-      "Five collocations are represented as separate records: close friend, best friend, childhood friend, mutual friend and make friends. They are not frequency-ranked."
+      "Five collocations are represented as separate records: close friend, best friend, childhood friend, mutual friend and make friends. They are not frequency-ranked.",
+      "Structural audit correction: removed 6 duplicate sense-to-example references; unique example links retained and per-sense actual counts synchronized. This does not constitute editorial approval or completeness."
     ]
   },
   "vocabulary_dossier": {
@@ -535,31 +512,7 @@
           },
           {
             "entity_type": "example",
-            "id": "ex-en-friend-a2-0004"
-          },
-          {
-            "entity_type": "example",
-            "id": "ex-en-friend-b1-0001"
-          },
-          {
-            "entity_type": "example",
-            "id": "ex-en-friend-b1-0002"
-          },
-          {
-            "entity_type": "example",
             "id": "ex-en-friend-b2-0001"
-          },
-          {
-            "entity_type": "example",
-            "id": "ex-en-friend-b2-0001"
-          },
-          {
-            "entity_type": "example",
-            "id": "ex-en-friend-b1-0003"
-          },
-          {
-            "entity_type": "example",
-            "id": "ex-en-friend-b2-0002"
           },
           {
             "entity_type": "example",
