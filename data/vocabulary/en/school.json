@@ -2,7 +2,7 @@
   "id": "voc-en-school-0001",
   "entity_type": "vocabulary_entry",
   "schema_version": "1.0.0",
-  "content_version": 2,
+  "content_version": 3,
   "lifecycle_status": "draft",
   "created_at": "2026-12-24T00:00:00Z",
   "updated_at": "2026-12-24T00:00:00Z",
@@ -14,7 +14,17 @@
   },
   "provenance": {
     "created_by": "Zabani editorial seed",
-    "sources": [],
+    "sources": [
+      {
+        "source_id": "cambridge-school-dictionary",
+        "source_type": "dictionary",
+        "title": "SCHOOL | English meaning - Cambridge Dictionary",
+        "author_or_publisher": "Cambridge University Press & Assessment",
+        "url": "https://dictionary.cambridge.org/dictionary/english/school",
+        "accessed_at": "2026-12-24T00:00:00Z",
+        "notes": "Consulted for sense distinctions, learner usage and countability. Original example sentences in this repository were written independently."
+      }
+    ],
     "review": {
       "review_status": "not_reviewed",
       "notes": "Original learner-oriented draft; requires dictionary/corpus verification and editorial review."
@@ -23,11 +33,11 @@
   "coverage": {
     "educational": {
       "status": "in_progress",
-      "notes": "Expanded with learner definition, countability guidance, inflectional forms, US/UK IPA, usage pattern and four linked examples. Additional senses, levels and editorial review remain outstanding."
+      "notes": "Two distinct learner-relevant senses are now represented with sense-linked translated examples and usage patterns; full CEFR coverage, collocations, expressions, learner errors and editorial review remain outstanding."
     },
     "research": {
-      "status": "not_researched",
-      "notes": "No external dictionary or corpus evidence attached; frequency is not asserted."
+      "status": "in_progress",
+      "notes": "A Cambridge Dictionary entry has been consulted for core senses and usage. Broader sense inventory, corpus evidence, historical/regional research and independent verification remain outstanding."
     },
     "publication_readiness": {
       "status": "not_started",
@@ -93,6 +103,52 @@
             "id": "ex-en-school-a2-0002"
           }
         ]
+      },
+      {
+        "sense_id": "sen-school-002",
+        "display_order": 2,
+        "part_of_speech": [
+          "noun"
+        ],
+        "definition": "The period of education or the experience of being a student at a school, rather than the school building itself.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "مدرسه‌رفتن؛ دوران تحصیل"
+          }
+        ],
+        "register": [
+          "neutral"
+        ],
+        "countability": "uncountable",
+        "transitivity": "not_applicable",
+        "educational_priority": "high",
+        "cefr_relevance": [
+          "A2"
+        ],
+        "example_policy": {
+          "target_count": 8,
+          "actual_count": 2,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 0,
+            "A2": 2,
+            "B1": 0,
+            "B2": 0,
+            "C1": 0,
+            "C2": 0
+          }
+        },
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-school-a2-0003"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-school-a2-0004"
+          }
+        ]
       }
     ]
   },
@@ -144,6 +200,17 @@
             "id": "ex-en-school-a1-0002"
           }
         ]
+      },
+      {
+        "pattern": "start school / after school / at school",
+        "explanation": "School can refer to education or time spent as a student; in these expressions it is normally uncountable and has no article.",
+        "sense_id": "sen-school-002",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-school-a2-0003"
+          }
+        ]
       }
     ]
   },
@@ -156,7 +223,8 @@
       "Collocation candidate: school uniform; contextual and frequency verification remains pending.",
       "Collocation candidate: primary school; contextual and frequency verification remains pending.",
       "Collocation candidate: secondary school; contextual and frequency verification remains pending.",
-      "No corpus-frequency, etymology or regional claims are asserted without sources."
+      "No corpus-frequency, etymology or regional claims are asserted without sources.",
+      "Cambridge Dictionary consulted for sense distinctions; source record attached. Examples are original Zabani sentences, not copied dictionary examples."
     ]
   },
   "vocabulary_dossier": {
@@ -188,6 +256,12 @@
             "title": "Core learner content",
             "status": "in_progress",
             "explanation": "Core draft content recorded; independent verification remains."
+          },
+          {
+            "subtopic_id": "sense_inventory_2",
+            "title": "Additional learner-relevant sense",
+            "status": "in_progress",
+            "explanation": "A second distinct sense is defined and linked to two original translated examples; comprehensive sense coverage and review remain."
           }
         ],
         "content_refs": []
@@ -248,6 +322,12 @@
             "title": "Core learner content",
             "status": "in_progress",
             "explanation": "Core draft content recorded; independent verification remains."
+          },
+          {
+            "subtopic_id": "sense_specific_pattern",
+            "title": "Sense-specific usage pattern",
+            "status": "in_progress",
+            "explanation": "A pattern for the additional sense is documented and linked to an example; broader pattern coverage remains."
           }
         ],
         "content_refs": []
@@ -263,6 +343,12 @@
             "title": "Sense-linked translated examples",
             "status": "in_progress",
             "explanation": "Four examples drafted; further levels and review remain."
+          },
+          {
+            "subtopic_id": "additional_sense_examples",
+            "title": "Examples for additional sense",
+            "status": "in_progress",
+            "explanation": "Two original examples with Persian translations are linked to the second sense; wider level distribution and editorial review remain."
           }
         ],
         "content_refs": [
@@ -281,6 +367,14 @@
           {
             "entity_type": "example",
             "id": "ex-en-school-a2-0002"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-school-a2-0003"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-school-a2-0004"
           }
         ]
       },
