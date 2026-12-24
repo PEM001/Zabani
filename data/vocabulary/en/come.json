@@ -388,29 +388,12 @@
             "explanation": "Source-informed first pass exists; this section is not complete and requires further examples, research or review as applicable."
           }
         ],
-        "content_refs": [
-          {
-            "entity_type": "vocabulary_entry_sense",
-            "id": "sen-come-001",
-            "content_version": 2
-          },
-          {
-            "entity_type": "vocabulary_entry_sense",
-            "id": "sen-come-002",
-            "content_version": 2
-          },
-          {
-            "entity_type": "vocabulary_entry_sense",
-            "id": "sen-come-003",
-            "content_version": 2
-          },
-          {
-            "entity_type": "vocabulary_entry_sense",
-            "id": "sen-come-004",
-            "content_version": 2
-          }
-        ],
-        "explanation": "Initial pass completed only where supported by the current dictionary and grammar references. Further dedicated work and review are required."
+        "content_refs": [],
+        "explanation": "Initial pass completed only where supported by the current dictionary and grammar references. Further dedicated work and review are required.",
+        "source_ids": [
+          "src-cambridge-come-2026",
+          "src-cambridge-come-grammar-2026"
+        ]
       },
       {
         "group_id": "translations",
@@ -442,7 +425,13 @@
           }
         ],
         "content_refs": [],
-        "explanation": "Initial pass completed only where supported by the current dictionary and grammar references. Further dedicated work and review are required."
+        "explanation": "Initial pass completed only where supported by the current dictionary and grammar references. Further dedicated work and review are required.",
+        "source_ids": [
+          "src-cambridge-come-2026",
+          "src-cambridge-come-grammar-2026",
+          "src-cambridge-come-2026",
+          "src-cambridge-come-grammar-2026"
+        ]
       },
       {
         "group_id": "word_forms_inflections",
@@ -473,29 +462,12 @@
             "explanation": "Source-informed first pass exists; this section is not complete and requires further examples, research or review as applicable."
           }
         ],
-        "content_refs": [
-          {
-            "entity_type": "grammar_pattern",
-            "id": "come-pattern-1",
-            "content_version": 1
-          },
-          {
-            "entity_type": "grammar_pattern",
-            "id": "come-pattern-2",
-            "content_version": 1
-          },
-          {
-            "entity_type": "grammar_pattern",
-            "id": "come-pattern-3",
-            "content_version": 1
-          },
-          {
-            "entity_type": "grammar_pattern",
-            "id": "come-pattern-4",
-            "content_version": 1
-          }
-        ],
-        "explanation": "Initial pass completed only where supported by the current dictionary and grammar references. Further dedicated work and review are required."
+        "content_refs": [],
+        "explanation": "Initial pass completed only where supported by the current dictionary and grammar references. Further dedicated work and review are required.",
+        "source_ids": [
+          "src-cambridge-come-2026",
+          "src-cambridge-come-grammar-2026"
+        ]
       },
       {
         "group_id": "examples_sentence_structure",
