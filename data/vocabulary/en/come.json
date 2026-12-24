@@ -2,10 +2,10 @@
   "id": "voc-en-come-0001",
   "entity_type": "vocabulary_entry",
   "schema_version": "1.0.0",
-  "content_version": 1,
+  "content_version": 2,
   "lifecycle_status": "draft",
   "created_at": "2026-12-24T00:00:00Z",
-  "updated_at": "2026-12-24T00:00:00Z",
+  "updated_at": "2026-12-24T12:00:00Z",
   "language_context": {
     "target_language": "en",
     "supported_explanation_languages": [
@@ -14,24 +14,41 @@
   },
   "provenance": {
     "created_by": "Zabani editorial seed",
-    "sources": [],
+    "sources": [
+      {
+        "source_id": "src-cambridge-come-2026",
+        "source_type": "dictionary",
+        "title": "Cambridge Dictionary: come",
+        "author_or_publisher": "Cambridge University Press",
+        "url": "https://dictionary.cambridge.org/dictionary/english/come",
+        "accessed_at": "2026-12-24T12:00:00Z"
+      },
+      {
+        "source_id": "src-cambridge-come-grammar-2026",
+        "source_type": "dictionary",
+        "title": "Cambridge Grammar: verbs transitive and intransitive",
+        "author_or_publisher": "Cambridge University Press",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/verbs-transitive-and-intransitive",
+        "accessed_at": "2026-12-24T12:00:00Z"
+      }
+    ],
     "review": {
       "review_status": "not_reviewed",
-      "notes": "Original learner-oriented draft; requires dictionary/corpus verification and editorial review."
+      "notes": "Dictionary and grammar references consulted for this editorial expansion. Independent review and corpus verification remain outstanding."
     }
   },
   "coverage": {
     "educational": {
       "status": "in_progress",
-      "notes": "Core learner sense, Persian translation and one linked example drafted; additional senses and learning sections remain to be developed."
+      "notes": "Core senses, Persian glosses, inflectional forms, IPA, grammar patterns and original sense-linked examples expanded. Phraseology inventory, collocations, learner exercises, common-error coverage and editorial review remain."
     },
     "research": {
-      "status": "not_researched",
-      "notes": "No external dictionary or corpus evidence attached; frequency is not asserted."
+      "status": "in_progress",
+      "notes": "Cambridge/Oxford dictionary and grammar sources attached. Corpus frequency, etymology and broader regional evidence have not been established."
     },
     "publication_readiness": {
       "status": "not_started",
-      "notes": "Draft only; not approved for publication."
+      "notes": "Draft content; not independently reviewed or approved for publication."
     }
   },
   "primary": {
@@ -56,7 +73,7 @@
           "neutral"
         ],
         "countability": "not_applicable",
-        "transitivity": "unknown",
+        "transitivity": "intransitive",
         "educational_priority": "essential",
         "cefr_relevance": [
           "A1",
@@ -64,11 +81,11 @@
         ],
         "example_policy": {
           "target_count": 20,
-          "actual_count": 1,
+          "actual_count": 3,
           "coverage_status": "in_progress",
           "distribution": {
-            "A1": 1,
-            "A2": 0,
+            "A1": 2,
+            "A2": 1,
             "B1": 0,
             "B2": 0,
             "C1": 0,
@@ -79,15 +96,714 @@
           {
             "entity_type": "example",
             "id": "ex-en-come-a1-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-come-expanded-01"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-come-expanded-02"
           }
+        ],
+        "source_ids": [
+          "src-cambridge-come-2026",
+          "src-cambridge-come-grammar-2026"
+        ]
+      },
+      {
+        "sense_id": "sen-come-002",
+        "display_order": 2,
+        "part_of_speech": [
+          "verb"
+        ],
+        "definition": "To arrive at or reach a particular place or destination.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "رسیدن؛ به مقصد آمدن"
+          }
+        ],
+        "register": [
+          "neutral"
+        ],
+        "countability": "not_applicable",
+        "transitivity": "intransitive",
+        "comparability": "not_applicable",
+        "educational_priority": "essential",
+        "cefr_relevance": [
+          "A1",
+          "A2"
+        ],
+        "example_policy": {
+          "target_count": 10,
+          "actual_count": 2,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 1,
+            "A2": 1,
+            "B1": 0,
+            "B2": 0,
+            "C1": 0,
+            "C2": 0
+          }
+        },
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-come-expanded-03"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-come-expanded-04"
+          }
+        ],
+        "source_ids": [
+          "src-cambridge-come-2026",
+          "src-cambridge-come-grammar-2026"
+        ],
+        "notes": [
+          "Sense focus: arrive."
+        ]
+      },
+      {
+        "sense_id": "sen-come-003",
+        "display_order": 3,
+        "part_of_speech": [
+          "verb"
+        ],
+        "definition": "To happen or occur, especially at a particular time or in a particular order.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "رخ دادن؛ اتفاق افتادن"
+          }
+        ],
+        "register": [
+          "neutral"
+        ],
+        "countability": "not_applicable",
+        "transitivity": "intransitive",
+        "comparability": "not_applicable",
+        "educational_priority": "essential",
+        "cefr_relevance": [
+          "B1"
+        ],
+        "example_policy": {
+          "target_count": 10,
+          "actual_count": 2,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 0,
+            "A2": 0,
+            "B1": 2,
+            "B2": 0,
+            "C1": 0,
+            "C2": 0
+          }
+        },
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-come-expanded-05"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-come-expanded-06"
+          }
+        ],
+        "source_ids": [
+          "src-cambridge-come-2026",
+          "src-cambridge-come-grammar-2026"
+        ],
+        "notes": [
+          "Sense focus: happen."
+        ]
+      },
+      {
+        "sense_id": "sen-come-004",
+        "display_order": 4,
+        "part_of_speech": [
+          "verb"
+        ],
+        "definition": "To reach or develop into a particular state or condition.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "شدن؛ به وضعیتی رسیدن"
+          }
+        ],
+        "register": [
+          "neutral"
+        ],
+        "countability": "not_applicable",
+        "transitivity": "intransitive",
+        "comparability": "not_applicable",
+        "educational_priority": "essential",
+        "cefr_relevance": [
+          "A2",
+          "B1"
+        ],
+        "example_policy": {
+          "target_count": 10,
+          "actual_count": 2,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 0,
+            "A2": 1,
+            "B1": 1,
+            "B2": 0,
+            "C1": 0,
+            "C2": 0
+          }
+        },
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-come-expanded-07"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-come-expanded-08"
+          }
+        ],
+        "source_ids": [
+          "src-cambridge-come-2026",
+          "src-cambridge-come-grammar-2026"
+        ],
+        "notes": [
+          "Sense focus: become."
         ]
       }
     ]
   },
-  "details": {},
+  "details": {
+    "word_forms": [
+      {
+        "form": "come",
+        "form_type": "base",
+        "is_irregular": true
+      },
+      {
+        "form": "comes",
+        "form_type": "third_person_singular",
+        "is_irregular": true
+      },
+      {
+        "form": "came",
+        "form_type": "past",
+        "is_irregular": true
+      },
+      {
+        "form": "come",
+        "form_type": "past_participle",
+        "is_irregular": true
+      },
+      {
+        "form": "coming",
+        "form_type": "present_participle",
+        "is_irregular": false
+      }
+    ],
+    "pronunciations": [
+      {
+        "notation": "IPA",
+        "value": "/kʌm/",
+        "locale": "en-GB",
+        "accent": "Standard British English",
+        "source_ids": [
+          "src-cambridge-come-2026",
+          "src-cambridge-come-grammar-2026"
+        ]
+      },
+      {
+        "notation": "IPA",
+        "value": "/kʌm/",
+        "locale": "en-US",
+        "accent": "General American",
+        "source_ids": [
+          "src-cambridge-come-2026",
+          "src-cambridge-come-grammar-2026"
+        ]
+      }
+    ],
+    "word_behavior_patterns": [
+      {
+        "pattern": "come to + place",
+        "explanation": "Use to before a destination or event when describing movement towards it.",
+        "sense_id": "sen-come-001"
+      },
+      {
+        "pattern": "come from + place",
+        "explanation": "Use from to identify someone's or something's place of origin.",
+        "sense_id": "sen-come-001"
+      },
+      {
+        "pattern": "come + adjective / come true",
+        "explanation": "Some fixed combinations describe a change or result.",
+        "sense_id": "sen-come-004"
+      },
+      {
+        "pattern": "come + time expression",
+        "explanation": "Use come to describe an event or occasion arriving.",
+        "sense_id": "sen-come-003"
+      },
+      {
+        "pattern": "come to + place",
+        "explanation": "Use to before a destination or event when describing movement towards it.",
+        "sense_id": "sen-come-001"
+      },
+      {
+        "pattern": "come from + place",
+        "explanation": "Use from to identify someone's or something's place of origin.",
+        "sense_id": "sen-come-001"
+      },
+      {
+        "pattern": "come + adjective / come true",
+        "explanation": "Some fixed combinations describe a change or result.",
+        "sense_id": "sen-come-004"
+      },
+      {
+        "pattern": "come + time expression",
+        "explanation": "Use come to describe an event or occasion arriving.",
+        "sense_id": "sen-come-003"
+      }
+    ]
+  },
   "supplementary": {
     "editorial_notes": [
       "Initial high-utility vocabulary batch. Translation is sense-specific. No corpus rank is claimed."
+    ]
+  },
+  "vocabulary_dossier": {
+    "dossier_version": "1.0.0",
+    "groups": [
+      {
+        "group_id": "identity_spelling",
+        "title": "Identity & Spelling",
+        "purpose": "Identity & Spelling coverage for come; evidence and learner-facing content remain under development.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial coverage and remaining work",
+            "status": "in_progress",
+            "explanation": "Source-informed first pass exists; this section is not complete and requires further examples, research or review as applicable."
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Initial pass completed only where supported by the current dictionary and grammar references. Further dedicated work and review are required."
+      },
+      {
+        "group_id": "meanings_senses",
+        "title": "Meanings & Senses",
+        "purpose": "Meanings & Senses coverage for come; evidence and learner-facing content remain under development.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial coverage and remaining work",
+            "status": "in_progress",
+            "explanation": "Source-informed first pass exists; this section is not complete and requires further examples, research or review as applicable."
+          }
+        ],
+        "content_refs": [
+          {
+            "entity_type": "vocabulary_entry_sense",
+            "id": "sen-come-001",
+            "content_version": 2
+          },
+          {
+            "entity_type": "vocabulary_entry_sense",
+            "id": "sen-come-002",
+            "content_version": 2
+          },
+          {
+            "entity_type": "vocabulary_entry_sense",
+            "id": "sen-come-003",
+            "content_version": 2
+          },
+          {
+            "entity_type": "vocabulary_entry_sense",
+            "id": "sen-come-004",
+            "content_version": 2
+          }
+        ],
+        "explanation": "Initial pass completed only where supported by the current dictionary and grammar references. Further dedicated work and review are required."
+      },
+      {
+        "group_id": "translations",
+        "title": "Translations",
+        "purpose": "Translations coverage for come; evidence and learner-facing content remain under development.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial coverage and remaining work",
+            "status": "in_progress",
+            "explanation": "Source-informed first pass exists; this section is not complete and requires further examples, research or review as applicable."
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Initial pass completed only where supported by the current dictionary and grammar references. Further dedicated work and review are required."
+      },
+      {
+        "group_id": "pronunciation",
+        "title": "Pronunciation",
+        "purpose": "Pronunciation coverage for come; evidence and learner-facing content remain under development.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial coverage and remaining work",
+            "status": "in_progress",
+            "explanation": "Source-informed first pass exists; this section is not complete and requires further examples, research or review as applicable."
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Initial pass completed only where supported by the current dictionary and grammar references. Further dedicated work and review are required."
+      },
+      {
+        "group_id": "word_forms_inflections",
+        "title": "Word Forms & Inflections",
+        "purpose": "Word Forms & Inflections coverage for come; evidence and learner-facing content remain under development.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial coverage and remaining work",
+            "status": "in_progress",
+            "explanation": "Source-informed first pass exists; this section is not complete and requires further examples, research or review as applicable."
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Initial pass completed only where supported by the current dictionary and grammar references. Further dedicated work and review are required."
+      },
+      {
+        "group_id": "grammar_word_patterns",
+        "title": "Grammar & Word Patterns",
+        "purpose": "Grammar & Word Patterns coverage for come; evidence and learner-facing content remain under development.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial coverage and remaining work",
+            "status": "in_progress",
+            "explanation": "Source-informed first pass exists; this section is not complete and requires further examples, research or review as applicable."
+          }
+        ],
+        "content_refs": [
+          {
+            "entity_type": "grammar_pattern",
+            "id": "come-pattern-1",
+            "content_version": 1
+          },
+          {
+            "entity_type": "grammar_pattern",
+            "id": "come-pattern-2",
+            "content_version": 1
+          },
+          {
+            "entity_type": "grammar_pattern",
+            "id": "come-pattern-3",
+            "content_version": 1
+          },
+          {
+            "entity_type": "grammar_pattern",
+            "id": "come-pattern-4",
+            "content_version": 1
+          },
+          {
+            "entity_type": "grammar_pattern",
+            "id": "come-pattern-5",
+            "content_version": 1
+          },
+          {
+            "entity_type": "grammar_pattern",
+            "id": "come-pattern-6",
+            "content_version": 1
+          },
+          {
+            "entity_type": "grammar_pattern",
+            "id": "come-pattern-7",
+            "content_version": 1
+          },
+          {
+            "entity_type": "grammar_pattern",
+            "id": "come-pattern-8",
+            "content_version": 1
+          }
+        ],
+        "explanation": "Initial pass completed only where supported by the current dictionary and grammar references. Further dedicated work and review are required."
+      },
+      {
+        "group_id": "examples_sentence_structure",
+        "title": "Examples & Sentence Structure",
+        "purpose": "Examples & Sentence Structure coverage for come; evidence and learner-facing content remain under development.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial coverage and remaining work",
+            "status": "in_progress",
+            "explanation": "Source-informed first pass exists; this section is not complete and requires further examples, research or review as applicable."
+          }
+        ],
+        "content_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-come-expanded-01",
+            "content_version": 1
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-come-expanded-02",
+            "content_version": 1
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-come-expanded-03",
+            "content_version": 1
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-come-expanded-04",
+            "content_version": 1
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-come-expanded-05",
+            "content_version": 1
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-come-expanded-06",
+            "content_version": 1
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-come-expanded-07",
+            "content_version": 1
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-come-expanded-08",
+            "content_version": 1
+          }
+        ],
+        "explanation": "Initial pass completed only where supported by the current dictionary and grammar references. Further dedicated work and review are required."
+      },
+      {
+        "group_id": "expressions_idioms",
+        "title": "Expressions & Idioms",
+        "purpose": "Expressions & Idioms coverage for come; evidence and learner-facing content remain under development.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial coverage and remaining work",
+            "status": "in_progress",
+            "explanation": "Source-informed first pass exists; this section is not complete and requires further examples, research or review as applicable."
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Initial pass completed only where supported by the current dictionary and grammar references. Further dedicated work and review are required."
+      },
+      {
+        "group_id": "phrasal_verbs",
+        "title": "Phrasal Verbs",
+        "purpose": "Phrasal Verbs coverage for come; evidence and learner-facing content remain under development.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial coverage and remaining work",
+            "status": "in_progress",
+            "explanation": "Source-informed first pass exists; this section is not complete and requires further examples, research or review as applicable."
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Initial pass completed only where supported by the current dictionary and grammar references. Further dedicated work and review are required."
+      },
+      {
+        "group_id": "collocations",
+        "title": "Collocations",
+        "purpose": "Collocations coverage for come; evidence and learner-facing content remain under development.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial coverage and remaining work",
+            "status": "in_progress",
+            "explanation": "Source-informed first pass exists; this section is not complete and requires further examples, research or review as applicable."
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Initial pass completed only where supported by the current dictionary and grammar references. Further dedicated work and review are required."
+      },
+      {
+        "group_id": "word_formation_compounds",
+        "title": "Word Formation & Compounds",
+        "purpose": "Word Formation & Compounds coverage for come; evidence and learner-facing content remain under development.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial coverage and remaining work",
+            "status": "in_progress",
+            "explanation": "Source-informed first pass exists; this section is not complete and requires further examples, research or review as applicable."
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Initial pass completed only where supported by the current dictionary and grammar references. Further dedicated work and review are required."
+      },
+      {
+        "group_id": "semantic_relations",
+        "title": "Semantic Relations",
+        "purpose": "Semantic Relations coverage for come; evidence and learner-facing content remain under development.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial coverage and remaining work",
+            "status": "in_progress",
+            "explanation": "Source-informed first pass exists; this section is not complete and requires further examples, research or review as applicable."
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Initial pass completed only where supported by the current dictionary and grammar references. Further dedicated work and review are required."
+      },
+      {
+        "group_id": "homophones_confusables",
+        "title": "Homophones & Confusables",
+        "purpose": "Homophones & Confusables coverage for come; evidence and learner-facing content remain under development.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial coverage and remaining work",
+            "status": "in_progress",
+            "explanation": "Source-informed first pass exists; this section is not complete and requires further examples, research or review as applicable."
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Initial pass completed only where supported by the current dictionary and grammar references. Further dedicated work and review are required."
+      },
+      {
+        "group_id": "usage_register",
+        "title": "Usage & Register",
+        "purpose": "Usage & Register coverage for come; evidence and learner-facing content remain under development.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial coverage and remaining work",
+            "status": "in_progress",
+            "explanation": "Source-informed first pass exists; this section is not complete and requires further examples, research or review as applicable."
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Initial pass completed only where supported by the current dictionary and grammar references. Further dedicated work and review are required."
+      },
+      {
+        "group_id": "regional_usage",
+        "title": "Regional Usage",
+        "purpose": "Regional Usage coverage for come; evidence and learner-facing content remain under development.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial coverage and remaining work",
+            "status": "in_progress",
+            "explanation": "Source-informed first pass exists; this section is not complete and requires further examples, research or review as applicable."
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Initial pass completed only where supported by the current dictionary and grammar references. Further dedicated work and review are required."
+      },
+      {
+        "group_id": "domain_specific_usage",
+        "title": "Domain-Specific Usage",
+        "purpose": "Domain-Specific Usage coverage for come; evidence and learner-facing content remain under development.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial coverage and remaining work",
+            "status": "in_progress",
+            "explanation": "Source-informed first pass exists; this section is not complete and requires further examples, research or review as applicable."
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Initial pass completed only where supported by the current dictionary and grammar references. Further dedicated work and review are required."
+      },
+      {
+        "group_id": "etymology_history",
+        "title": "Etymology & Historical Usage",
+        "purpose": "Etymology & Historical Usage coverage for come; evidence and learner-facing content remain under development.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial coverage and remaining work",
+            "status": "in_progress",
+            "explanation": "Source-informed first pass exists; this section is not complete and requires further examples, research or review as applicable."
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Initial pass completed only where supported by the current dictionary and grammar references. Further dedicated work and review are required."
+      },
+      {
+        "group_id": "culture_sensitive_usage",
+        "title": "Culture & Sensitive Usage",
+        "purpose": "Culture & Sensitive Usage coverage for come; evidence and learner-facing content remain under development.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial coverage and remaining work",
+            "status": "in_progress",
+            "explanation": "Source-informed first pass exists; this section is not complete and requires further examples, research or review as applicable."
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Initial pass completed only where supported by the current dictionary and grammar references. Further dedicated work and review are required."
+      },
+      {
+        "group_id": "common_mistakes",
+        "title": "Common Mistakes",
+        "purpose": "Common Mistakes coverage for come; evidence and learner-facing content remain under development.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial coverage and remaining work",
+            "status": "in_progress",
+            "explanation": "Source-informed first pass exists; this section is not complete and requires further examples, research or review as applicable."
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Initial pass completed only where supported by the current dictionary and grammar references. Further dedicated work and review are required."
+      },
+      {
+        "group_id": "learning_support",
+        "title": "Learning Support",
+        "purpose": "Learning Support coverage for come; evidence and learner-facing content remain under development.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial coverage and remaining work",
+            "status": "in_progress",
+            "explanation": "Source-informed first pass exists; this section is not complete and requires further examples, research or review as applicable."
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Initial pass completed only where supported by the current dictionary and grammar references. Further dedicated work and review are required."
+      }
+    ],
+    "overall_notes": [
+      "This dossier records source-informed initial expansion only. All sections remain in progress pending dedicated research, additional content and editorial review."
     ]
   }
 }
