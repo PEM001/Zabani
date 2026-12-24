@@ -7,7 +7,7 @@
   "created_at": "2026-12-23T00:00:00Z",
   "record_counts": {
     "vocabulary_entry": 100,
-    "example": 310,
+    "example": 346,
     "idiom": 2,
     "common_expression": 1,
     "phrasal_verb": 5,
@@ -2225,6 +2225,186 @@
       "entity_type": "example",
       "id": "ex-en-bus-b2-0001",
       "path": "examples/en/ex-en-bus-b2-0001.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-come-expanded-01",
+      "path": "examples/en/ex-en-come-expanded-01.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-come-expanded-02",
+      "path": "examples/en/ex-en-come-expanded-02.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-come-expanded-03",
+      "path": "examples/en/ex-en-come-expanded-03.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-come-expanded-04",
+      "path": "examples/en/ex-en-come-expanded-04.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-come-expanded-05",
+      "path": "examples/en/ex-en-come-expanded-05.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-come-expanded-06",
+      "path": "examples/en/ex-en-come-expanded-06.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-come-expanded-07",
+      "path": "examples/en/ex-en-come-expanded-07.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-come-expanded-08",
+      "path": "examples/en/ex-en-come-expanded-08.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-get-expanded-01",
+      "path": "examples/en/ex-en-get-expanded-01.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-get-expanded-02",
+      "path": "examples/en/ex-en-get-expanded-02.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-get-expanded-03",
+      "path": "examples/en/ex-en-get-expanded-03.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-get-expanded-04",
+      "path": "examples/en/ex-en-get-expanded-04.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-get-expanded-05",
+      "path": "examples/en/ex-en-get-expanded-05.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-get-expanded-06",
+      "path": "examples/en/ex-en-get-expanded-06.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-get-expanded-07",
+      "path": "examples/en/ex-en-get-expanded-07.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-get-expanded-08",
+      "path": "examples/en/ex-en-get-expanded-08.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-get-expanded-09",
+      "path": "examples/en/ex-en-get-expanded-09.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-get-expanded-10",
+      "path": "examples/en/ex-en-get-expanded-10.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-take-expanded-01",
+      "path": "examples/en/ex-en-take-expanded-01.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-take-expanded-02",
+      "path": "examples/en/ex-en-take-expanded-02.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-take-expanded-03",
+      "path": "examples/en/ex-en-take-expanded-03.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-take-expanded-04",
+      "path": "examples/en/ex-en-take-expanded-04.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-take-expanded-05",
+      "path": "examples/en/ex-en-take-expanded-05.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-take-expanded-06",
+      "path": "examples/en/ex-en-take-expanded-06.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-take-expanded-07",
+      "path": "examples/en/ex-en-take-expanded-07.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-take-expanded-08",
+      "path": "examples/en/ex-en-take-expanded-08.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-see-expanded-01",
+      "path": "examples/en/ex-en-see-expanded-01.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-see-expanded-02",
+      "path": "examples/en/ex-en-see-expanded-02.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-see-expanded-03",
+      "path": "examples/en/ex-en-see-expanded-03.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-see-expanded-04",
+      "path": "examples/en/ex-en-see-expanded-04.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-see-expanded-05",
+      "path": "examples/en/ex-en-see-expanded-05.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-see-expanded-06",
+      "path": "examples/en/ex-en-see-expanded-06.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-see-expanded-07",
+      "path": "examples/en/ex-en-see-expanded-07.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-see-expanded-08",
+      "path": "examples/en/ex-en-see-expanded-08.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-see-expanded-09",
+      "path": "examples/en/ex-en-see-expanded-09.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-see-expanded-10",
+      "path": "examples/en/ex-en-see-expanded-10.json"
     }
   ],
   "notes": [
