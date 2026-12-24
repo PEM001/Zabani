@@ -7,7 +7,7 @@
   "created_at": "2026-12-23T00:00:00Z",
   "record_counts": {
     "vocabulary_entry": 100,
-    "example": 378,
+    "example": 410,
     "idiom": 2,
     "common_expression": 1,
     "phrasal_verb": 5,
@@ -2565,6 +2565,166 @@
       "entity_type": "example",
       "id": "ex-en-think-expanded-08",
       "path": "examples/en/ex-en-think-expanded-08.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-come-deep-01",
+      "path": "examples/en/ex-en-come-deep-01.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-come-deep-02",
+      "path": "examples/en/ex-en-come-deep-02.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-come-deep-03",
+      "path": "examples/en/ex-en-come-deep-03.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-come-deep-04",
+      "path": "examples/en/ex-en-come-deep-04.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-come-deep-05",
+      "path": "examples/en/ex-en-come-deep-05.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-come-deep-06",
+      "path": "examples/en/ex-en-come-deep-06.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-come-deep-07",
+      "path": "examples/en/ex-en-come-deep-07.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-come-deep-08",
+      "path": "examples/en/ex-en-come-deep-08.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-get-deep-01",
+      "path": "examples/en/ex-en-get-deep-01.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-get-deep-02",
+      "path": "examples/en/ex-en-get-deep-02.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-get-deep-03",
+      "path": "examples/en/ex-en-get-deep-03.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-get-deep-04",
+      "path": "examples/en/ex-en-get-deep-04.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-get-deep-05",
+      "path": "examples/en/ex-en-get-deep-05.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-get-deep-06",
+      "path": "examples/en/ex-en-get-deep-06.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-get-deep-07",
+      "path": "examples/en/ex-en-get-deep-07.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-get-deep-08",
+      "path": "examples/en/ex-en-get-deep-08.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-take-deep-01",
+      "path": "examples/en/ex-en-take-deep-01.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-take-deep-02",
+      "path": "examples/en/ex-en-take-deep-02.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-take-deep-03",
+      "path": "examples/en/ex-en-take-deep-03.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-take-deep-04",
+      "path": "examples/en/ex-en-take-deep-04.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-take-deep-05",
+      "path": "examples/en/ex-en-take-deep-05.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-take-deep-06",
+      "path": "examples/en/ex-en-take-deep-06.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-take-deep-07",
+      "path": "examples/en/ex-en-take-deep-07.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-take-deep-08",
+      "path": "examples/en/ex-en-take-deep-08.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-see-deep-01",
+      "path": "examples/en/ex-en-see-deep-01.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-see-deep-02",
+      "path": "examples/en/ex-en-see-deep-02.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-see-deep-03",
+      "path": "examples/en/ex-en-see-deep-03.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-see-deep-04",
+      "path": "examples/en/ex-en-see-deep-04.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-see-deep-05",
+      "path": "examples/en/ex-en-see-deep-05.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-see-deep-06",
+      "path": "examples/en/ex-en-see-deep-06.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-see-deep-07",
+      "path": "examples/en/ex-en-see-deep-07.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-see-deep-08",
+      "path": "examples/en/ex-en-see-deep-08.json"
     }
   ],
   "notes": [
