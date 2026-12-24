@@ -3,7 +3,7 @@
   "scope": "Generated from canonical JSON content under data/; registry and statistics files excluded.",
   "vocabulary_entries": 100,
   "unique_vocabulary_keys": 100,
-  "senses": 184,
+  "senses": 187,
   "word_forms": 181,
   "content_entities_by_type": {
     "collocation": 17,
@@ -25,7 +25,7 @@
   },
   "by_language": {
     "en": {
-      "senses": 184,
+      "senses": 187,
       "vocabulary_entries": 100
     }
   },
