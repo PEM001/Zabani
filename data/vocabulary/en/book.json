@@ -2,7 +2,7 @@
   "id": "voc-en-book-0001",
   "entity_type": "vocabulary_entry",
   "schema_version": "1.0.0",
-  "content_version": 1,
+  "content_version": 2,
   "lifecycle_status": "draft",
   "created_at": "2026-12-24T00:00:00Z",
   "updated_at": "2026-12-24T00:00:00Z",
@@ -17,13 +17,13 @@
     "sources": [],
     "review": {
       "review_status": "not_reviewed",
-      "notes": "Draft seed; linguistic and reference verification required."
+      "notes": "Editorial expansion only; dictionary and corpus verification and independent review remain outstanding."
     }
   },
   "coverage": {
     "educational": {
       "status": "in_progress",
-      "notes": "Core sense, Persian gloss, part of speech and linked example supplied; full dossier content remains incomplete."
+      "notes": "Expanded with a precise learner definition, inflectional forms, US/UK IPA entries, usage patterns, collocation candidates and three linked translated examples. Full sense inventory and editorial review remain outstanding."
     },
     "research": {
       "status": "not_researched",
@@ -45,7 +45,7 @@
         "part_of_speech": [
           "noun"
         ],
-        "definition": "A common noun referring to کتاب.",
+        "definition": "A set of written or printed pages, usually bound together, that contains information, a story, or other text.",
         "translations": [
           {
             "language": "fa-IR",
@@ -64,12 +64,12 @@
           "A2"
         ],
         "example_policy": {
-          "target_count": 20,
-          "actual_count": 1,
+          "target_count": 8,
+          "actual_count": 3,
           "coverage_status": "in_progress",
           "distribution": {
-            "A1": 1,
-            "A2": 0,
+            "A1": 2,
+            "A2": 1,
             "B1": 0,
             "B2": 0,
             "C1": 0,
@@ -80,15 +80,138 @@
           {
             "entity_type": "example",
             "id": "ex-en-book-a1-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-book-a1-0002"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-book-a2-0003"
           }
         ]
       }
     ]
   },
-  "details": {},
+  "details": {
+    "word_forms": [
+      {
+        "form": "book",
+        "form_type": "singular",
+        "is_irregular": false
+      },
+      {
+        "form": "books",
+        "form_type": "plural",
+        "is_irregular": false
+      },
+      {
+        "form": "book's",
+        "form_type": "possessive",
+        "is_irregular": false
+      },
+      {
+        "form": "books'",
+        "form_type": "other",
+        "is_irregular": false
+      }
+    ],
+    "pronunciations": [
+      {
+        "notation": "IPA",
+        "value": "/bʊk/",
+        "locale": "en-US",
+        "accent": "General American"
+      },
+      {
+        "notation": "IPA",
+        "value": "/bʊk/",
+        "locale": "en-GB",
+        "accent": "Standard British English"
+      }
+    ],
+    "word_behavior_patterns": [
+      {
+        "pattern": "a book",
+        "explanation": "Use the singular countable noun with an article.",
+        "sense_id": "sen-book-001",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-book-a1-0002"
+          }
+        ]
+      },
+      {
+        "pattern": "read + a book",
+        "explanation": "Use read with book to describe the activity of reading.",
+        "sense_id": "sen-book-001",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-book-a1-0002"
+          }
+        ]
+      },
+      {
+        "pattern": "a book about + topic",
+        "explanation": "Use about to introduce the subject of a book.",
+        "sense_id": "sen-book-001",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-book-a2-0003"
+          }
+        ]
+      }
+    ],
+    "collocation_notes": [
+      {
+        "phrase": "read a book",
+        "sense_id": "sen-book-001",
+        "register": "neutral"
+      },
+      {
+        "phrase": "write a book",
+        "sense_id": "sen-book-001",
+        "register": "neutral"
+      },
+      {
+        "phrase": "open a book",
+        "sense_id": "sen-book-001",
+        "register": "neutral"
+      },
+      {
+        "phrase": "close a book",
+        "sense_id": "sen-book-001",
+        "register": "neutral"
+      },
+      {
+        "phrase": "book cover",
+        "sense_id": "sen-book-001",
+        "register": "neutral"
+      },
+      {
+        "phrase": "hardback book",
+        "sense_id": "sen-book-001",
+        "register": "neutral"
+      },
+      {
+        "phrase": "paperback book",
+        "sense_id": "sen-book-001",
+        "register": "neutral"
+      },
+      {
+        "phrase": "reference book",
+        "sense_id": "sen-book-001",
+        "register": "neutral"
+      }
+    ]
+  },
   "supplementary": {
     "editorial_notes": [
-      "Initial core entry only; add verified pronunciations, extended senses, collocations, usage notes and research sources before publication."
+      "Collocations are learner-oriented candidates and require corpus/dictionary frequency verification before being labelled frequent.",
+      "Regional, historical, specialist and publication claims are not asserted without evidence."
     ]
   },
   "vocabulary_dossier": {
@@ -97,172 +220,494 @@
       {
         "group_id": "identity_spelling",
         "title": "Identity & Spelling",
-        "purpose": "Headword identity and spelling",
+        "purpose": "Tracked coverage for Identity & Spelling",
         "status": "in_progress",
-        "subtopics": [],
-        "content_refs": []
+        "subtopics": [
+          {
+            "subtopic_id": "headword",
+            "title": "headword",
+            "status": "not_researched",
+            "explanation": "Not yet independently researched or verified."
+          },
+          {
+            "subtopic_id": "capitalization",
+            "title": "capitalization",
+            "status": "not_researched",
+            "explanation": "Not yet independently researched or verified."
+          },
+          {
+            "subtopic_id": "spelling_variants",
+            "title": "spelling variants",
+            "status": "not_researched",
+            "explanation": "Not yet independently researched or verified."
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Only explicitly authored content is represented; unresolved subtopics remain open."
       },
       {
         "group_id": "meanings_senses",
         "title": "Meanings & Senses",
-        "purpose": "Core sense; further senses pending",
+        "purpose": "Tracked coverage for Meanings & Senses",
         "status": "in_progress",
-        "subtopics": [],
-        "content_refs": []
+        "subtopics": [
+          {
+            "subtopic_id": "core_sense",
+            "title": "core sense",
+            "status": "not_researched",
+            "explanation": "Not yet independently researched or verified."
+          },
+          {
+            "subtopic_id": "extended_senses",
+            "title": "extended senses",
+            "status": "not_researched",
+            "explanation": "Not yet independently researched or verified."
+          },
+          {
+            "subtopic_id": "sense_discrimination",
+            "title": "sense discrimination",
+            "status": "not_researched",
+            "explanation": "Not yet independently researched or verified."
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Only explicitly authored content is represented; unresolved subtopics remain open."
       },
       {
         "group_id": "translations",
         "title": "Translations",
-        "purpose": "Persian translation",
+        "purpose": "Tracked coverage for Translations",
         "status": "in_progress",
-        "subtopics": [],
-        "content_refs": []
+        "subtopics": [
+          {
+            "subtopic_id": "fa_ir_gloss",
+            "title": "fa ir gloss",
+            "status": "not_researched",
+            "explanation": "Not yet independently researched or verified."
+          },
+          {
+            "subtopic_id": "translation_by_sense",
+            "title": "translation by sense",
+            "status": "not_researched",
+            "explanation": "Not yet independently researched or verified."
+          },
+          {
+            "subtopic_id": "translation_notes",
+            "title": "translation notes",
+            "status": "not_researched",
+            "explanation": "Not yet independently researched or verified."
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Only explicitly authored content is represented; unresolved subtopics remain open."
       },
       {
         "group_id": "pronunciation",
         "title": "Pronunciation",
-        "purpose": "Verified IPA and audio",
-        "status": "not_started",
-        "subtopics": [],
-        "content_refs": []
+        "purpose": "Tracked coverage for Pronunciation",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "ipa_us",
+            "title": "ipa us",
+            "status": "not_researched",
+            "explanation": "Not yet independently researched or verified."
+          },
+          {
+            "subtopic_id": "ipa_uk",
+            "title": "ipa uk",
+            "status": "not_researched",
+            "explanation": "Not yet independently researched or verified."
+          },
+          {
+            "subtopic_id": "audio",
+            "title": "audio",
+            "status": "not_researched",
+            "explanation": "Not yet independently researched or verified."
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Only explicitly authored content is represented; unresolved subtopics remain open."
       },
       {
         "group_id": "word_forms_inflections",
         "title": "Word Forms & Inflections",
-        "purpose": "Inflectional forms",
-        "status": "not_started",
-        "subtopics": [],
-        "content_refs": []
+        "purpose": "Tracked coverage for Word Forms & Inflections",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "singular",
+            "title": "singular",
+            "status": "not_researched",
+            "explanation": "Not yet independently researched or verified."
+          },
+          {
+            "subtopic_id": "plural",
+            "title": "plural",
+            "status": "not_researched",
+            "explanation": "Not yet independently researched or verified."
+          },
+          {
+            "subtopic_id": "possessive",
+            "title": "possessive",
+            "status": "not_researched",
+            "explanation": "Not yet independently researched or verified."
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Only explicitly authored content is represented; unresolved subtopics remain open."
       },
       {
         "group_id": "grammar_word_patterns",
         "title": "Grammar & Word Patterns",
-        "purpose": "Part of speech and basic grammar",
+        "purpose": "Tracked coverage for Grammar & Word Patterns",
         "status": "in_progress",
-        "subtopics": [],
-        "content_refs": []
+        "subtopics": [
+          {
+            "subtopic_id": "countability",
+            "title": "countability",
+            "status": "not_researched",
+            "explanation": "Not yet independently researched or verified."
+          },
+          {
+            "subtopic_id": "article_patterns",
+            "title": "article patterns",
+            "status": "not_researched",
+            "explanation": "Not yet independently researched or verified."
+          },
+          {
+            "subtopic_id": "prepositions",
+            "title": "prepositions",
+            "status": "not_researched",
+            "explanation": "Not yet independently researched or verified."
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Only explicitly authored content is represented; unresolved subtopics remain open."
       },
       {
         "group_id": "examples_sentence_structure",
         "title": "Examples & Sentence Structure",
-        "purpose": "One translated linked example",
+        "purpose": "Tracked coverage for Examples & Sentence Structure",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "a1_example",
+            "title": "a1 example",
+            "status": "not_researched",
+            "explanation": "Not yet independently researched or verified."
+          },
+          {
+            "subtopic_id": "a2_example",
+            "title": "a2 example",
+            "status": "not_researched",
+            "explanation": "Not yet independently researched or verified."
+          },
+          {
+            "subtopic_id": "translation_alignment",
+            "title": "translation alignment",
+            "status": "not_researched",
+            "explanation": "Not yet independently researched or verified."
+          }
+        ],
         "content_refs": [
           {
             "entity_type": "example",
             "id": "ex-en-book-a1-0001"
           }
-        ]
+        ],
+        "explanation": "Only explicitly authored content is represented; unresolved subtopics remain open."
       },
       {
         "group_id": "expressions_idioms",
         "title": "Expressions & Idioms",
-        "purpose": "Idioms and fixed expressions",
-        "status": "not_started",
-        "subtopics": [],
-        "content_refs": []
+        "purpose": "Tracked coverage for Expressions & Idioms",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "fixed_expressions",
+            "title": "fixed expressions",
+            "status": "not_researched",
+            "explanation": "Not yet independently researched or verified."
+          },
+          {
+            "subtopic_id": "idioms",
+            "title": "idioms",
+            "status": "not_researched",
+            "explanation": "Not yet independently researched or verified."
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Only explicitly authored content is represented; unresolved subtopics remain open."
       },
       {
         "group_id": "phrasal_verbs",
         "title": "Phrasal Verbs",
-        "purpose": "Related phrasal verbs",
-        "status": "not_started",
-        "subtopics": [],
-        "content_refs": []
+        "purpose": "Tracked coverage for Phrasal Verbs",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "related_phrasal_verbs",
+            "title": "related phrasal verbs",
+            "status": "not_researched",
+            "explanation": "Not yet independently researched or verified."
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Only explicitly authored content is represented; unresolved subtopics remain open."
       },
       {
         "group_id": "collocations",
         "title": "Collocations",
-        "purpose": "Common combinations",
-        "status": "not_started",
-        "subtopics": [],
-        "content_refs": []
+        "purpose": "Tracked coverage for Collocations",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "noun_collocations",
+            "title": "noun collocations",
+            "status": "not_researched",
+            "explanation": "Not yet independently researched or verified."
+          },
+          {
+            "subtopic_id": "verb_collocations",
+            "title": "verb collocations",
+            "status": "not_researched",
+            "explanation": "Not yet independently researched or verified."
+          },
+          {
+            "subtopic_id": "adjective_collocations",
+            "title": "adjective collocations",
+            "status": "not_researched",
+            "explanation": "Not yet independently researched or verified."
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Only explicitly authored content is represented; unresolved subtopics remain open."
       },
       {
         "group_id": "word_formation_compounds",
         "title": "Word Formation & Compounds",
-        "purpose": "Derivation and compounds",
-        "status": "not_started",
-        "subtopics": [],
-        "content_refs": []
+        "purpose": "Tracked coverage for Word Formation & Compounds",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "compounds",
+            "title": "compounds",
+            "status": "not_researched",
+            "explanation": "Not yet independently researched or verified."
+          },
+          {
+            "subtopic_id": "derivatives",
+            "title": "derivatives",
+            "status": "not_researched",
+            "explanation": "Not yet independently researched or verified."
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Only explicitly authored content is represented; unresolved subtopics remain open."
       },
       {
         "group_id": "semantic_relations",
         "title": "Semantic Relations",
-        "purpose": "Synonyms and semantic relations",
-        "status": "not_started",
-        "subtopics": [],
-        "content_refs": []
+        "purpose": "Tracked coverage for Semantic Relations",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "synonyms",
+            "title": "synonyms",
+            "status": "not_researched",
+            "explanation": "Not yet independently researched or verified."
+          },
+          {
+            "subtopic_id": "antonyms",
+            "title": "antonyms",
+            "status": "not_researched",
+            "explanation": "Not yet independently researched or verified."
+          },
+          {
+            "subtopic_id": "hypernyms",
+            "title": "hypernyms",
+            "status": "not_researched",
+            "explanation": "Not yet independently researched or verified."
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Only explicitly authored content is represented; unresolved subtopics remain open."
       },
       {
         "group_id": "homophones_confusables",
         "title": "Homophones & Confusables",
-        "purpose": "Confusable words",
-        "status": "not_started",
-        "subtopics": [],
-        "content_refs": []
+        "purpose": "Tracked coverage for Homophones & Confusables",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "homophones",
+            "title": "homophones",
+            "status": "not_researched",
+            "explanation": "Not yet independently researched or verified."
+          },
+          {
+            "subtopic_id": "confusables",
+            "title": "confusables",
+            "status": "not_researched",
+            "explanation": "Not yet independently researched or verified."
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Only explicitly authored content is represented; unresolved subtopics remain open."
       },
       {
         "group_id": "usage_register",
         "title": "Usage & Register",
-        "purpose": "Basic neutral register",
+        "purpose": "Tracked coverage for Usage & Register",
         "status": "in_progress",
-        "subtopics": [],
-        "content_refs": []
+        "subtopics": [
+          {
+            "subtopic_id": "neutral_register",
+            "title": "neutral register",
+            "status": "not_researched",
+            "explanation": "Not yet independently researched or verified."
+          },
+          {
+            "subtopic_id": "common_contexts",
+            "title": "common contexts",
+            "status": "not_researched",
+            "explanation": "Not yet independently researched or verified."
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Only explicitly authored content is represented; unresolved subtopics remain open."
       },
       {
         "group_id": "regional_usage",
         "title": "Regional Usage",
-        "purpose": "Regional variation",
+        "purpose": "Tracked coverage for Regional Usage",
         "status": "not_researched",
-        "subtopics": [],
-        "content_refs": []
+        "subtopics": [
+          {
+            "subtopic_id": "us_uk_variation",
+            "title": "us uk variation",
+            "status": "not_researched",
+            "explanation": "Not yet independently researched or verified."
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Only explicitly authored content is represented; unresolved subtopics remain open."
       },
       {
         "group_id": "domain_specific_usage",
         "title": "Domain-Specific Usage",
-        "purpose": "Specialist use",
-        "status": "not_started",
-        "subtopics": [],
-        "content_refs": []
+        "purpose": "Tracked coverage for Domain-Specific Usage",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "specialist_senses",
+            "title": "specialist senses",
+            "status": "not_researched",
+            "explanation": "Not yet independently researched or verified."
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Only explicitly authored content is represented; unresolved subtopics remain open."
       },
       {
         "group_id": "etymology_history",
         "title": "Etymology & History",
-        "purpose": "Verified origin and history",
+        "purpose": "Tracked coverage for Etymology & History",
         "status": "not_researched",
-        "subtopics": [],
-        "content_refs": []
+        "subtopics": [
+          {
+            "subtopic_id": "origin",
+            "title": "origin",
+            "status": "not_researched",
+            "explanation": "Not yet independently researched or verified."
+          },
+          {
+            "subtopic_id": "historical_change",
+            "title": "historical change",
+            "status": "not_researched",
+            "explanation": "Not yet independently researched or verified."
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Only explicitly authored content is represented; unresolved subtopics remain open."
       },
       {
         "group_id": "culture_sensitive_usage",
         "title": "Culture & Sensitive Usage",
-        "purpose": "Cultural context",
+        "purpose": "Tracked coverage for Culture & Sensitive Usage",
         "status": "not_researched",
-        "subtopics": [],
-        "content_refs": []
+        "subtopics": [
+          {
+            "subtopic_id": "cultural_context",
+            "title": "cultural context",
+            "status": "not_researched",
+            "explanation": "Not yet independently researched or verified."
+          },
+          {
+            "subtopic_id": "sensitivity",
+            "title": "sensitivity",
+            "status": "not_researched",
+            "explanation": "Not yet independently researched or verified."
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Only explicitly authored content is represented; unresolved subtopics remain open."
       },
       {
         "group_id": "common_mistakes",
         "title": "Common Mistakes",
-        "purpose": "Learner errors",
-        "status": "not_started",
-        "subtopics": [],
-        "content_refs": []
+        "purpose": "Tracked coverage for Common Mistakes",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "article_errors",
+            "title": "article errors",
+            "status": "not_researched",
+            "explanation": "Not yet independently researched or verified."
+          },
+          {
+            "subtopic_id": "countability_errors",
+            "title": "countability errors",
+            "status": "not_researched",
+            "explanation": "Not yet independently researched or verified."
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Only explicitly authored content is represented; unresolved subtopics remain open."
       },
       {
         "group_id": "learning_support",
         "title": "Learning Support",
-        "purpose": "Learning support",
-        "status": "in_progress",
-        "subtopics": [],
-        "content_refs": []
+        "purpose": "Tracked coverage for Learning Support",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "learner_patterns",
+            "title": "learner patterns",
+            "status": "not_researched",
+            "explanation": "Not yet independently researched or verified."
+          },
+          {
+            "subtopic_id": "review_prompts",
+            "title": "review prompts",
+            "status": "not_researched",
+            "explanation": "Not yet independently researched or verified."
+          },
+          {
+            "subtopic_id": "recall_cues",
+            "title": "recall cues",
+            "status": "not_researched",
+            "explanation": "Not yet independently researched or verified."
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Only explicitly authored content is represented; unresolved subtopics remain open."
       }
     ],
     "overall_notes": [
-      "20-group coverage tracker initialized; not all groups are populated.",
-      "Research and publication status remain open; no missing information is fabricated."
+      "This entry is expanded but not complete or publication-ready.",
+      "Subtopic statuses intentionally remain open where independent research or editorial review has not been completed."
     ]
   }
 }
