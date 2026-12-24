@@ -8,6 +8,8 @@ from __future__ import annotations
 
 import argparse
 import gzip
+import hashlib
+import os
 import json
 import re
 import sys
@@ -192,13 +194,15 @@ def make_candidate(row: dict[str, Any], source_edition: str) -> dict[str, Any] |
     }
 
 def _source_identity(path: Path) -> dict[str, Any]:
-    stat = path.stat()
+    digest = hashlib.sha256()
+    with path.open("rb") as handle:
+        for chunk in iter(lambda: handle.read(8 * 1024 * 1024), b""):
+            digest.update(chunk)
     return {
         "path": str(path.resolve()),
-        "size_bytes": stat.st_size,
-        "mtime_ns": stat.st_mtime_ns,
+        "size_bytes": path.stat().st_size,
+        "sha256": digest.hexdigest(),
     }
-
 
 def _write_checkpoint(path: Path, payload: dict[str, Any]) -> None:
     temporary = path.with_name(path.name + ".tmp")
@@ -296,7 +300,6 @@ def main() -> int:
                     break
                 if checkpoint and since_checkpoint >= args.checkpoint_every:
                     out.flush()
-                    import os
                     os.fsync(out.fileno())
                     output_bytes = out.tell()
                     _write_checkpoint(checkpoint, {
@@ -308,7 +311,6 @@ def main() -> int:
             else:
                 completed = True
             out.flush()
-            import os
             os.fsync(out.fileno())
             output_bytes = out.tell()
         if checkpoint:
