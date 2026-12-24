@@ -2,10 +2,10 @@
   "id": "voc-en-close-0001",
   "entity_type": "vocabulary_entry",
   "schema_version": "1.0.0",
-  "content_version": 1,
+  "content_version": 2,
   "lifecycle_status": "draft",
   "created_at": "2026-12-24T00:00:00Z",
-  "updated_at": "2026-12-24T00:00:00Z",
+  "updated_at": "2026-12-24T16:50:00Z",
   "language_context": {
     "target_language": "en",
     "supported_explanation_languages": [
@@ -13,25 +13,42 @@
     ]
   },
   "provenance": {
-    "created_by": "Zabani editorial seed",
-    "sources": [],
+    "created_by": "Zabani editorial",
+    "sources": [
+      {
+        "source_id": "src-cambridge-close-2026",
+        "source_type": "dictionary",
+        "title": "Cambridge Dictionary: close",
+        "author_or_publisher": "Cambridge University Press",
+        "url": "https://dictionary.cambridge.org/dictionary/english/close",
+        "accessed_at": "2026-12-24T16:50:00Z"
+      },
+      {
+        "source_id": "src-cambridge-open-close-grammar-2026",
+        "source_type": "dictionary",
+        "title": "Cambridge Grammar: part of speech—open and close",
+        "author_or_publisher": "Cambridge University Press",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/part-of-speech-open-and-close",
+        "accessed_at": "2026-12-24T16:50:00Z"
+      }
+    ],
     "review": {
       "review_status": "not_reviewed",
-      "notes": "Draft seed; linguistic and reference verification required."
+      "notes": "Cambridge dictionary and grammar references consulted; original examples are editorially authored. Independent review and corpus verification remain outstanding."
     }
   },
   "coverage": {
     "educational": {
       "status": "in_progress",
-      "notes": "Core sense, Persian gloss, part of speech and linked example supplied; full dossier content remains incomplete."
+      "notes": "Six source-informed senses, Persian glosses, pronunciation distinctions, inflectional forms, grammar patterns and six original sense-linked examples added. Phraseology, collocations, exercises, common-error coverage and editorial review remain."
     },
     "research": {
-      "status": "not_researched",
-      "notes": "No dictionary/corpus evidence; frequency and etymology not asserted."
+      "status": "in_progress",
+      "notes": "Cambridge lexical and grammar references consulted; corpus frequency, etymology and wider regional research are not asserted."
     },
     "publication_readiness": {
       "status": "not_started",
-      "notes": "Not reviewed or approved."
+      "notes": "Draft only; not independently reviewed or approved."
     }
   },
   "primary": {
@@ -45,18 +62,18 @@
         "part_of_speech": [
           "verb"
         ],
-        "definition": "A verb expressing the action of بستن.",
+        "definition": "To move something into a position that prevents access or to move into that position.",
         "translations": [
           {
             "language": "fa-IR",
-            "text": "بستن"
+            "text": "بستن؛ بسته شدن"
           }
         ],
         "register": [
           "neutral"
         ],
         "countability": "not_applicable",
-        "transitivity": "unknown",
+        "transitivity": "both",
         "comparability": "not_applicable",
         "educational_priority": "essential",
         "cefr_relevance": [
@@ -79,16 +96,403 @@
         "example_refs": [
           {
             "entity_type": "example",
-            "id": "ex-en-close-a1-0001"
+            "id": "ex-en-close-deep-01"
+          }
+        ],
+        "source_ids": [
+          "src-cambridge-close-2026",
+          "src-cambridge-open-close-grammar-2026"
+        ]
+      },
+      {
+        "sense_id": "sen-close-002",
+        "display_order": 2,
+        "part_of_speech": [
+          "verb"
+        ],
+        "definition": "For a shop, organization, or public service to stop operating, temporarily or permanently.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "تعطیل کردن؛ تعطیل شدن"
+          }
+        ],
+        "register": [
+          "neutral"
+        ],
+        "countability": "not_applicable",
+        "transitivity": "both",
+        "comparability": "not_applicable",
+        "educational_priority": "high",
+        "cefr_relevance": [
+          "A2",
+          "B1"
+        ],
+        "example_policy": {
+          "target_count": 10,
+          "actual_count": 1,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 0,
+            "A2": 1,
+            "B1": 0,
+            "B2": 0,
+            "C1": 0,
+            "C2": 0
+          }
+        },
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-close-deep-02"
+          }
+        ],
+        "source_ids": [
+          "src-cambridge-close-2026",
+          "src-cambridge-open-close-grammar-2026"
+        ]
+      },
+      {
+        "sense_id": "sen-close-003",
+        "display_order": 3,
+        "part_of_speech": [
+          "verb"
+        ],
+        "definition": "To bring an event, discussion, or period to an end.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "پایان دادن؛ خاتمه یافتن"
+          }
+        ],
+        "register": [
+          "neutral"
+        ],
+        "countability": "not_applicable",
+        "transitivity": "both",
+        "comparability": "not_applicable",
+        "educational_priority": "high",
+        "cefr_relevance": [
+          "B1",
+          "B2"
+        ],
+        "example_policy": {
+          "target_count": 10,
+          "actual_count": 1,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 0,
+            "A2": 0,
+            "B1": 1,
+            "B2": 0,
+            "C1": 0,
+            "C2": 0
+          }
+        },
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-close-deep-03"
+          }
+        ],
+        "source_ids": [
+          "src-cambridge-close-2026",
+          "src-cambridge-open-close-grammar-2026"
+        ]
+      },
+      {
+        "sense_id": "sen-close-004",
+        "display_order": 4,
+        "part_of_speech": [
+          "verb"
+        ],
+        "definition": "To make a gap, distance, or difference smaller.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "کم کردن؛ کاهش دادن (فاصله یا شکاف)"
+          }
+        ],
+        "register": [
+          "neutral"
+        ],
+        "countability": "not_applicable",
+        "transitivity": "transitive",
+        "comparability": "not_applicable",
+        "educational_priority": "high",
+        "cefr_relevance": [
+          "B2"
+        ],
+        "example_policy": {
+          "target_count": 10,
+          "actual_count": 1,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 0,
+            "A2": 0,
+            "B1": 0,
+            "B2": 1,
+            "C1": 0,
+            "C2": 0
+          }
+        },
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-close-deep-04"
+          }
+        ],
+        "source_ids": [
+          "src-cambridge-close-2026",
+          "src-cambridge-open-close-grammar-2026"
+        ]
+      },
+      {
+        "sense_id": "sen-close-005",
+        "display_order": 5,
+        "part_of_speech": [
+          "adjective"
+        ],
+        "definition": "Near in space or time, or having a strong personal relationship.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "نزدیک؛ صمیمی"
+          }
+        ],
+        "register": [
+          "neutral"
+        ],
+        "countability": "not_applicable",
+        "transitivity": "not_applicable",
+        "comparability": "comparable",
+        "educational_priority": "high",
+        "cefr_relevance": [
+          "A1",
+          "B1"
+        ],
+        "example_policy": {
+          "target_count": 10,
+          "actual_count": 1,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 0,
+            "A2": 1,
+            "B1": 0,
+            "B2": 0,
+            "C1": 0,
+            "C2": 0
+          }
+        },
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-close-deep-05"
+          }
+        ],
+        "source_ids": [
+          "src-cambridge-close-2026",
+          "src-cambridge-open-close-grammar-2026"
+        ]
+      },
+      {
+        "sense_id": "sen-close-006",
+        "display_order": 6,
+        "part_of_speech": [
+          "noun"
+        ],
+        "definition": "The end or final part of an event or period.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "پایان؛ خاتمه"
+          }
+        ],
+        "register": [
+          "neutral"
+        ],
+        "countability": "not_applicable",
+        "transitivity": "not_applicable",
+        "comparability": "not_applicable",
+        "educational_priority": "high",
+        "cefr_relevance": [
+          "B2"
+        ],
+        "example_policy": {
+          "target_count": 10,
+          "actual_count": 1,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 0,
+            "A2": 0,
+            "B1": 0,
+            "B2": 1,
+            "C1": 0,
+            "C2": 0
+          }
+        },
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-close-deep-06"
+          }
+        ],
+        "source_ids": [
+          "src-cambridge-close-2026",
+          "src-cambridge-open-close-grammar-2026"
+        ]
+      }
+    ]
+  },
+  "details": {
+    "word_forms": [
+      {
+        "form": "close",
+        "form_type": "base",
+        "is_irregular": false
+      },
+      {
+        "form": "closes",
+        "form_type": "third_person_singular",
+        "is_irregular": false
+      },
+      {
+        "form": "closed",
+        "form_type": "past",
+        "is_irregular": false
+      },
+      {
+        "form": "closed",
+        "form_type": "past_participle",
+        "is_irregular": false
+      },
+      {
+        "form": "closing",
+        "form_type": "present_participle",
+        "is_irregular": false
+      },
+      {
+        "form": "closer",
+        "form_type": "comparative",
+        "is_irregular": false
+      },
+      {
+        "form": "closest",
+        "form_type": "superlative",
+        "is_irregular": false
+      }
+    ],
+    "pronunciations": [
+      {
+        "notation": "IPA",
+        "value": "/kləʊz/",
+        "locale": "en-GB",
+        "accent": "Standard British English; verb and noun",
+        "source_ids": [
+          "src-cambridge-close-2026"
+        ]
+      },
+      {
+        "notation": "IPA",
+        "value": "/kloʊz/",
+        "locale": "en-US",
+        "accent": "General American; verb and noun",
+        "source_ids": [
+          "src-cambridge-close-2026"
+        ]
+      },
+      {
+        "notation": "IPA",
+        "value": "/kləʊs/",
+        "locale": "en-GB",
+        "accent": "Standard British English; adjective and adverb",
+        "source_ids": [
+          "src-cambridge-close-2026"
+        ]
+      },
+      {
+        "notation": "IPA",
+        "value": "/kloʊs/",
+        "locale": "en-US",
+        "accent": "General American; adjective and adverb",
+        "source_ids": [
+          "src-cambridge-close-2026"
+        ]
+      }
+    ],
+    "word_behavior_patterns": [
+      {
+        "pattern": "close + object",
+        "explanation": "Shut a door, window, container, or eyes.",
+        "sense_id": "sen-close-001",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-close-deep-01"
+          }
+        ]
+      },
+      {
+        "pattern": "close at + time",
+        "explanation": "State the time a business stops serving customers.",
+        "sense_id": "sen-close-002",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-close-deep-02"
+          }
+        ]
+      },
+      {
+        "pattern": "close a meeting/deal",
+        "explanation": "Bring a meeting to an end or complete an agreement.",
+        "sense_id": "sen-close-003",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-close-deep-03"
+          }
+        ]
+      },
+      {
+        "pattern": "close the gap between A and B",
+        "explanation": "Reduce a difference or distance.",
+        "sense_id": "sen-close-004",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-close-deep-04"
+          }
+        ]
+      },
+      {
+        "pattern": "close to + noun/person",
+        "explanation": "Express physical, temporal, or relational nearness.",
+        "sense_id": "sen-close-005",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-close-deep-05"
+          }
+        ]
+      },
+      {
+        "pattern": "at the close of + noun",
+        "explanation": "Refer to the end of an event or period.",
+        "sense_id": "sen-close-006",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-close-deep-06"
           }
         ]
       }
     ]
   },
-  "details": {},
   "supplementary": {
     "editorial_notes": [
-      "Initial core entry only; pronunciation, extended senses, collocations and research sources remain to be added."
+      "Close as an adjective is pronounced with final /s/, while the verb and noun use final /z/; the spelling is identical but pronunciation and grammatical category differ.",
+      "Examples and Persian translations are original Zabani editorial content. No corpus frequency or etymology is asserted."
     ]
   },
   "vocabulary_dossier": {
@@ -97,171 +501,457 @@
       {
         "group_id": "identity_spelling",
         "title": "Identity & Spelling",
-        "purpose": "Identity & Spelling",
+        "purpose": "Source-informed initial coverage added; depth and independent review remain.",
         "status": "in_progress",
-        "subtopics": [],
-        "content_refs": []
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial source-informed coverage",
+            "status": "in_progress",
+            "explanation": "Draft material added in this pass; independent review and further depth remain.",
+            "content_refs": []
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Initial source-informed draft material exists; this section is not complete and still requires review or expansion.",
+        "source_ids": [
+          "src-cambridge-close-2026",
+          "src-cambridge-open-close-grammar-2026"
+        ]
       },
       {
         "group_id": "meanings_senses",
         "title": "Meanings & Senses",
-        "purpose": "Meanings & Senses",
+        "purpose": "Source-informed initial coverage added; depth and independent review remain.",
         "status": "in_progress",
-        "subtopics": [],
-        "content_refs": []
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial source-informed coverage",
+            "status": "in_progress",
+            "explanation": "Draft material added in this pass; independent review and further depth remain.",
+            "content_refs": []
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Initial source-informed draft material exists; this section is not complete and still requires review or expansion.",
+        "source_ids": [
+          "src-cambridge-close-2026",
+          "src-cambridge-open-close-grammar-2026"
+        ]
       },
       {
         "group_id": "translations",
         "title": "Translations",
-        "purpose": "Translations",
+        "purpose": "Source-informed initial coverage added; depth and independent review remain.",
         "status": "in_progress",
-        "subtopics": [],
-        "content_refs": []
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial source-informed coverage",
+            "status": "in_progress",
+            "explanation": "Draft material added in this pass; independent review and further depth remain.",
+            "content_refs": []
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Initial source-informed draft material exists; this section is not complete and still requires review or expansion.",
+        "source_ids": [
+          "src-cambridge-close-2026",
+          "src-cambridge-open-close-grammar-2026"
+        ]
       },
       {
         "group_id": "pronunciation",
         "title": "Pronunciation",
-        "purpose": "Pronunciation",
-        "status": "not_started",
-        "subtopics": [],
-        "content_refs": []
+        "purpose": "Source-informed initial coverage added; depth and independent review remain.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial source-informed coverage",
+            "status": "in_progress",
+            "explanation": "Draft material added in this pass; independent review and further depth remain.",
+            "content_refs": []
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Initial source-informed draft material exists; this section is not complete and still requires review or expansion.",
+        "source_ids": [
+          "src-cambridge-close-2026",
+          "src-cambridge-open-close-grammar-2026"
+        ]
       },
       {
         "group_id": "word_forms_inflections",
         "title": "Word Forms & Inflections",
-        "purpose": "Word Forms & Inflections",
-        "status": "not_started",
-        "subtopics": [],
-        "content_refs": []
+        "purpose": "Source-informed initial coverage added; depth and independent review remain.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial source-informed coverage",
+            "status": "in_progress",
+            "explanation": "Draft material added in this pass; independent review and further depth remain.",
+            "content_refs": []
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Initial source-informed draft material exists; this section is not complete and still requires review or expansion.",
+        "source_ids": [
+          "src-cambridge-close-2026",
+          "src-cambridge-open-close-grammar-2026"
+        ]
       },
       {
         "group_id": "grammar_word_patterns",
         "title": "Grammar & Word Patterns",
-        "purpose": "Grammar & Word Patterns",
+        "purpose": "Source-informed initial coverage added; depth and independent review remain.",
         "status": "in_progress",
-        "subtopics": [],
-        "content_refs": []
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial source-informed coverage",
+            "status": "in_progress",
+            "explanation": "Draft material added in this pass; independent review and further depth remain.",
+            "content_refs": []
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Initial source-informed draft material exists; this section is not complete and still requires review or expansion.",
+        "source_ids": [
+          "src-cambridge-close-2026",
+          "src-cambridge-open-close-grammar-2026"
+        ]
       },
       {
         "group_id": "examples_sentence_structure",
         "title": "Examples & Sentence Structure",
-        "purpose": "Examples & Sentence Structure",
+        "purpose": "Source-informed initial coverage added; depth and independent review remain.",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial source-informed coverage",
+            "status": "in_progress",
+            "explanation": "Draft material added in this pass; independent review and further depth remain.",
+            "content_refs": []
+          }
+        ],
         "content_refs": [
           {
             "entity_type": "example",
-            "id": "ex-en-close-a1-0001"
+            "id": "ex-en-close-deep-01",
+            "content_version": 1
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-close-deep-02",
+            "content_version": 1
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-close-deep-03",
+            "content_version": 1
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-close-deep-04",
+            "content_version": 1
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-close-deep-05",
+            "content_version": 1
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-close-deep-06",
+            "content_version": 1
           }
+        ],
+        "explanation": "Initial source-informed draft material exists; this section is not complete and still requires review or expansion.",
+        "source_ids": [
+          "src-cambridge-close-2026",
+          "src-cambridge-open-close-grammar-2026"
         ]
       },
       {
         "group_id": "expressions_idioms",
         "title": "Expressions & Idioms",
         "purpose": "Expressions & Idioms",
-        "status": "not_started",
-        "subtopics": [],
-        "content_refs": []
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial source-informed coverage",
+            "status": "in_progress",
+            "explanation": "Draft material added in this pass; independent review and further depth remain.",
+            "content_refs": []
+          }
+        ],
+        "content_refs": [],
+        "explanation": "No adequate research or editorial coverage has yet been completed; not marked complete.",
+        "source_ids": [
+          "src-cambridge-close-2026",
+          "src-cambridge-open-close-grammar-2026"
+        ]
       },
       {
         "group_id": "phrasal_verbs",
         "title": "Phrasal Verbs",
         "purpose": "Phrasal Verbs",
-        "status": "not_started",
-        "subtopics": [],
-        "content_refs": []
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial source-informed coverage",
+            "status": "in_progress",
+            "explanation": "Draft material added in this pass; independent review and further depth remain.",
+            "content_refs": []
+          }
+        ],
+        "content_refs": [],
+        "explanation": "No adequate research or editorial coverage has yet been completed; not marked complete.",
+        "source_ids": [
+          "src-cambridge-close-2026",
+          "src-cambridge-open-close-grammar-2026"
+        ]
       },
       {
         "group_id": "collocations",
         "title": "Collocations",
         "purpose": "Collocations",
-        "status": "not_started",
-        "subtopics": [],
-        "content_refs": []
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial source-informed coverage",
+            "status": "in_progress",
+            "explanation": "Draft material added in this pass; independent review and further depth remain.",
+            "content_refs": []
+          }
+        ],
+        "content_refs": [],
+        "explanation": "No adequate research or editorial coverage has yet been completed; not marked complete.",
+        "source_ids": [
+          "src-cambridge-close-2026",
+          "src-cambridge-open-close-grammar-2026"
+        ]
       },
       {
         "group_id": "word_formation_compounds",
         "title": "Word Formation & Compounds",
         "purpose": "Word Formation & Compounds",
-        "status": "not_started",
-        "subtopics": [],
-        "content_refs": []
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial source-informed coverage",
+            "status": "in_progress",
+            "explanation": "Draft material added in this pass; independent review and further depth remain.",
+            "content_refs": []
+          }
+        ],
+        "content_refs": [],
+        "explanation": "No adequate research or editorial coverage has yet been completed; not marked complete.",
+        "source_ids": [
+          "src-cambridge-close-2026",
+          "src-cambridge-open-close-grammar-2026"
+        ]
       },
       {
         "group_id": "semantic_relations",
         "title": "Semantic Relations",
         "purpose": "Semantic Relations",
-        "status": "not_started",
-        "subtopics": [],
-        "content_refs": []
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial source-informed coverage",
+            "status": "in_progress",
+            "explanation": "Draft material added in this pass; independent review and further depth remain.",
+            "content_refs": []
+          }
+        ],
+        "content_refs": [],
+        "explanation": "No adequate research or editorial coverage has yet been completed; not marked complete.",
+        "source_ids": [
+          "src-cambridge-close-2026",
+          "src-cambridge-open-close-grammar-2026"
+        ]
       },
       {
         "group_id": "homophones_confusables",
         "title": "Homophones & Confusables",
         "purpose": "Homophones & Confusables",
-        "status": "not_started",
-        "subtopics": [],
-        "content_refs": []
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial source-informed coverage",
+            "status": "in_progress",
+            "explanation": "Draft material added in this pass; independent review and further depth remain.",
+            "content_refs": []
+          }
+        ],
+        "content_refs": [],
+        "explanation": "No adequate research or editorial coverage has yet been completed; not marked complete.",
+        "source_ids": [
+          "src-cambridge-close-2026",
+          "src-cambridge-open-close-grammar-2026"
+        ]
       },
       {
         "group_id": "usage_register",
         "title": "Usage & Register",
-        "purpose": "Usage & Register",
+        "purpose": "Source-informed initial coverage added; depth and independent review remain.",
         "status": "in_progress",
-        "subtopics": [],
-        "content_refs": []
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial source-informed coverage",
+            "status": "in_progress",
+            "explanation": "Draft material added in this pass; independent review and further depth remain.",
+            "content_refs": []
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Initial source-informed draft material exists; this section is not complete and still requires review or expansion.",
+        "source_ids": [
+          "src-cambridge-close-2026",
+          "src-cambridge-open-close-grammar-2026"
+        ]
       },
       {
         "group_id": "regional_usage",
         "title": "Regional Usage",
         "purpose": "Regional Usage",
         "status": "not_researched",
-        "subtopics": [],
-        "content_refs": []
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial source-informed coverage",
+            "status": "in_progress",
+            "explanation": "Draft material added in this pass; independent review and further depth remain.",
+            "content_refs": []
+          }
+        ],
+        "content_refs": [],
+        "explanation": "No adequate research or editorial coverage has yet been completed; not marked complete.",
+        "source_ids": [
+          "src-cambridge-close-2026",
+          "src-cambridge-open-close-grammar-2026"
+        ]
       },
       {
         "group_id": "domain_specific_usage",
         "title": "Domain-Specific Usage",
         "purpose": "Domain-Specific Usage",
-        "status": "not_started",
-        "subtopics": [],
-        "content_refs": []
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial source-informed coverage",
+            "status": "in_progress",
+            "explanation": "Draft material added in this pass; independent review and further depth remain.",
+            "content_refs": []
+          }
+        ],
+        "content_refs": [],
+        "explanation": "No adequate research or editorial coverage has yet been completed; not marked complete.",
+        "source_ids": [
+          "src-cambridge-close-2026",
+          "src-cambridge-open-close-grammar-2026"
+        ]
       },
       {
         "group_id": "etymology_history",
         "title": "Etymology & History",
         "purpose": "Etymology & History",
         "status": "not_researched",
-        "subtopics": [],
-        "content_refs": []
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial source-informed coverage",
+            "status": "in_progress",
+            "explanation": "Draft material added in this pass; independent review and further depth remain.",
+            "content_refs": []
+          }
+        ],
+        "content_refs": [],
+        "explanation": "No adequate research or editorial coverage has yet been completed; not marked complete.",
+        "source_ids": [
+          "src-cambridge-close-2026",
+          "src-cambridge-open-close-grammar-2026"
+        ]
       },
       {
         "group_id": "culture_sensitive_usage",
         "title": "Culture & Sensitive Usage",
         "purpose": "Culture & Sensitive Usage",
         "status": "not_researched",
-        "subtopics": [],
-        "content_refs": []
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial source-informed coverage",
+            "status": "in_progress",
+            "explanation": "Draft material added in this pass; independent review and further depth remain.",
+            "content_refs": []
+          }
+        ],
+        "content_refs": [],
+        "explanation": "No adequate research or editorial coverage has yet been completed; not marked complete.",
+        "source_ids": [
+          "src-cambridge-close-2026",
+          "src-cambridge-open-close-grammar-2026"
+        ]
       },
       {
         "group_id": "common_mistakes",
         "title": "Common Mistakes",
         "purpose": "Common Mistakes",
-        "status": "not_started",
-        "subtopics": [],
-        "content_refs": []
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial source-informed coverage",
+            "status": "in_progress",
+            "explanation": "Draft material added in this pass; independent review and further depth remain.",
+            "content_refs": []
+          }
+        ],
+        "content_refs": [],
+        "explanation": "No adequate research or editorial coverage has yet been completed; not marked complete.",
+        "source_ids": [
+          "src-cambridge-close-2026",
+          "src-cambridge-open-close-grammar-2026"
+        ]
       },
       {
         "group_id": "learning_support",
         "title": "Learning Support",
-        "purpose": "Learning Support",
+        "purpose": "Source-informed initial coverage added; depth and independent review remain.",
         "status": "in_progress",
-        "subtopics": [],
-        "content_refs": []
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial source-informed coverage",
+            "status": "in_progress",
+            "explanation": "Draft material added in this pass; independent review and further depth remain.",
+            "content_refs": []
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Initial source-informed draft material exists; this section is not complete and still requires review or expansion.",
+        "source_ids": [
+          "src-cambridge-close-2026",
+          "src-cambridge-open-close-grammar-2026"
+        ]
       }
     ],
     "overall_notes": [
-      "20-group coverage tracker; sections not researched are not marked complete."
+      "Twenty coverage groups retained. Nine groups have initial source-informed work in progress; the remaining groups are explicitly not researched. No word is marked complete."
     ]
   }
 }
