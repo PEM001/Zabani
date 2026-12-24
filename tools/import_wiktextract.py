@@ -245,6 +245,7 @@ def main() -> int:
         "source": _source_identity(source),
     }
     scanned = count = output_bytes = 0
+    resume_skip_rows = 0
     completed = False
     if args.resume:
         try:
@@ -255,7 +256,7 @@ def main() -> int:
             parser.error("checkpoint does not match input file, edition, word filter or limit")
         if state.get("completed"):
             parser.error("checkpoint is already complete; refusing duplicate processing")
-        scanned = int(state.get("scanned_rows", 0))
+        resume_skip_rows = int(state.get("scanned_rows", 0))
         count = int(state.get("candidate_records", 0))
         output_bytes = int(state.get("output_bytes", 0))
         if min(scanned, count, output_bytes) < 0:
@@ -280,7 +281,7 @@ def main() -> int:
     try:
         with target.open(mode, encoding="utf-8") as out:
             for row in iter_rows(source):
-                if scanned < (int(state.get("scanned_rows", 0)) if args.resume else 0):
+                if scanned < resume_skip_rows:
                     scanned += 1
                     continue
                 scanned += 1
