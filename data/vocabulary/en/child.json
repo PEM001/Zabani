@@ -2,7 +2,7 @@
   "id": "voc-en-child-0001",
   "entity_type": "vocabulary_entry",
   "schema_version": "1.0.0",
-  "content_version": 1,
+  "content_version": 2,
   "lifecycle_status": "draft",
   "created_at": "2026-12-24T00:00:00Z",
   "updated_at": "2026-12-24T00:00:00Z",
@@ -14,10 +14,29 @@
   },
   "provenance": {
     "created_by": "Zabani editorial seed",
-    "sources": [],
+    "sources": [
+      {
+        "source_id": "cambridge-child-dictionary",
+        "source_type": "dictionary",
+        "title": "CHILD | English meaning - Cambridge Dictionary",
+        "author_or_publisher": "Cambridge University Press & Assessment",
+        "url": "https://dictionary.cambridge.org/us/dictionary/english/child",
+        "accessed_at": "2026-12-24T00:00:00Z",
+        "notes": "Consulted for the documented lexical senses, grammar and pronunciation; Zabani examples are original."
+      },
+      {
+        "source_id": "cambridge-nouns-form-grammar",
+        "source_type": "dictionary",
+        "title": "Nouns: form - English Grammar Today",
+        "author_or_publisher": "Cambridge University Press & Assessment",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/nouns-form",
+        "accessed_at": "2026-12-24T00:00:00Z",
+        "notes": "Consulted for the documented lexical senses, grammar and pronunciation; Zabani examples are original."
+      }
+    ],
     "review": {
       "review_status": "not_reviewed",
-      "notes": "Draft seed; linguistic and reference verification required."
+      "notes": "Cambridge references consulted for documented linguistic points; original examples still require independent editorial review."
     }
   },
   "coverage": {
@@ -26,8 +45,8 @@
       "notes": "Core sense, Persian gloss, part of speech and linked example supplied; full dossier content remains incomplete."
     },
     "research": {
-      "status": "not_researched",
-      "notes": "No dictionary/corpus evidence; frequency and etymology not asserted."
+      "status": "in_progress",
+      "notes": "Cambridge child entry and grammar guidance consulted for definition, IPA and irregular plural children; broader learner-error and corpus research remain outstanding."
     },
     "publication_readiness": {
       "status": "not_started",
@@ -45,7 +64,7 @@
         "part_of_speech": [
           "noun"
         ],
-        "definition": "A common noun referring to کودک.",
+        "definition": "A boy or girl who has not yet become an adult; also a son or daughter of any age.",
         "translations": [
           {
             "language": "fa-IR",
@@ -64,12 +83,12 @@
           "A2"
         ],
         "example_policy": {
-          "target_count": 20,
-          "actual_count": 1,
+          "target_count": 12,
+          "actual_count": 3,
           "coverage_status": "in_progress",
           "distribution": {
             "A1": 1,
-            "A2": 0,
+            "A2": 2,
             "B1": 0,
             "B2": 0,
             "C1": 0,
@@ -80,15 +99,85 @@
           {
             "entity_type": "example",
             "id": "ex-en-child-a1-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-child-a2-0002"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-child-a2-0003"
           }
         ]
       }
     ]
   },
-  "details": {},
+  "details": {
+    "word_forms": [
+      {
+        "form": "child",
+        "form_type": "singular",
+        "is_irregular": false
+      },
+      {
+        "form": "children",
+        "form_type": "plural",
+        "is_irregular": true
+      },
+      {
+        "form": "child's",
+        "form_type": "possessive",
+        "is_irregular": false
+      },
+      {
+        "form": "children's",
+        "form_type": "other",
+        "is_irregular": true
+      }
+    ],
+    "pronunciations": [
+      {
+        "notation": "IPA",
+        "value": "/tʃaɪld/",
+        "locale": "en-US",
+        "accent": "General American"
+      },
+      {
+        "notation": "IPA",
+        "value": "/tʃaɪld/",
+        "locale": "en-GB",
+        "accent": "British English"
+      }
+    ],
+    "word_behavior_patterns": [
+      {
+        "pattern": "a child / children",
+        "explanation": "Child is countable; its irregular plural is children, not childs.",
+        "sense_id": "sen-child-001",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-child-a1-0001"
+          }
+        ]
+      },
+      {
+        "pattern": "a child's ... / children's ...",
+        "explanation": "Use child's for one child and children's for more than one child.",
+        "sense_id": "sen-child-001",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-child-a2-0003"
+          }
+        ]
+      }
+    ]
+  },
   "supplementary": {
     "editorial_notes": [
-      "Initial core entry only; add verified pronunciations, extended senses, collocations, usage notes and research sources before publication."
+      "Initial core entry only; add verified pronunciations, extended senses, collocations, usage notes and research sources before publication.",
+      "The irregular plural is children; its plural possessive is children's and singular possessive is child's."
     ]
   },
   "vocabulary_dossier": {
@@ -122,7 +211,7 @@
         "group_id": "pronunciation",
         "title": "Pronunciation",
         "purpose": "Verified IPA and audio",
-        "status": "not_started",
+        "status": "in_progress",
         "subtopics": [],
         "content_refs": []
       },
@@ -130,7 +219,7 @@
         "group_id": "word_forms_inflections",
         "title": "Word Forms & Inflections",
         "purpose": "Inflectional forms",
-        "status": "not_started",
+        "status": "in_progress",
         "subtopics": [],
         "content_refs": []
       },
