@@ -7,14 +7,18 @@
   "word_forms": 14,
   "content_entities_by_type": {
     "common_expression": 1,
-    "example": 4,
+    "example": 46,
     "idiom": 2,
     "phrasal_verb": 1,
     "vocabulary_entry": 5
   },
   "examples_by_cefr": {
-    "A1": 2,
-    "A2": 2
+    "A1": 6,
+    "A2": 9,
+    "B1": 10,
+    "B2": 11,
+    "C1": 5,
+    "C2": 5
   },
   "by_language": {
     "en": {
