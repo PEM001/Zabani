@@ -36,6 +36,11 @@ on:
         required: true
         type: boolean
         default: false
+      resume_from_run_id:
+        description: 'Optional failed run ID containing a saved import checkpoint artifact'
+        required: false
+        type: string
+        default: ''
 
 permissions:
   contents: read
@@ -118,6 +123,20 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Restore prior import checkpoint artifact
+        if: inputs.resume_from_run_id != ''
+        uses: actions/download-artifact@v4
+        with:
+          name: wiktextract-en-import-checkpoint
+          run-id: ${{ inputs.resume_from_run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: build/staging/recovery
+      - name: Restore candidate output and checkpoint
+        if: inputs.resume_from_run_id != ''
+        run: |
+          mkdir -p build/staging
+          cp build/staging/recovery/enwiktionary-candidates.jsonl build/staging/
+          cp build/staging/recovery/import.checkpoint.json build/staging/
       - name: Download full English-edition Wiktextract raw extract
         run: |
           mkdir -p build/staging
@@ -126,7 +145,8 @@ jobs:
             --output build/staging/enwiktionary-raw.jsonl.gz
           gzip -t build/staging/enwiktionary-raw.jsonl.gz
           sha256sum build/staging/enwiktionary-raw.jsonl.gz | tee build/staging/source.sha256
-      - name: Import all English lexical candidates with durable checkpoints
+      - name: Import all English lexical candidates
+        if: inputs.resume_from_run_id == ''
         run: |
           python tools/import_wiktextract.py \
             --input build/staging/enwiktionary-raw.jsonl.gz \
@@ -134,6 +154,30 @@ jobs:
             --edition enwiktionary \
             --checkpoint build/staging/import.checkpoint.json \
             --checkpoint-every 50000
+      - name: Resume or reuse the saved candidate import
+        if: inputs.resume_from_run_id != ''
+        run: |
+          python - <<'PY'
+          import hashlib, json
+          from pathlib import Path
+          checkpoint = json.loads(Path("build/staging/import.checkpoint.json").read_text(encoding="utf-8"))
+          source = Path("build/staging/enwiktionary-raw.jsonl.gz")
+          digest = hashlib.sha256(source.read_bytes()).hexdigest()
+          if checkpoint["config"]["source"]["sha256"] != digest:
+              raise SystemExit("Downloaded source snapshot differs from the saved checkpoint.")
+          if not checkpoint.get("completed"):
+              raise SystemExit("Checkpoint requires the importer resume command.")
+          print("The prior import completed; reusing its candidate JSONL.")
+          PY
+          if [ "$(python -c "import json; print(str(json.load(open('build/staging/import.checkpoint.json'))['completed']).lower())")" = "false" ]; then
+            python tools/import_wiktextract.py \
+              --input build/staging/enwiktionary-raw.jsonl.gz \
+              --output build/staging/enwiktionary-candidates.jsonl \
+              --edition enwiktionary \
+              --checkpoint build/staging/import.checkpoint.json \
+              --checkpoint-every 50000 \
+              --resume
+          fi
       - name: Group source records into lexical review packages
         run: |
           python tools/prepare_wiktextract_review.py \
@@ -151,6 +195,17 @@ jobs:
           summary["promotion_policy"] = "review_only; no canonical records created"
           summary_path.write_text(json.dumps(summary, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
           PY
+      - name: Save importer checkpoint after failure
+        if: failure() || cancelled()
+        uses: actions/upload-artifact@v4
+        with:
+          name: wiktextract-en-import-checkpoint
+          path: |
+            build/staging/enwiktionary-candidates.jsonl
+            build/staging/import.checkpoint.json
+            build/staging/source.sha256
+          if-no-files-found: ignore
+          retention-days: 7
       - name: Upload full English-edition review batch
         uses: actions/upload-artifact@v4
         with:
