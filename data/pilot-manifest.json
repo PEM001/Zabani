@@ -7,7 +7,7 @@
   "created_at": "2026-12-23T00:00:00Z",
   "record_counts": {
     "vocabulary_entry": 100,
-    "example": 252,
+    "example": 253,
     "idiom": 2,
     "common_expression": 1,
     "phrasal_verb": 5,
@@ -1935,6 +1935,11 @@
       "entity_type": "example",
       "id": "ex-en-drink-b2-0001",
       "path": "examples/en/ex-en-drink-b2-0001.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-drink-a2-0003",
+      "path": "examples/en/ex-en-drink-a2-0003.json"
     }
   ],
   "notes": [

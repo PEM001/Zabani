@@ -1,0 +1,66 @@
+{
+  "id": "ex-en-drink-a2-0003",
+  "entity_type": "example",
+  "schema_version": "1.0.0",
+  "content_version": 1,
+  "lifecycle_status": "draft",
+  "created_at": "2026-12-24T00:00:00Z",
+  "updated_at": "2026-12-24T00:00:00Z",
+  "language_context": {
+    "target_language": "en",
+    "supported_explanation_languages": [
+      "fa-IR"
+    ]
+  },
+  "provenance": {
+    "created_by": "Zabani editorial team",
+    "sources": [],
+    "review": {
+      "review_status": "not_reviewed",
+      "notes": "Original Zabani example illustrating the alcoholic-beverage noun sense; translation and register require independent review."
+    }
+  },
+  "coverage": {
+    "educational": {
+      "status": "in_progress"
+    },
+    "research": {
+      "status": "not_researched"
+    },
+    "publication_readiness": {
+      "status": "not_started"
+    }
+  },
+  "primary": {
+    "text": "The restaurant offers several non-alcoholic options as well as alcoholic drinks.",
+    "target_language": "en",
+    "translations": [
+      {
+        "language": "fa-IR",
+        "text": "این رستوران علاوه بر گزینه‌های بدون الکل، چند نوشیدنی الکلی هم ارائه می‌دهد.",
+        "translation_style": "natural"
+      }
+    ],
+    "cefr": "A2",
+    "difficulty": "moderate",
+    "register": [
+      "neutral"
+    ],
+    "sense_refs": [
+      {
+        "entry_id": "voc-en-drink-0001",
+        "sense_id": "sen-drink-noun-002"
+      }
+    ]
+  },
+  "details": {
+    "teaching_notes": [
+      {
+        "language": "fa-IR",
+        "text": "در این جمله drink اسم و به‌معنای نوشیدنی الکلی است؛ مثال صرفاً کاربرد واژه را توضیح می‌دهد.",
+        "note_type": "usage"
+      }
+    ]
+  },
+  "supplementary": {}
+}

@@ -229,7 +229,7 @@
         "register": [
           "neutral"
         ],
-        "countability": "both",
+        "countability": "countable",
         "transitivity": "not_applicable",
         "comparability": "not_applicable",
         "educational_priority": "medium",
@@ -239,18 +239,23 @@
         ],
         "example_policy": {
           "target_count": 6,
-          "actual_count": 0,
+          "actual_count": 1,
           "coverage_status": "in_progress",
           "distribution": {
             "A1": 0,
-            "A2": 0,
+            "A2": 1,
             "B1": 0,
             "B2": 0,
             "C1": 0,
             "C2": 0
           }
         },
-        "example_refs": [],
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-drink-a2-0003"
+          }
+        ],
         "notes": [
           "A drink may mean one alcoholic beverage; drinks may mean a social gathering. Context determines the meaning."
         ]
@@ -472,6 +477,10 @@
           {
             "entity_type": "example",
             "id": "ex-en-drink-b2-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-drink-a2-0003"
           }
         ]
       },
