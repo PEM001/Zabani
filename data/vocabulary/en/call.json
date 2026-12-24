@@ -83,10 +83,10 @@
         ],
         "example_policy": {
           "target_count": 20,
-          "actual_count": 2,
+          "actual_count": 3,
           "coverage_status": "in_progress",
           "distribution": {
-            "A1": 0,
+            "A1": 1,
             "A2": 1,
             "B1": 0,
             "B2": 1,
@@ -95,6 +95,10 @@
           }
         },
         "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-call-a1-0001"
+          },
           {
             "entity_type": "example",
             "id": "ex-en-call-a2-0001"
@@ -531,6 +535,10 @@
           {
             "entity_type": "example",
             "id": "ex-en-call-b2-0002"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-call-a1-0001"
           }
         ]
       },
