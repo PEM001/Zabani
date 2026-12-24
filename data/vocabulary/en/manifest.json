@@ -4,7 +4,7 @@
   "schema_version": "1.0.0",
   "dataset_status": "pilot",
   "generated_at": "2026-12-23T00:00:00Z",
-  "description": "Expanded English starter vocabulary dataset: foundational everyday nouns, verbs and adjectives. Draft records require review.",
+  "description": "English 100-entry milestone: 75 new core learner entries with Persian glosses, part of speech, one linked translated example and a 20-group coverage tracker. All draft records require review.",
   "entries": [
     {
       "id": "voc-en-break-0001",
@@ -154,6 +154,456 @@
       "id": "voc-en-good-0001",
       "path": "good.json",
       "headword": "good",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-apple-0001",
+      "path": "apple.json",
+      "headword": "apple",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-book-0001",
+      "path": "book.json",
+      "headword": "book",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-room-0001",
+      "path": "room.json",
+      "headword": "room",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-house-0001",
+      "path": "house.json",
+      "headword": "house",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-friend-0001",
+      "path": "friend.json",
+      "headword": "friend",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-child-0001",
+      "path": "child.json",
+      "headword": "child",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-man-0001",
+      "path": "man.json",
+      "headword": "man",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-woman-0001",
+      "path": "woman.json",
+      "headword": "woman",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-name-0001",
+      "path": "name.json",
+      "headword": "name",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-money-0001",
+      "path": "money.json",
+      "headword": "money",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-city-0001",
+      "path": "city.json",
+      "headword": "city",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-country-0001",
+      "path": "country.json",
+      "headword": "country",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-street-0001",
+      "path": "street.json",
+      "headword": "street",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-bus-0001",
+      "path": "bus.json",
+      "headword": "bus",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-train-0001",
+      "path": "train.json",
+      "headword": "train",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-table-0001",
+      "path": "table.json",
+      "headword": "table",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-chair-0001",
+      "path": "chair.json",
+      "headword": "chair",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-phone-0001",
+      "path": "phone.json",
+      "headword": "phone",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-morning-0001",
+      "path": "morning.json",
+      "headword": "morning",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-night-0001",
+      "path": "night.json",
+      "headword": "night",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-week-0001",
+      "path": "week.json",
+      "headword": "week",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-year-0001",
+      "path": "year.json",
+      "headword": "year",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-door-0001",
+      "path": "door.json",
+      "headword": "door",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-window-0001",
+      "path": "window.json",
+      "headword": "window",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-bread-0001",
+      "path": "bread.json",
+      "headword": "bread",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-eat-0001",
+      "path": "eat.json",
+      "headword": "eat",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-drink-0001",
+      "path": "drink.json",
+      "headword": "drink",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-read-0001",
+      "path": "read.json",
+      "headword": "read",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-write-0001",
+      "path": "write.json",
+      "headword": "write",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-speak-0001",
+      "path": "speak.json",
+      "headword": "speak",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-listen-0001",
+      "path": "listen.json",
+      "headword": "listen",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-learn-0001",
+      "path": "learn.json",
+      "headword": "learn",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-study-0001",
+      "path": "study.json",
+      "headword": "study",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-live-0001",
+      "path": "live.json",
+      "headword": "live",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-give-0001",
+      "path": "give.json",
+      "headword": "give",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-help-0001",
+      "path": "help.json",
+      "headword": "help",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-play-0001",
+      "path": "play.json",
+      "headword": "play",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-open-0001",
+      "path": "open.json",
+      "headword": "open",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-close-0001",
+      "path": "close.json",
+      "headword": "close",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-start-0001",
+      "path": "start.json",
+      "headword": "start",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-finish-0001",
+      "path": "finish.json",
+      "headword": "finish",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-buy-0001",
+      "path": "buy.json",
+      "headword": "buy",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-pay-0001",
+      "path": "pay.json",
+      "headword": "pay",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-call-0001",
+      "path": "call.json",
+      "headword": "call",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-ask-0001",
+      "path": "ask.json",
+      "headword": "ask",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-answer-0001",
+      "path": "answer.json",
+      "headword": "answer",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-wait-0001",
+      "path": "wait.json",
+      "headword": "wait",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-walk-0001",
+      "path": "walk.json",
+      "headword": "walk",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-run-0001",
+      "path": "run.json",
+      "headword": "run",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-move-0001",
+      "path": "move.json",
+      "headword": "move",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-find-0001",
+      "path": "find.json",
+      "headword": "find",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-use-0001",
+      "path": "use.json",
+      "headword": "use",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-try-0001",
+      "path": "try.json",
+      "headword": "try",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-feel-0001",
+      "path": "feel.json",
+      "headword": "feel",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-leave-0001",
+      "path": "leave.json",
+      "headword": "leave",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-bring-0001",
+      "path": "bring.json",
+      "headword": "bring",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-keep-0001",
+      "path": "keep.json",
+      "headword": "keep",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-meet-0001",
+      "path": "meet.json",
+      "headword": "meet",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-remember-0001",
+      "path": "remember.json",
+      "headword": "remember",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-beautiful-0001",
+      "path": "beautiful.json",
+      "headword": "beautiful",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-big-0001",
+      "path": "big.json",
+      "headword": "big",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-small-0001",
+      "path": "small.json",
+      "headword": "small",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-new-0001",
+      "path": "new.json",
+      "headword": "new",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-old-0001",
+      "path": "old.json",
+      "headword": "old",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-happy-0001",
+      "path": "happy.json",
+      "headword": "happy",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-sad-0001",
+      "path": "sad.json",
+      "headword": "sad",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-easy-0001",
+      "path": "easy.json",
+      "headword": "easy",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-difficult-0001",
+      "path": "difficult.json",
+      "headword": "difficult",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-important-0001",
+      "path": "important.json",
+      "headword": "important",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-different-0001",
+      "path": "different.json",
+      "headword": "different",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-quickly-0001",
+      "path": "quickly.json",
+      "headword": "quickly",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-slowly-0001",
+      "path": "slowly.json",
+      "headword": "slowly",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-always-0001",
+      "path": "always.json",
+      "headword": "always",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-usually-0001",
+      "path": "usually.json",
+      "headword": "usually",
+      "status": "draft"
+    },
+    {
+      "id": "voc-en-sometimes-0001",
+      "path": "sometimes.json",
+      "headword": "sometimes",
       "status": "draft"
     }
   ],
