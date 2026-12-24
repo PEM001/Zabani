@@ -1,0 +1,146 @@
+{
+  "id": "ex-en-car-elevator-0001",
+  "entity_type": "example",
+  "schema_version": "1.0.0",
+  "content_version": 1,
+  "lifecycle_status": "draft",
+  "created_at": "2026-12-24T00:00:00Z",
+  "updated_at": "2026-12-24T00:00:00Z",
+  "language_context": {
+    "target_language": "en",
+    "supported_explanation_languages": [
+      "fa-IR"
+    ]
+  },
+  "provenance": {
+    "created_by": "Zabani editorial seed",
+    "sources": [],
+    "review": {
+      "review_status": "not_reviewed",
+      "notes": "Original editorial example; pending linguistic, domain and pedagogical review."
+    }
+  },
+  "coverage": {
+    "educational": {
+      "status": "in_progress"
+    },
+    "research": {
+      "status": "not_researched"
+    },
+    "publication_readiness": {
+      "status": "not_started"
+    }
+  },
+  "primary": {
+    "text": "The elevator car stopped at the fifth floor.",
+    "target_language": "en",
+    "translations": [
+      {
+        "language": "fa-IR",
+        "text": "کابین آسانسور در طبقهٔ پنجم متوقف شد.",
+        "translation_style": "natural"
+      }
+    ],
+    "cefr": "B1",
+    "difficulty": "moderate",
+    "sense_refs": [
+      {
+        "entry_id": "voc-en-car-0001",
+        "sense_id": "sen-car-noun-003"
+      }
+    ]
+  },
+  "details": {
+    "tokens": [
+      {
+        "token_id": "tok-ex-en-car-elevator-0001-1",
+        "surface": "The",
+        "normalized": "the",
+        "sequence": 0,
+        "start_offset": 0,
+        "end_offset": 3,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-elevator-0001-2",
+        "surface": "elevator",
+        "normalized": "elevator",
+        "sequence": 1,
+        "start_offset": 4,
+        "end_offset": 12,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-elevator-0001-3",
+        "surface": "car",
+        "normalized": "car",
+        "sequence": 2,
+        "start_offset": 13,
+        "end_offset": 16,
+        "token_kind": "word",
+        "vocabulary_ref": {
+          "entity_type": "vocabulary_entry",
+          "id": "voc-en-car-0001"
+        },
+        "sense_ref": {
+          "entry_id": "voc-en-car-0001",
+          "sense_id": "sen-car-noun-003"
+        }
+      },
+      {
+        "token_id": "tok-ex-en-car-elevator-0001-4",
+        "surface": "stopped",
+        "normalized": "stopped",
+        "sequence": 3,
+        "start_offset": 17,
+        "end_offset": 24,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-elevator-0001-5",
+        "surface": "at",
+        "normalized": "at",
+        "sequence": 4,
+        "start_offset": 25,
+        "end_offset": 27,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-elevator-0001-6",
+        "surface": "the",
+        "normalized": "the",
+        "sequence": 5,
+        "start_offset": 28,
+        "end_offset": 31,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-elevator-0001-7",
+        "surface": "fifth",
+        "normalized": "fifth",
+        "sequence": 6,
+        "start_offset": 32,
+        "end_offset": 37,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-elevator-0001-8",
+        "surface": "floor",
+        "normalized": "floor",
+        "sequence": 7,
+        "start_offset": 38,
+        "end_offset": 43,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-elevator-0001-9",
+        "surface": ".",
+        "sequence": 8,
+        "start_offset": 43,
+        "end_offset": 44,
+        "token_kind": "punctuation"
+      }
+    ]
+  },
+  "supplementary": {}
+}
