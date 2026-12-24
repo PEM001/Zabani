@@ -32,13 +32,13 @@
     }
   },
   "primary": {
-    "text": "I have a money.",
+    "text": "I need some money for lunch.",
     "target_language": "en",
     "translations": [
       {
         "language": "fa-IR",
-        "text": "من یک پول دارم.",
-        "translation_style": "learner_friendly"
+        "text": "برای ناهار کمی پول لازم دارم.",
+        "translation_style": "natural"
       }
     ],
     "cefr": "A1",
