@@ -2,10 +2,10 @@
   "id": "voc-en-beautiful-0001",
   "entity_type": "vocabulary_entry",
   "schema_version": "1.0.0",
-  "content_version": 1,
+  "content_version": 2,
   "lifecycle_status": "draft",
   "created_at": "2026-12-24T00:00:00Z",
-  "updated_at": "2026-12-24T00:00:00Z",
+  "updated_at": "2026-12-24T08:45:00Z",
   "language_context": {
     "target_language": "en",
     "supported_explanation_languages": [
@@ -13,25 +13,34 @@
     ]
   },
   "provenance": {
-    "created_by": "Zabani editorial seed",
-    "sources": [],
+    "created_by": "Zabani editorial",
+    "sources": [
+      {
+        "source_id": "src-cambridge-beautiful",
+        "source_type": "dictionary",
+        "title": "Cambridge Dictionary: beautiful",
+        "publisher": "Cambridge University Press",
+        "url": "https://dictionary.cambridge.org/dictionary/english/beautiful",
+        "accessed_at": "2026-12-24"
+      }
+    ],
     "review": {
       "review_status": "not_reviewed",
-      "notes": "Draft seed; linguistic and reference verification required."
+      "notes": "Cambridge dictionary definitions and pronunciation consulted; independent review and corpus verification remain pending."
     }
   },
   "coverage": {
     "educational": {
       "status": "in_progress",
-      "notes": "Core sense, Persian gloss, part of speech and linked example supplied; full dossier content remains incomplete."
+      "notes": "Three adjective senses, IPA, comparison forms, patterns and original translated examples added; exercises and review remain."
     },
     "research": {
-      "status": "not_researched",
-      "notes": "No dictionary/corpus evidence; frequency and etymology not asserted."
+      "status": "in_progress",
+      "notes": "Cambridge dictionary consulted for attractive, pleasant and mainly US kind uses; corpus frequency and history remain unresearched."
     },
     "publication_readiness": {
       "status": "not_started",
-      "notes": "Not reviewed or approved."
+      "notes": "Editorial review and completeness audit remain."
     }
   },
   "primary": {
@@ -45,11 +54,11 @@
         "part_of_speech": [
           "adjective"
         ],
-        "definition": "An adjective describing something as زیبا.",
+        "definition": "Very attractive to look at, hear, or experience.",
         "translations": [
           {
             "language": "fa-IR",
-            "text": "زیبا"
+            "text": "زیبا؛ خوش‌منظر؛ دل‌انگیز"
           }
         ],
         "register": [
@@ -57,19 +66,21 @@
         ],
         "countability": "not_applicable",
         "transitivity": "not_applicable",
-        "comparability": "unknown",
-        "educational_priority": "essential",
+        "comparability": "comparable",
+        "educational_priority": "high",
         "cefr_relevance": [
-          "A1",
-          "A2"
+          "A1"
+        ],
+        "source_ids": [
+          "src-cambridge-beautiful"
         ],
         "example_policy": {
-          "target_count": 20,
-          "actual_count": 1,
+          "target_count": 6,
+          "actual_count": 2,
           "coverage_status": "in_progress",
           "distribution": {
             "A1": 1,
-            "A2": 0,
+            "A2": 1,
             "B1": 0,
             "B2": 0,
             "C1": 0,
@@ -79,16 +90,187 @@
         "example_refs": [
           {
             "entity_type": "example",
-            "id": "ex-en-beautiful-a1-0001"
+            "id": "ex-en-beautiful-a1-0002"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-beautiful-a2-0001"
+          }
+        ]
+      },
+      {
+        "sense_id": "sen-beautiful-002",
+        "display_order": 2,
+        "part_of_speech": [
+          "adjective"
+        ],
+        "definition": "Very pleasant or enjoyable, especially when describing weather, music, an experience, or an idea.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "بسیار دلپذیر؛ گوش‌نواز؛ عالی"
+          }
+        ],
+        "register": [
+          "neutral"
+        ],
+        "countability": "not_applicable",
+        "transitivity": "not_applicable",
+        "comparability": "comparable",
+        "educational_priority": "high",
+        "cefr_relevance": [
+          "A1",
+          "A2"
+        ],
+        "source_ids": [
+          "src-cambridge-beautiful"
+        ],
+        "example_policy": {
+          "target_count": 6,
+          "actual_count": 2,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 1,
+            "A2": 1,
+            "B1": 0,
+            "B2": 0,
+            "C1": 0,
+            "C2": 0
+          }
+        },
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-beautiful-a1-0003"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-beautiful-a2-0002"
+          }
+        ]
+      },
+      {
+        "sense_id": "sen-beautiful-003",
+        "display_order": 3,
+        "part_of_speech": [
+          "adjective"
+        ],
+        "definition": "Very kind or thoughtful; this evaluative use is especially common in American English.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "بسیار مهربان؛ بزرگوارانه"
+          }
+        ],
+        "register": [
+          "neutral"
+        ],
+        "countability": "not_applicable",
+        "transitivity": "not_applicable",
+        "comparability": "comparable",
+        "educational_priority": "high",
+        "cefr_relevance": [
+          "B1"
+        ],
+        "source_ids": [
+          "src-cambridge-beautiful"
+        ],
+        "example_policy": {
+          "target_count": 6,
+          "actual_count": 2,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 0,
+            "A2": 0,
+            "B1": 2,
+            "B2": 0,
+            "C1": 0,
+            "C2": 0
+          }
+        },
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-beautiful-b1-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-beautiful-b1-0002"
           }
         ]
       }
     ]
   },
-  "details": {},
+  "details": {
+    "pronunciations": [
+      {
+        "notation": "IPA",
+        "value": "/ˈbjuː.tɪ.fəl/",
+        "locale": "en-GB",
+        "accent": "Standard British English",
+        "source_ids": [
+          "src-cambridge-beautiful"
+        ]
+      },
+      {
+        "notation": "IPA",
+        "value": "/ˈbjuː.t̬ə.fəl/",
+        "locale": "en-US",
+        "accent": "General American",
+        "source_ids": [
+          "src-cambridge-beautiful"
+        ]
+      }
+    ],
+    "word_forms": [
+      {
+        "form": "beautiful",
+        "form_type": "base",
+        "is_irregular": false
+      },
+      {
+        "form": "more beautiful",
+        "form_type": "comparative",
+        "is_irregular": false,
+        "notes": "Periphrastic comparative is standard."
+      },
+      {
+        "form": "most beautiful",
+        "form_type": "superlative",
+        "is_irregular": false,
+        "notes": "Periphrastic superlative is standard."
+      }
+    ],
+    "word_behavior_patterns": [
+      {
+        "pattern": "beautiful + noun",
+        "explanation": "Commonly modifies people, places, objects and views.",
+        "sense_id": "sen-beautiful-001"
+      },
+      {
+        "pattern": "beautiful + weather/music/story/experience",
+        "explanation": "Describes something very pleasant or enjoyable.",
+        "sense_id": "sen-beautiful-002"
+      },
+      {
+        "pattern": "It is beautiful of someone to + verb",
+        "explanation": "Evaluates an action as kind or thoughtful; especially common in US English.",
+        "sense_id": "sen-beautiful-003"
+      },
+      {
+        "pattern": "more/most beautiful",
+        "explanation": "Normally forms comparison with more and most.",
+        "sense_id": "sen-beautiful-001"
+      }
+    ]
+  },
   "supplementary": {
     "editorial_notes": [
-      "Initial core entry only; pronunciation, extended senses, collocations and research sources remain to be added."
+      "Beautiful is gradable; more beautiful and most beautiful are the usual comparative and superlative forms.",
+      "The pleasant sense applies to experiences, weather and music, not only visual appearance.",
+      "The kindness sense is labelled mainly US by Cambridge and should carry a regional usage note.",
+      "No corpus frequency ranking or etymological claim is made.",
+      "New examples are original Zabani sentences and are not copied from the dictionary."
     ]
   },
   "vocabulary_dossier": {
@@ -97,171 +279,332 @@
       {
         "group_id": "identity_spelling",
         "title": "Identity & Spelling",
-        "purpose": "Identity & Spelling",
+        "purpose": "Initial source-informed coverage recorded; further depth and review remain.",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "in_progress",
+            "explanation": "Source-informed draft coverage exists; independent review remains."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "meanings_senses",
         "title": "Meanings & Senses",
-        "purpose": "Meanings & Senses",
+        "purpose": "Initial source-informed coverage recorded; further depth and review remain.",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "in_progress",
+            "explanation": "Source-informed draft coverage exists; independent review remains."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "translations",
         "title": "Translations",
-        "purpose": "Translations",
+        "purpose": "Initial source-informed coverage recorded; further depth and review remain.",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "in_progress",
+            "explanation": "Source-informed draft coverage exists; independent review remains."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "pronunciation",
         "title": "Pronunciation",
-        "purpose": "Pronunciation",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "Initial source-informed coverage recorded; further depth and review remain.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "in_progress",
+            "explanation": "Source-informed draft coverage exists; independent review remains."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "word_forms_inflections",
         "title": "Word Forms & Inflections",
-        "purpose": "Word Forms & Inflections",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "Initial source-informed coverage recorded; further depth and review remain.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "in_progress",
+            "explanation": "Source-informed draft coverage exists; independent review remains."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "grammar_word_patterns",
         "title": "Grammar & Word Patterns",
-        "purpose": "Grammar & Word Patterns",
+        "purpose": "Initial source-informed coverage recorded; further depth and review remain.",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "in_progress",
+            "explanation": "Source-informed draft coverage exists; independent review remains."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "examples_sentence_structure",
         "title": "Examples & Sentence Structure",
-        "purpose": "Examples & Sentence Structure",
+        "purpose": "Initial source-informed coverage recorded; further depth and review remain.",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "in_progress",
+            "explanation": "Source-informed draft coverage exists; independent review remains."
+          }
+        ],
         "content_refs": [
           {
             "entity_type": "example",
-            "id": "ex-en-beautiful-a1-0001"
+            "id": "ex-en-beautiful-a1-0002"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-beautiful-a2-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-beautiful-a1-0003"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-beautiful-a2-0002"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-beautiful-b1-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-beautiful-b1-0002"
           }
         ]
       },
       {
         "group_id": "expressions_idioms",
         "title": "Expressions & Idioms",
-        "purpose": "Expressions & Idioms",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "Not yet researched; no completion claim is made.",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "not_researched",
+            "explanation": "No evidence-based decision recorded yet."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "phrasal_verbs",
         "title": "Phrasal Verbs",
-        "purpose": "Phrasal Verbs",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "Not yet researched; no completion claim is made.",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "not_researched",
+            "explanation": "No evidence-based decision recorded yet."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "collocations",
         "title": "Collocations",
-        "purpose": "Collocations",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "Not yet researched; no completion claim is made.",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "not_researched",
+            "explanation": "No evidence-based decision recorded yet."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "word_formation_compounds",
         "title": "Word Formation & Compounds",
-        "purpose": "Word Formation & Compounds",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "Not yet researched; no completion claim is made.",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "not_researched",
+            "explanation": "No evidence-based decision recorded yet."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "semantic_relations",
         "title": "Semantic Relations",
-        "purpose": "Semantic Relations",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "Not yet researched; no completion claim is made.",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "not_researched",
+            "explanation": "No evidence-based decision recorded yet."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "homophones_confusables",
         "title": "Homophones & Confusables",
-        "purpose": "Homophones & Confusables",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "Not yet researched; no completion claim is made.",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "not_researched",
+            "explanation": "No evidence-based decision recorded yet."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "usage_register",
         "title": "Usage & Register",
-        "purpose": "Usage & Register",
-        "status": "in_progress",
-        "subtopics": [],
+        "purpose": "Not yet researched; no completion claim is made.",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "not_researched",
+            "explanation": "No evidence-based decision recorded yet."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "regional_usage",
         "title": "Regional Usage",
-        "purpose": "Regional Usage",
-        "status": "not_researched",
-        "subtopics": [],
+        "purpose": "Initial source-informed coverage recorded; further depth and review remain.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "in_progress",
+            "explanation": "Source-informed draft coverage exists; independent review remains."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "domain_specific_usage",
         "title": "Domain-Specific Usage",
-        "purpose": "Domain-Specific Usage",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "Not yet researched; no completion claim is made.",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "not_researched",
+            "explanation": "No evidence-based decision recorded yet."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "etymology_history",
-        "title": "Etymology & History",
-        "purpose": "Etymology & History",
+        "title": "Etymology & Historical Usage",
+        "purpose": "Not yet researched; no completion claim is made.",
         "status": "not_researched",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "not_researched",
+            "explanation": "No evidence-based decision recorded yet."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "culture_sensitive_usage",
         "title": "Culture & Sensitive Usage",
-        "purpose": "Culture & Sensitive Usage",
+        "purpose": "Not yet researched; no completion claim is made.",
         "status": "not_researched",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "not_researched",
+            "explanation": "No evidence-based decision recorded yet."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "common_mistakes",
         "title": "Common Mistakes",
-        "purpose": "Common Mistakes",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "Not yet researched; no completion claim is made.",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "not_researched",
+            "explanation": "No evidence-based decision recorded yet."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "learning_support",
         "title": "Learning Support",
-        "purpose": "Learning Support",
-        "status": "in_progress",
-        "subtopics": [],
+        "purpose": "Not yet researched; no completion claim is made.",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Evidence and coverage review",
+            "status": "not_researched",
+            "explanation": "No evidence-based decision recorded yet."
+          }
+        ],
         "content_refs": []
       }
     ],
     "overall_notes": [
-      "20-group coverage tracker; sections not researched are not marked complete."
+      "Active research draft, not a completed learner dossier.",
+      "Unresearched sections remain explicitly not_researched; research and publication readiness are separate from schema validity."
     ]
   }
 }

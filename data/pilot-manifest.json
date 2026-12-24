@@ -7,7 +7,7 @@
   "created_at": "2026-12-23T00:00:00Z",
   "record_counts": {
     "vocabulary_entry": 100,
-    "example": 277,
+    "example": 289,
     "idiom": 2,
     "common_expression": 1,
     "phrasal_verb": 5,
@@ -2060,6 +2060,66 @@
       "entity_type": "example",
       "id": "ex-en-ask-b2-0001",
       "path": "examples/en/ex-en-ask-b2-0001.json"
+    },
+    {
+      "path": "examples/en/ex-en-always-a1-0002.json",
+      "id": "ex-en-always-a1-0002",
+      "entity_type": "example"
+    },
+    {
+      "path": "examples/en/ex-en-always-a1-0003.json",
+      "id": "ex-en-always-a1-0003",
+      "entity_type": "example"
+    },
+    {
+      "path": "examples/en/ex-en-always-a2-0001.json",
+      "id": "ex-en-always-a2-0001",
+      "entity_type": "example"
+    },
+    {
+      "path": "examples/en/ex-en-always-b1-0001.json",
+      "id": "ex-en-always-b1-0001",
+      "entity_type": "example"
+    },
+    {
+      "path": "examples/en/ex-en-always-b1-0002.json",
+      "id": "ex-en-always-b1-0002",
+      "entity_type": "example"
+    },
+    {
+      "path": "examples/en/ex-en-always-b2-0001.json",
+      "id": "ex-en-always-b2-0001",
+      "entity_type": "example"
+    },
+    {
+      "path": "examples/en/ex-en-beautiful-a1-0002.json",
+      "id": "ex-en-beautiful-a1-0002",
+      "entity_type": "example"
+    },
+    {
+      "path": "examples/en/ex-en-beautiful-a2-0001.json",
+      "id": "ex-en-beautiful-a2-0001",
+      "entity_type": "example"
+    },
+    {
+      "path": "examples/en/ex-en-beautiful-a1-0003.json",
+      "id": "ex-en-beautiful-a1-0003",
+      "entity_type": "example"
+    },
+    {
+      "path": "examples/en/ex-en-beautiful-a2-0002.json",
+      "id": "ex-en-beautiful-a2-0002",
+      "entity_type": "example"
+    },
+    {
+      "path": "examples/en/ex-en-beautiful-b1-0001.json",
+      "id": "ex-en-beautiful-b1-0001",
+      "entity_type": "example"
+    },
+    {
+      "path": "examples/en/ex-en-beautiful-b1-0002.json",
+      "id": "ex-en-beautiful-b1-0002",
+      "entity_type": "example"
     }
   ],
   "notes": [
