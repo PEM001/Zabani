@@ -1,0 +1,46 @@
+name: Prepare Persian translation review queue
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "tools/export_persian_translation_queue.py"
+      - "tests/test_export_persian_translation_queue.py"
+      - ".github/workflows/prepare-persian-translation-queue.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  export-translation-queue:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Download completed full-source review artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: wiktextract-en-review-batch
+          run-id: 51537929639
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: build/source-artifact
+      - name: Export sense-level Persian translation tasks
+        run: |
+          PACKAGE_FILE="$(find build/source-artifact -name enwiktionary-review-packages.jsonl -print -quit)"
+          test -n "$PACKAGE_FILE"
+          python tools/export_persian_translation_queue.py \
+            --input "$PACKAGE_FILE" \
+            --jsonl build/translation-queue/persian-translation-tasks.jsonl \
+            --tsv build/translation-queue/persian-translation-tasks.tsv \
+            --manifest build/translation-queue/manifest.json \
+            --tasks-per-batch 1000
+      - name: Upload Persian translation queue
+        uses: actions/upload-artifact@v4
+        with:
+          name: zabani-persian-translation-queue
+          path: build/translation-queue/
+          if-no-files-found: error
+          retention-days: 30
