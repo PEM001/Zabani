@@ -1,0 +1,87 @@
+{
+  "id": "gram-en-car-transport-0001",
+  "entity_type": "grammar_concept",
+  "schema_version": "1.0.0",
+  "content_version": 1,
+  "lifecycle_status": "draft",
+  "created_at": "2026-12-24T00:00:00Z",
+  "updated_at": "2026-12-24T00:00:00Z",
+  "language_context": {
+    "target_language": "en",
+    "supported_explanation_languages": [
+      "fa-IR"
+    ]
+  },
+  "provenance": {
+    "created_by": "Zabani editorial seed",
+    "sources": [],
+    "review": {
+      "review_status": "not_reviewed",
+      "notes": "Original instructional grammar record; pending linguistic and pedagogical review."
+    }
+  },
+  "coverage": {
+    "educational": {
+      "status": "in_progress"
+    },
+    "research": {
+      "status": "not_researched"
+    },
+    "publication_readiness": {
+      "status": "not_started"
+    }
+  },
+  "primary": {
+    "title": "Transport expressions: by car and in the car",
+    "topic": "prepositions_and_transport",
+    "rule": "Use by car to describe the means of transport, normally without an article. Use in the car to describe being inside a particular car.",
+    "formula": "travel by car; be/sit/wait in the car",
+    "explanations": [
+      {
+        "language": "fa-IR",
+        "text": "برای بیان وسیلهٔ رفت‌وآمد از by car بدون حرف تعریف استفاده می‌کنیم. برای گفتن اینکه کسی یا چیزی داخل یک خودروی مشخص است، از in the car استفاده می‌کنیم.",
+        "detail_level": "standard"
+      }
+    ],
+    "cefr": "A2",
+    "example_refs": [
+      {
+        "entity_type": "example",
+        "id": "ex-en-car-a2-0006"
+      },
+      {
+        "entity_type": "example",
+        "id": "ex-en-car-a2-0007"
+      }
+    ],
+    "vocabulary_refs": [
+      {
+        "entity_type": "vocabulary_entry",
+        "id": "voc-en-car-0001"
+      }
+    ],
+    "prerequisite_refs": [],
+    "source_ids": []
+  },
+  "details": {
+    "exceptions": [],
+    "common_errors": [
+      {
+        "entity_type": "common_mistake",
+        "id": "mist-en-car-0003"
+      },
+      {
+        "entity_type": "common_mistake",
+        "id": "mist-en-car-0004"
+      }
+    ],
+    "related_concepts": [],
+    "notes": [
+      "This rule is scoped to the ordinary road-vehicle noun sense of car."
+    ]
+  },
+  "supplementary": {
+    "historical_notes": [],
+    "regional_variations": []
+  }
+}
