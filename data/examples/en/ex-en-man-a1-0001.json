@@ -32,13 +32,13 @@
     }
   },
   "primary": {
-    "text": "I have a man.",
+    "text": "The man is waiting for the bus.",
     "target_language": "en",
     "translations": [
       {
         "language": "fa-IR",
-        "text": "من یک مرد دارم.",
-        "translation_style": "learner_friendly"
+        "text": "مرد منتظر اتوبوس است.",
+        "translation_style": "natural"
       }
     ],
     "cefr": "A1",
