@@ -3,13 +3,13 @@
   "scope": "Generated from canonical JSON content under data/; registry and statistics files excluded.",
   "vocabulary_entries": 100,
   "unique_vocabulary_keys": 100,
-  "senses": 111,
+  "senses": 115,
   "word_forms": 46,
   "content_entities_by_type": {
     "collocation": 12,
     "common_expression": 1,
     "common_mistake": 4,
-    "example": 171,
+    "example": 179,
     "grammar_concept": 3,
     "idiom": 2,
     "phrasal_verb": 5,
@@ -17,7 +17,7 @@
   },
   "examples_by_cefr": {
     "A1": 117,
-    "A2": 21,
+    "A2": 29,
     "B1": 12,
     "B2": 11,
     "C1": 5,
@@ -25,7 +25,7 @@
   },
   "by_language": {
     "en": {
-      "senses": 111,
+      "senses": 115,
       "vocabulary_entries": 100
     }
   },
