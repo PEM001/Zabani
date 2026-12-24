@@ -46,7 +46,8 @@
       "not_started": 100
     },
     "research": {
-      "not_researched": 100
+      "in_progress": 4,
+      "not_researched": 96
     }
   },
   "note": "Counts describe repository records; they do not imply research verification or publication readiness."
