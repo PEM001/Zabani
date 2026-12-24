@@ -30,6 +30,12 @@ on:
       - "requirements-dev.txt"
       - ".github/workflows/validate-content.yml"
   workflow_dispatch:
+    inputs:
+      run_full_english_import:
+        description: 'Download and process the full English Wiktionary raw extract'
+        required: true
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -100,3 +106,59 @@ jobs:
             build/staging/review-summary.json
           if-no-files-found: error
           retention-days: 14
+
+  wiktextract-en-bulk:
+    if: github.event_name == 'workflow_dispatch' && inputs.run_full_english_import
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Download full English-edition Wiktextract raw extract
+        run: |
+          mkdir -p build/staging
+          curl --fail --location --retry 5 --retry-delay 10 --continue-at - \
+            https://kaikki.org/dictionary/raw-wiktextract-data.jsonl.gz \
+            --output build/staging/enwiktionary-raw.jsonl.gz
+          gzip -t build/staging/enwiktionary-raw.jsonl.gz
+          sha256sum build/staging/enwiktionary-raw.jsonl.gz | tee build/staging/source.sha256
+      - name: Import all English lexical candidates with durable checkpoints
+        run: |
+          python tools/import_wiktextract.py \
+            --input build/staging/enwiktionary-raw.jsonl.gz \
+            --output build/staging/enwiktionary-candidates.jsonl \
+            --edition enwiktionary \
+            --checkpoint build/staging/import.checkpoint.json \
+            --checkpoint-every 50000
+      - name: Group source records into lexical review packages
+        run: |
+          python tools/prepare_wiktextract_review.py \
+            --input build/staging/enwiktionary-candidates.jsonl \
+            --output build/staging/enwiktionary-review-packages.jsonl \
+            --summary build/staging/review-summary.json
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          summary_path = Path("build/staging/review-summary.json")
+          summary = json.loads(summary_path.read_text(encoding="utf-8"))
+          summary["source_snapshot"] = "Kaikki.org English Wiktionary raw Wiktextract extract"
+          summary["source_url"] = "https://kaikki.org/dictionary/raw-wiktextract-data.jsonl.gz"
+          summary["source_sha256_file"] = "source.sha256"
+          summary["promotion_policy"] = "review_only; no canonical records created"
+          summary_path.write_text(json.dumps(summary, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+          PY
+      - name: Upload full English-edition review batch
+        uses: actions/upload-artifact@v4
+        with:
+          name: wiktextract-en-review-batch
+          path: |
+            build/staging/enwiktionary-review-packages.jsonl
+            build/staging/review-summary.json
+            build/staging/import.checkpoint.json
+            build/staging/source.sha256
+          if-no-files-found: error
+          retention-days: 30
