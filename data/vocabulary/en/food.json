@@ -2,7 +2,7 @@
   "id": "voc-en-food-0001",
   "entity_type": "vocabulary_entry",
   "schema_version": "1.0.0",
-  "content_version": 1,
+  "content_version": 2,
   "lifecycle_status": "draft",
   "created_at": "2026-12-24T00:00:00Z",
   "updated_at": "2026-12-24T00:00:00Z",
@@ -23,7 +23,7 @@
   "coverage": {
     "educational": {
       "status": "in_progress",
-      "notes": "Core learner sense, Persian translation and one linked example drafted; additional senses and learning sections remain to be developed."
+      "notes": "Expanded with learner definition, countability guidance, inflectional forms, US/UK IPA, usage pattern and four linked examples. Additional senses, levels and editorial review remain outstanding."
     },
     "research": {
       "status": "not_researched",
@@ -45,7 +45,7 @@
         "part_of_speech": [
           "noun"
         ],
-        "definition": "Things that people or animals eat.",
+        "definition": "Things that people or animals eat to stay alive and grow.",
         "translations": [
           {
             "language": "fa-IR",
@@ -63,12 +63,12 @@
           "A2"
         ],
         "example_policy": {
-          "target_count": 20,
-          "actual_count": 1,
+          "target_count": 12,
+          "actual_count": 4,
           "coverage_status": "in_progress",
           "distribution": {
-            "A1": 1,
-            "A2": 0,
+            "A1": 3,
+            "A2": 1,
             "B1": 0,
             "B2": 0,
             "C1": 0,
@@ -79,15 +79,400 @@
           {
             "entity_type": "example",
             "id": "ex-en-food-a1-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-food-a1-0002"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-food-a1-0003"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-food-a2-0002"
           }
         ]
       }
     ]
   },
-  "details": {},
+  "details": {
+    "word_forms": [
+      {
+        "form": "food",
+        "form_type": "base",
+        "is_irregular": false
+      },
+      {
+        "form": "food's",
+        "form_type": "possessive",
+        "is_irregular": false
+      }
+    ],
+    "pronunciations": [
+      {
+        "notation": "IPA",
+        "value": "/fuːd/",
+        "locale": "en-US",
+        "accent": "General American"
+      },
+      {
+        "notation": "IPA",
+        "value": "/fuːd/",
+        "locale": "en-GB",
+        "accent": "Standard British English"
+      }
+    ],
+    "word_behavior_patterns": [
+      {
+        "pattern": "some food / a piece of food",
+        "explanation": "Food is usually uncountable when referring to what people eat in general; use a piece or type when counting items or kinds.",
+        "sense_id": "sen-food-001",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-food-a1-0002"
+          }
+        ]
+      }
+    ]
+  },
   "supplementary": {
     "editorial_notes": [
-      "Initial high-utility vocabulary batch. Translation is sense-specific. No corpus rank is claimed."
+      "Initial high-utility vocabulary batch. Translation is sense-specific. No corpus rank is claimed.",
+      "Collocation candidate: food and drink; contextual and frequency verification remains pending.",
+      "Collocation candidate: fresh food; contextual and frequency verification remains pending.",
+      "Collocation candidate: healthy food; contextual and frequency verification remains pending.",
+      "Collocation candidate: fast food; contextual and frequency verification remains pending.",
+      "Collocation candidate: food waste; contextual and frequency verification remains pending.",
+      "Collocation candidate: prepare food; contextual and frequency verification remains pending.",
+      "No corpus-frequency, etymology or regional claims are asserted without sources."
+    ]
+  },
+  "vocabulary_dossier": {
+    "dossier_version": "1.0.0",
+    "groups": [
+      {
+        "group_id": "identity_spelling",
+        "title": "Identity & Spelling",
+        "purpose": "Headword identity and spelling",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "core_learner_content",
+            "title": "Core learner content",
+            "status": "in_progress",
+            "explanation": "Core draft content recorded; independent verification remains."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "meanings_senses",
+        "title": "Meanings & Senses",
+        "purpose": "Core sense; further senses pending",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "core_learner_content",
+            "title": "Core learner content",
+            "status": "in_progress",
+            "explanation": "Core draft content recorded; independent verification remains."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "translations",
+        "title": "Translations",
+        "purpose": "Persian translation",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "core_learner_content",
+            "title": "Core learner content",
+            "status": "in_progress",
+            "explanation": "Core draft content recorded; independent verification remains."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "pronunciation",
+        "title": "Pronunciation",
+        "purpose": "Verified IPA and audio",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "core_learner_content",
+            "title": "Core learner content",
+            "status": "in_progress",
+            "explanation": "Core draft content recorded; independent verification remains."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "word_forms_inflections",
+        "title": "Word Forms & Inflections",
+        "purpose": "Inflectional forms",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "core_learner_content",
+            "title": "Core learner content",
+            "status": "in_progress",
+            "explanation": "Core draft content recorded; independent verification remains."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "grammar_word_patterns",
+        "title": "Grammar & Word Patterns",
+        "purpose": "Part of speech and basic grammar",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "core_learner_content",
+            "title": "Core learner content",
+            "status": "in_progress",
+            "explanation": "Core draft content recorded; independent verification remains."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "examples_sentence_structure",
+        "title": "Examples & Sentence Structure",
+        "purpose": "One translated linked example",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "linked_examples",
+            "title": "Sense-linked translated examples",
+            "status": "in_progress",
+            "explanation": "Four examples drafted; further levels and review remain."
+          }
+        ],
+        "content_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-food-a1-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-food-a1-0002"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-food-a1-0003"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-food-a2-0002"
+          }
+        ]
+      },
+      {
+        "group_id": "expressions_idioms",
+        "title": "Expressions & Idioms",
+        "purpose": "Idioms and fixed expressions",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Coverage review",
+            "status": "not_researched",
+            "explanation": "Not independently researched."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "phrasal_verbs",
+        "title": "Phrasal Verbs",
+        "purpose": "Related phrasal verbs",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Coverage review",
+            "status": "not_researched",
+            "explanation": "Not independently researched."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "collocations",
+        "title": "Collocations",
+        "purpose": "Common combinations",
+        "status": "pending_review",
+        "subtopics": [
+          {
+            "subtopic_id": "collocation_candidates",
+            "title": "Collocation candidates",
+            "status": "pending_review",
+            "explanation": "Candidate phrases recorded without frequency claims."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "word_formation_compounds",
+        "title": "Word Formation & Compounds",
+        "purpose": "Derivation and compounds",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Coverage review",
+            "status": "not_researched",
+            "explanation": "Not independently researched."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "semantic_relations",
+        "title": "Semantic Relations",
+        "purpose": "Synonyms and semantic relations",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Coverage review",
+            "status": "not_researched",
+            "explanation": "Not independently researched."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "homophones_confusables",
+        "title": "Homophones & Confusables",
+        "purpose": "Confusable words",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Coverage review",
+            "status": "not_researched",
+            "explanation": "Not independently researched."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "usage_register",
+        "title": "Usage & Register",
+        "purpose": "Basic neutral register",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Coverage review",
+            "status": "not_researched",
+            "explanation": "Not independently researched."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "regional_usage",
+        "title": "Regional Usage",
+        "purpose": "Regional variation",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Coverage review",
+            "status": "not_researched",
+            "explanation": "Not independently researched."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "domain_specific_usage",
+        "title": "Domain-Specific Usage",
+        "purpose": "Specialist use",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Coverage review",
+            "status": "not_researched",
+            "explanation": "Not independently researched."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "etymology_history",
+        "title": "Etymology & History",
+        "purpose": "Verified origin and history",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Coverage review",
+            "status": "not_researched",
+            "explanation": "Not independently researched."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "culture_sensitive_usage",
+        "title": "Culture & Sensitive Usage",
+        "purpose": "Cultural context",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Coverage review",
+            "status": "not_researched",
+            "explanation": "Not independently researched."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "common_mistakes",
+        "title": "Common Mistakes",
+        "purpose": "Learner errors",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Coverage review",
+            "status": "not_researched",
+            "explanation": "Not independently researched."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "learning_support",
+        "title": "Learning Support",
+        "purpose": "Learning support",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "coverage_review",
+            "title": "Coverage review",
+            "status": "not_researched",
+            "explanation": "Not independently researched."
+          }
+        ],
+        "content_refs": []
+      }
+    ],
+    "overall_notes": [
+      "Expanded learner draft; not complete or publication-ready.",
+      "Research and editorial review remain outstanding for unverified sections."
     ]
   }
 }
