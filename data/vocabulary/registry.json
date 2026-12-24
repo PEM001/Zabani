@@ -695,11 +695,11 @@
       "production_status": "draft",
       "priority_tier": "unassigned",
       "content_path": "data/vocabulary/en/give.json",
-      "sense_count": 1,
-      "word_form_count": 0,
+      "sense_count": 3,
+      "word_form_count": 5,
       "coverage_status": {
         "educational": "in_progress",
-        "research": "not_researched",
+        "research": "in_progress",
         "publication_readiness": "not_started"
       }
     },
@@ -915,11 +915,11 @@
       "production_status": "draft",
       "priority_tier": "unassigned",
       "content_path": "data/vocabulary/en/know.json",
-      "sense_count": 1,
-      "word_form_count": 0,
+      "sense_count": 4,
+      "word_form_count": 5,
       "coverage_status": {
         "educational": "in_progress",
-        "research": "not_researched",
+        "research": "in_progress",
         "publication_readiness": "not_started"
       }
     },
@@ -1035,11 +1035,11 @@
       "production_status": "draft",
       "priority_tier": "unassigned",
       "content_path": "data/vocabulary/en/make.json",
-      "sense_count": 1,
-      "word_form_count": 0,
+      "sense_count": 4,
+      "word_form_count": 5,
       "coverage_status": {
         "educational": "in_progress",
-        "research": "not_researched",
+        "research": "in_progress",
         "publication_readiness": "not_started"
       }
     },
@@ -1695,11 +1695,11 @@
       "production_status": "draft",
       "priority_tier": "unassigned",
       "content_path": "data/vocabulary/en/think.json",
-      "sense_count": 1,
-      "word_form_count": 0,
+      "sense_count": 4,
+      "word_form_count": 5,
       "coverage_status": {
         "educational": "in_progress",
-        "research": "not_researched",
+        "research": "in_progress",
         "publication_readiness": "not_started"
       }
     },
