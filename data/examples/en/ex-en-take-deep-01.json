@@ -1,0 +1,88 @@
+{
+  "id": "ex-en-take-deep-01",
+  "entity_type": "example",
+  "schema_version": "1.0.0",
+  "content_version": 1,
+  "lifecycle_status": "draft",
+  "created_at": "2026-12-24T14:00:00Z",
+  "updated_at": "2026-12-24T14:00:00Z",
+  "language_context": {
+    "target_language": "en",
+    "supported_explanation_languages": [
+      "fa-IR"
+    ]
+  },
+  "provenance": {
+    "created_by": "Zabani editorial",
+    "sources": [
+      {
+        "source_id": "src-cambridge-take-2026",
+        "source_type": "dictionary",
+        "title": "Cambridge Grammar: take",
+        "author_or_publisher": "Cambridge University Press",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/take",
+        "accessed_at": "2026-12-24T12:30:00Z"
+      },
+      {
+        "source_id": "src-cambridge-bring-take-2026",
+        "source_type": "dictionary",
+        "title": "Cambridge Grammar: bring, take and fetch",
+        "author_or_publisher": "Cambridge University Press",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/bring-take-and-fetch",
+        "accessed_at": "2026-12-24T12:30:00Z"
+      },
+      {
+        "source_id": "src-oxford-take-2026",
+        "source_type": "dictionary",
+        "title": "Oxford Advanced Learner's Dictionary: take",
+        "author_or_publisher": "Oxford University Press",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/take_1",
+        "accessed_at": "2026-12-24T12:30:00Z"
+      }
+    ],
+    "review": {
+      "review_status": "not_reviewed",
+      "notes": "Original Zabani example informed by the cited dictionary and grammar references; independent language review remains pending."
+    }
+  },
+  "coverage": {
+    "educational": {
+      "status": "in_progress"
+    },
+    "research": {
+      "status": "in_progress"
+    },
+    "publication_readiness": {
+      "status": "not_started"
+    }
+  },
+  "primary": {
+    "text": "Please take an umbrella because it may rain.",
+    "target_language": "en",
+    "translations": [
+      {
+        "language": "fa-IR",
+        "text": "لطفاً یک چتر بردار، چون ممکن است باران ببارد.",
+        "translation_style": "natural"
+      }
+    ],
+    "cefr": "A1",
+    "difficulty": "easy",
+    "register": [
+      "neutral"
+    ],
+    "sense_refs": [
+      {
+        "entry_id": "voc-en-take-0001",
+        "sense_id": "sen-take-001"
+      }
+    ],
+    "source_ids": [
+      "src-cambridge-take-2026",
+      "src-cambridge-bring-take-2026",
+      "src-oxford-take-2026"
+    ]
+  },
+  "details": {},
+  "supplementary": {}
+}
