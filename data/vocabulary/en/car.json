@@ -2,7 +2,7 @@
   "id": "voc-en-car-0001",
   "entity_type": "vocabulary_entry",
   "schema_version": "1.0.0",
-  "content_version": 3,
+  "content_version": 4,
   "lifecycle_status": "draft",
   "created_at": "2026-12-23T00:00:00Z",
   "updated_at": "2026-12-24T00:00:00Z",
@@ -94,16 +94,36 @@
           {
             "entity_type": "example",
             "id": "ex-en-car-a2-0010"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-car-b1-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-car-b1-0002"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-car-b1-0003"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-car-b1-0004"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-car-b1-0005"
           }
         ],
         "example_policy": {
           "target_count": 30,
-          "actual_count": 10,
+          "actual_count": 15,
           "coverage_status": "in_progress",
           "distribution": {
             "A1": 5,
             "A2": 5,
-            "B1": 0,
+            "B1": 5,
             "B2": 0,
             "C1": 0,
             "C2": 0
@@ -446,7 +466,7 @@
         "title": "Examples & Sentence Structure",
         "purpose": "Build sense-linked, level-graded examples with translation, token links and sentence analysis.",
         "status": "in_progress",
-        "explanation": "The road-vehicle sense now has ten linked original examples: five A1 and five A2. The target remains 30, with five per CEFR level A1–C2. Railway and elevator senses still need separate examples.",
+        "explanation": "The road-vehicle sense now has fifteen linked original examples: five each at A1, A2 and B1. The target remains 30, with five per CEFR level A1–C2. Railway and elevator senses still need separate examples.",
         "subtopics": [
           {
             "subtopic_id": "sense_001_examples_a1_c2",
@@ -514,6 +534,26 @@
           {
             "entity_type": "example",
             "id": "ex-en-car-a2-0010"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-car-b1-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-car-b1-0002"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-car-b1-0003"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-car-b1-0004"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-car-b1-0005"
           }
         ],
         "source_ids": [],
@@ -525,11 +565,11 @@
         "actual_metrics": {
           "main_sense_A1": 5,
           "main_sense_A2": 5,
-          "main_sense_B1": 0,
+          "main_sense_B1": 5,
           "main_sense_B2": 0,
           "main_sense_C1": 0,
           "main_sense_C2": 0,
-          "main_sense_example_actual": 10
+          "main_sense_example_actual": 15
         },
         "editorial_notes": [
           "This section is a structured editorial dossier. Empty content_refs mean no independent content record has been authored yet; do not treat the explanatory overview as a completed section."
