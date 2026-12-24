@@ -137,3 +137,12 @@ The resulting review-only package, candidate JSONL, checkpoint and source checks
 The 200,000-row bounded run was also completed successfully in [run 51537144457](https://github.com/PEM001/Zabani/actions/runs/51537144457), yielding 197,269 grouped lexical identities. It served as a capacity and throughput check before the full snapshot run.
 
 After the successful full import, the workflow's bulk job was returned to manual-only execution so ordinary pushes do not repeatedly download and process the full source dump. The first-200k validation job is pinned to its original commit and will not rerun on later pushes.
+
+
+### Persian translation queue export
+
+The full-source grouped review artifact can be converted into a sense-level Persian translation queue with `tools/export_persian_translation_queue.py`. The exporter produces JSONL for downstream processing, TSV for human translation/review, and a manifest. Tasks retain their source glosses, tags, categories, same-sense examples, source pages, source edition and license-review requirement. Every translation field remains null and every task is marked `needs_translation`; no machine translation or canonical promotion occurs.
+
+Tasks are divided into numbered batches of 1,000. Ordering uses the existing editorial evidence-coverage heuristic plus per-sense context availability; this is explicitly not a corpus-frequency estimate or CEFR ranking. The dedicated workflow downloads the immutable full-source review artifact from run 51537929639 and publishes `zabani-persian-translation-queue`.
+
+Completed export (2026-12-24): 1,262,291 grouped packages produced 1,495,025 sense-specific translation tasks across 1,496 batches. The manifest reports zero filled translations and zero canonical records. Artifact: [queue export run 51541619297](https://github.com/PEM001/Zabani/actions/runs/51541619297), [download queue artifact](https://github.com/PEM001/Zabani/actions/runs/51541619297/artifacts/17750365094), retained until 2027-01-23. The queue is a work allocation and review artifact, not a publishable bilingual dictionary.
