@@ -32,13 +32,13 @@
     }
   },
   "primary": {
-    "text": "I bring every day.",
+    "text": "Please bring your notebook tomorrow.",
     "target_language": "en",
     "translations": [
       {
         "language": "fa-IR",
-        "text": "من هر روز آوردن.",
-        "translation_style": "learner_friendly"
+        "text": "لطفاً فردا دفترت را بیاور.",
+        "translation_style": "natural"
       }
     ],
     "cefr": "A1",
