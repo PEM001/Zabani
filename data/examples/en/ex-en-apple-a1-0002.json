@@ -32,12 +32,12 @@
     }
   },
   "primary": {
-    "text": "I eat an apple every morning.",
+    "text": "I packed an apple for my lunch.",
     "target_language": "en",
     "translations": [
       {
         "language": "fa-IR",
-        "text": "من هر روز صبح یک سیب می‌خورم.",
+        "text": "من برای ناهارم یک سیب بسته‌بندی کردم.",
         "translation_style": "natural"
       }
     ],
