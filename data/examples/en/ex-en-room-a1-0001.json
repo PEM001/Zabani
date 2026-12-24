@@ -13,11 +13,11 @@
     ]
   },
   "provenance": {
-    "created_by": "Zabani editorial seed",
+    "created_by": "Zabani editorial team",
     "sources": [],
     "review": {
       "review_status": "not_reviewed",
-      "notes": "Template-based initial example; requires editorial review for naturalness."
+      "notes": "Original Zabani example informed by Cambridge lexical research; translation and CEFR assignment require independent review."
     }
   },
   "coverage": {
@@ -32,13 +32,13 @@
     }
   },
   "primary": {
-    "text": "I have a room.",
+    "text": "There is a small room next to the kitchen.",
     "target_language": "en",
     "translations": [
       {
         "language": "fa-IR",
-        "text": "من یک اتاق دارم.",
-        "translation_style": "learner_friendly"
+        "text": "یک اتاق کوچک کنار آشپزخانه وجود دارد.",
+        "translation_style": "natural"
       }
     ],
     "cefr": "A1",
@@ -53,6 +53,14 @@
       }
     ]
   },
-  "details": {},
+  "details": {
+    "teaching_notes": [
+      {
+        "language": "fa-IR",
+        "text": "این جمله یکی از کاربردهای مستقل room را در بافت طبیعی نشان می‌دهد.",
+        "note_type": "vocabulary"
+      }
+    ]
+  },
   "supplementary": {}
 }

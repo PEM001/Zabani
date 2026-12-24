@@ -2,7 +2,7 @@
   "id": "voc-en-room-0001",
   "entity_type": "vocabulary_entry",
   "schema_version": "1.0.0",
-  "content_version": 1,
+  "content_version": 2,
   "lifecycle_status": "draft",
   "created_at": "2026-12-24T00:00:00Z",
   "updated_at": "2026-12-24T00:00:00Z",
@@ -13,25 +13,44 @@
     ]
   },
   "provenance": {
-    "created_by": "Zabani editorial seed",
-    "sources": [],
+    "created_by": "Zabani editorial team",
+    "sources": [
+      {
+        "source_id": "cambridge-room-dictionary",
+        "source_type": "dictionary",
+        "title": "ROOM | English meaning - Cambridge Dictionary",
+        "author_or_publisher": "Cambridge University Press & Assessment",
+        "url": "https://dictionary.cambridge.org/dictionary/english/room",
+        "accessed_at": "2026-12-24T00:00:00Z",
+        "notes": "Consulted for the countable place sense, uncountable space/opportunity sense, and intransitive verb meaning share a rented room."
+      },
+      {
+        "source_id": "cambridge-room-learner",
+        "source_type": "dictionary",
+        "title": "ROOM | meaning - Cambridge Learner's Dictionary",
+        "author_or_publisher": "Cambridge University Press & Assessment",
+        "url": "https://dictionary.cambridge.org/dictionary/learner-english/room",
+        "accessed_at": "2026-12-24T00:00:00Z",
+        "notes": "Consulted for A1 room/place, B1 room/space and room with somebody patterns."
+      }
+    ],
     "review": {
       "review_status": "not_reviewed",
-      "notes": "Draft seed; linguistic and reference verification required."
+      "notes": "Cambridge Dictionary and Learner's Dictionary consulted; Persian glosses, sense boundaries and original examples require independent review."
     }
   },
   "coverage": {
     "educational": {
       "status": "in_progress",
-      "notes": "Core sense, Persian gloss, part of speech and linked example supplied; full dossier content remains incomplete."
+      "notes": "Three senses across noun and verb, countability, IPA, forms, patterns and six translated examples drafted; broader learner support remains."
     },
     "research": {
-      "status": "not_researched",
-      "notes": "No dictionary/corpus evidence; frequency and etymology not asserted."
+      "status": "in_progress",
+      "notes": "Cambridge sources consulted; corpus frequency, etymology, regional terminology and full idiom inventory remain."
     },
     "publication_readiness": {
       "status": "not_started",
-      "notes": "Not reviewed or approved."
+      "notes": "Draft only; editorial review and additional content remain."
     }
   },
   "primary": {
@@ -45,19 +64,17 @@
         "part_of_speech": [
           "noun"
         ],
-        "definition": "A common noun referring to اتاق.",
+        "definition": "A part of the inside of a building that is separated from other parts by walls, a floor, and a ceiling.",
         "translations": [
           {
             "language": "fa-IR",
-            "text": "اتاق"
+            "text": "اتاق؛ فضا یا بخش جداشده درون ساختمان"
           }
         ],
+        "countability": "countable",
         "register": [
           "neutral"
         ],
-        "countability": "countable",
-        "transitivity": "not_applicable",
-        "comparability": "not_applicable",
         "educational_priority": "essential",
         "cefr_relevance": [
           "A1",
@@ -65,10 +82,10 @@
         ],
         "example_policy": {
           "target_count": 20,
-          "actual_count": 1,
+          "actual_count": 2,
           "coverage_status": "in_progress",
           "distribution": {
-            "A1": 1,
+            "A1": 2,
             "A2": 0,
             "B1": 0,
             "B2": 0,
@@ -80,15 +97,240 @@
           {
             "entity_type": "example",
             "id": "ex-en-room-a1-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-room-a1-0002"
+          }
+        ],
+        "notes": [
+          "Use a/an with singular countable room: a room, the room, two rooms.",
+          "Common compounds include bedroom, bathroom, classroom, dining room and living room."
+        ]
+      },
+      {
+        "sense_id": "sen-room-002",
+        "display_order": 2,
+        "part_of_speech": [
+          "noun"
+        ],
+        "definition": "An amount of space available or needed for someone or something; also an opportunity or freedom to do something.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "جا؛ فضا؛ گنجایش؛ فرصت؛ مجال"
+          }
+        ],
+        "countability": "uncountable",
+        "register": [
+          "neutral"
+        ],
+        "educational_priority": "high",
+        "cefr_relevance": [
+          "B1",
+          "B2"
+        ],
+        "example_policy": {
+          "target_count": 12,
+          "actual_count": 3,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 0,
+            "A2": 1,
+            "B1": 1,
+            "B2": 1,
+            "C1": 0,
+            "C2": 0
+          }
+        },
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-room-a2-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-room-b1-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-room-b2-0001"
+          }
+        ],
+        "notes": [
+          "In this sense room is uncountable: say some room or enough room, not a room when meaning available space.",
+          "Common patterns include make room for, give someone room, room to move and room for improvement."
+        ]
+      },
+      {
+        "sense_id": "sen-room-003",
+        "display_order": 3,
+        "part_of_speech": [
+          "verb"
+        ],
+        "definition": "To rent a room from someone or share a rented room with another person.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "هم‌اتاقی بودن؛ اتاقی را اجاره کردن یا با کسی در اتاقی زندگی کردن"
+          }
+        ],
+        "countability": "not_applicable",
+        "transitivity": "intransitive",
+        "register": [
+          "neutral"
+        ],
+        "educational_priority": "medium",
+        "cefr_relevance": [
+          "B2"
+        ],
+        "example_policy": {
+          "target_count": 5,
+          "actual_count": 1,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 0,
+            "A2": 0,
+            "B1": 0,
+            "B2": 1,
+            "C1": 0,
+            "C2": 0
+          }
+        },
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-room-b2-0002"
+          }
+        ],
+        "notes": [
+          "Often followed by with + person; the verb is intransitive in this pattern."
+        ]
+      }
+    ]
+  },
+  "details": {
+    "word_forms": [
+      {
+        "form": "room",
+        "form_type": "singular",
+        "is_irregular": false
+      },
+      {
+        "form": "rooms",
+        "form_type": "plural",
+        "is_irregular": false
+      },
+      {
+        "form": "room's",
+        "form_type": "possessive",
+        "is_irregular": false
+      },
+      {
+        "form": "rooms'",
+        "form_type": "other",
+        "is_irregular": false,
+        "notes": "Plural possessive spelling."
+      },
+      {
+        "form": "rooms",
+        "form_type": "third_person_singular",
+        "is_irregular": false,
+        "notes": "Verb form."
+      },
+      {
+        "form": "roomed",
+        "form_type": "past",
+        "is_irregular": false
+      },
+      {
+        "form": "roomed",
+        "form_type": "past_participle",
+        "is_irregular": false
+      },
+      {
+        "form": "rooming",
+        "form_type": "present_participle",
+        "is_irregular": false
+      }
+    ],
+    "pronunciations": [
+      {
+        "notation": "IPA",
+        "value": "/ruːm/",
+        "locale": "en-GB",
+        "accent": "Standard British English"
+      },
+      {
+        "notation": "IPA",
+        "value": "/ruːm/",
+        "locale": "en-US",
+        "accent": "General American; /rʊm/ is also recorded in some US dictionaries"
+      }
+    ],
+    "word_behavior_patterns": [
+      {
+        "pattern": "a/the + room; plural rooms",
+        "explanation": "Use count-noun articles and plural forms for a physical room.",
+        "sense_id": "sen-room-001",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-room-a1-0001"
+          }
+        ]
+      },
+      {
+        "pattern": "make room for + noun",
+        "explanation": "Room is uncountable when it means available space.",
+        "sense_id": "sen-room-002",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-room-a2-0001"
+          }
+        ]
+      },
+      {
+        "pattern": "room for improvement/doubt",
+        "explanation": "Room can mean opportunity or possibility.",
+        "sense_id": "sen-room-002",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-room-b1-0001"
+          }
+        ]
+      },
+      {
+        "pattern": "room to + infinitive",
+        "explanation": "Use room to do something to describe available space or opportunity.",
+        "sense_id": "sen-room-002",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-room-b2-0001"
+          }
+        ]
+      },
+      {
+        "pattern": "room with + person",
+        "explanation": "The verb room is intransitive and is commonly followed by with + person.",
+        "sense_id": "sen-room-003",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-room-b2-0002"
           }
         ]
       }
     ]
   },
-  "details": {},
   "supplementary": {
     "editorial_notes": [
-      "Initial core entry only; add verified pronunciations, extended senses, collocations, usage notes and research sources before publication."
+      "Room is countable when it means a physical part of a building, but uncountable when it means available space or opportunity.",
+      "The verb room is intransitive in the pattern room with somebody.",
+      "No corpus frequency or etymology claim is made."
     ]
   },
   "vocabulary_dossier": {
@@ -97,172 +339,332 @@
       {
         "group_id": "identity_spelling",
         "title": "Identity & Spelling",
-        "purpose": "Headword identity and spelling",
+        "purpose": "Headword and spelling verified against Cambridge.",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Headword and spelling verified against Cambridge."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "meanings_senses",
         "title": "Meanings & Senses",
-        "purpose": "Core sense; further senses pending",
+        "purpose": "Three senses distinguished: physical room, available space/opportunity, and sharing rented accommodation.",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Three senses distinguished: physical room, available space/opportunity, and sharing rented accommodation."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "translations",
         "title": "Translations",
-        "purpose": "Persian translation",
+        "purpose": "Persian glosses supplied per sense; context-specific equivalents require review.",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Persian glosses supplied per sense; context-specific equivalents require review."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "pronunciation",
         "title": "Pronunciation",
-        "purpose": "Verified IPA and audio",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "UK/US IPA recorded; variant /rʊm/ noted by Cambridge for US; audio review remains.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "UK/US IPA recorded; variant /rʊm/ noted by Cambridge for US; audio review remains."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "word_forms_inflections",
         "title": "Word Forms & Inflections",
-        "purpose": "Inflectional forms",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "Regular noun plural and verb forms rooms/roomed/rooming recorded.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Regular noun plural and verb forms rooms/roomed/rooming recorded."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "grammar_word_patterns",
         "title": "Grammar & Word Patterns",
-        "purpose": "Part of speech and basic grammar",
+        "purpose": "Countable room vs uncountable room and intransitive room with pattern documented.",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Countable room vs uncountable room and intransitive room with pattern documented."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "examples_sentence_structure",
         "title": "Examples & Sentence Structure",
-        "purpose": "One translated linked example",
+        "purpose": "Six original translated examples linked to all three senses.",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Six original translated examples linked to all three senses."
+          }
+        ],
         "content_refs": [
           {
             "entity_type": "example",
             "id": "ex-en-room-a1-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-room-a1-0002"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-room-a2-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-room-b1-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-room-b2-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-room-b2-0002"
           }
         ]
       },
       {
         "group_id": "expressions_idioms",
         "title": "Expressions & Idioms",
-        "purpose": "Idioms and fixed expressions",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "Room for improvement, make room and no room for doubt identified; separate expression coverage remains.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Room for improvement, make room and no room for doubt identified; separate expression coverage remains."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "phrasal_verbs",
         "title": "Phrasal Verbs",
-        "purpose": "Related phrasal verbs",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "No core phrasal verbs identified for this headword; not forced.",
+        "status": "not_applicable",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "not_applicable",
+            "explanation": "No core phrasal verbs identified for this headword; not forced."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "collocations",
         "title": "Collocations",
-        "purpose": "Common combinations",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "hotel room, living room, make room, room for improvement and room to move identified.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "hotel room, living room, make room, room for improvement and room to move identified."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "word_formation_compounds",
         "title": "Word Formation & Compounds",
-        "purpose": "Derivation and compounds",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "Bedroom, bathroom, classroom and living room compounds identified; derivational review remains.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Bedroom, bathroom, classroom and living room compounds identified; derivational review remains."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "semantic_relations",
         "title": "Semantic Relations",
-        "purpose": "Synonyms and semantic relations",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "Space, place, area, capacity and opportunity overlap but differ by sense.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Space, place, area, capacity and opportunity overlap but differ by sense."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "homophones_confusables",
         "title": "Homophones & Confusables",
-        "purpose": "Confusable words",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "No major homophone identified; room/space distinction needs learner guidance.",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "not_researched",
+            "explanation": "No major homophone identified; room/space distinction needs learner guidance."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "usage_register",
         "title": "Usage & Register",
-        "purpose": "Basic neutral register",
+        "purpose": "Neutral core uses and figurative opportunity sense recorded.",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Neutral core uses and figurative opportunity sense recorded."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "regional_usage",
         "title": "Regional Usage",
-        "purpose": "Regional variation",
-        "status": "not_researched",
-        "subtopics": [],
+        "purpose": "US /rum/ and /rʊm/ variants noted; further regional review remains.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "US /rum/ and /rʊm/ variants noted; further regional review remains."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "domain_specific_usage",
         "title": "Domain-Specific Usage",
-        "purpose": "Specialist use",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "Property, accommodation and business usage identified; specialist coverage remains.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Property, accommodation and business usage identified; specialist coverage remains."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "etymology_history",
         "title": "Etymology & History",
-        "purpose": "Verified origin and history",
+        "purpose": "Not researched; no historical claim added.",
         "status": "not_researched",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "not_researched",
+            "explanation": "Not researched; no historical claim added."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "culture_sensitive_usage",
         "title": "Culture & Sensitive Usage",
-        "purpose": "Cultural context",
+        "purpose": "Accommodation and shared-living contexts require cultural review.",
         "status": "not_researched",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "not_researched",
+            "explanation": "Accommodation and shared-living contexts require cultural review."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "common_mistakes",
         "title": "Common Mistakes",
-        "purpose": "Learner errors",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "Countable physical room vs uncountable available room distinguished.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Countable physical room vs uncountable available room distinguished."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "learning_support",
         "title": "Learning Support",
-        "purpose": "Learning support",
+        "purpose": "Countability notes, patterns and translations drafted; exercises/audio remain.",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Countability notes, patterns and translations drafted; exercises/audio remain."
+          }
+        ],
         "content_refs": []
       }
     ],
     "overall_notes": [
-      "20-group coverage tracker initialized; not all groups are populated.",
-      "Research and publication status remain open; no missing information is fabricated."
+      "Source-informed draft; not complete or approved for publication.",
+      "Cambridge Dictionary consulted; corpus frequency, etymology, broader idiom inventory and independent editorial review remain outstanding."
     ]
   }
 }
