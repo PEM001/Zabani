@@ -2,7 +2,7 @@
   "id": "voc-en-call-0001",
   "entity_type": "vocabulary_entry",
   "schema_version": "1.0.0",
-  "content_version": 1,
+  "content_version": 2,
   "lifecycle_status": "draft",
   "created_at": "2026-12-24T00:00:00Z",
   "updated_at": "2026-12-24T00:00:00Z",
@@ -13,25 +13,44 @@
     ]
   },
   "provenance": {
-    "created_by": "Zabani editorial seed",
-    "sources": [],
+    "created_by": "Zabani editorial team",
+    "sources": [
+      {
+        "source_id": "cambridge-call-dictionary",
+        "source_type": "dictionary",
+        "title": "CALL | English meaning - Cambridge Dictionary",
+        "author_or_publisher": "Cambridge University Press & Assessment",
+        "url": "https://dictionary.cambridge.org/dictionary/english/call",
+        "accessed_at": "2026-12-24T00:00:00Z",
+        "notes": "Consulted for telephone, naming, shouting, asking someone to come and noun telephone-call senses."
+      },
+      {
+        "source_id": "cambridge-call-learner",
+        "source_type": "dictionary",
+        "title": "CALL | meaning - Cambridge Learner's Dictionary",
+        "author_or_publisher": "Cambridge University Press & Assessment",
+        "url": "https://dictionary.cambridge.org/dictionary/learner-english/call",
+        "accessed_at": "2026-12-24T00:00:00Z",
+        "notes": "Consulted for CEFR levels, visit sense and common phrasal verbs."
+      }
+    ],
     "review": {
       "review_status": "not_reviewed",
-      "notes": "Draft seed; linguistic and reference verification required."
+      "notes": "Cambridge Dictionary sources consulted. Persian glosses, sense boundaries and original examples require independent review."
     }
   },
   "coverage": {
     "educational": {
       "status": "in_progress",
-      "notes": "Core sense, Persian gloss, part of speech and linked example supplied; full dossier content remains incomplete."
+      "notes": "Five senses across verb and noun, IPA, regular forms, grammar patterns and six translated examples drafted; full phraseology and learner support remain."
     },
     "research": {
-      "status": "not_researched",
-      "notes": "No dictionary/corpus evidence; frequency and etymology not asserted."
+      "status": "in_progress",
+      "notes": "Cambridge sources consulted; corpus frequency, etymology and full phrasal-verb inventory remain."
     },
     "publication_readiness": {
       "status": "not_started",
-      "notes": "Not reviewed or approved."
+      "notes": "Draft only; not approved for publication."
     }
   },
   "primary": {
@@ -40,36 +59,223 @@
     "entry_kind": "lexeme",
     "senses": [
       {
-        "sense_id": "sen-call-001",
+        "sense_id": "sen-call-verb-001",
         "display_order": 1,
         "part_of_speech": [
           "verb"
         ],
-        "definition": "A verb expressing the action of تماس گرفتن.",
+        "definition": "To use a telephone to speak to someone.",
         "translations": [
           {
             "language": "fa-IR",
-            "text": "تماس گرفتن"
+            "text": "تلفن کردن؛ تماس گرفتن"
           }
         ],
         "register": [
           "neutral"
         ],
         "countability": "not_applicable",
-        "transitivity": "unknown",
+        "transitivity": "both",
         "comparability": "not_applicable",
         "educational_priority": "essential",
         "cefr_relevance": [
-          "A1",
           "A2"
         ],
         "example_policy": {
           "target_count": 20,
+          "actual_count": 2,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 0,
+            "A2": 1,
+            "B1": 0,
+            "B2": 1,
+            "C1": 0,
+            "C2": 0
+          }
+        },
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-call-a2-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-call-b2-0002"
+          }
+        ],
+        "notes": [
+          "Call can be used without an object (I'll call later) or with an object (call someone)."
+        ]
+      },
+      {
+        "sense_id": "sen-call-verb-002",
+        "display_order": 2,
+        "part_of_speech": [
+          "verb"
+        ],
+        "definition": "To give someone or something a name, or to refer to someone or something by a particular name.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "نامیدن؛ اسم گذاشتن؛ صدا کردن"
+          }
+        ],
+        "register": [
+          "neutral"
+        ],
+        "countability": "not_applicable",
+        "transitivity": "transitive",
+        "comparability": "not_applicable",
+        "educational_priority": "high",
+        "cefr_relevance": [
+          "B1"
+        ],
+        "example_policy": {
+          "target_count": 8,
           "actual_count": 1,
           "coverage_status": "in_progress",
           "distribution": {
-            "A1": 1,
+            "A1": 0,
             "A2": 0,
+            "B1": 1,
+            "B2": 0,
+            "C1": 0,
+            "C2": 0
+          }
+        },
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-call-b1-0001"
+          }
+        ],
+        "notes": [
+          "Common pattern: call + object + noun/adjective, e.g. call someone a friend or call something useful."
+        ]
+      },
+      {
+        "sense_id": "sen-call-verb-003",
+        "display_order": 3,
+        "part_of_speech": [
+          "verb"
+        ],
+        "definition": "To say something loudly to attract someone's attention, or to make a characteristic sound as an animal.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "صدا زدن؛ با صدای بلند گفتن؛ آواز یا بانگِ حیوان"
+          }
+        ],
+        "register": [
+          "neutral"
+        ],
+        "countability": "not_applicable",
+        "transitivity": "both",
+        "comparability": "not_applicable",
+        "educational_priority": "high",
+        "cefr_relevance": [
+          "B1"
+        ],
+        "example_policy": {
+          "target_count": 8,
+          "actual_count": 1,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 0,
+            "A2": 0,
+            "B1": 1,
+            "B2": 0,
+            "C1": 0,
+            "C2": 0
+          }
+        },
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-call-b1-0002"
+          }
+        ],
+        "notes": [
+          "Can be followed by a name, person, or quoted words; animal calls are a related use."
+        ]
+      },
+      {
+        "sense_id": "sen-call-verb-004",
+        "display_order": 4,
+        "part_of_speech": [
+          "verb"
+        ],
+        "definition": "To ask or order someone to come to a place or to attend an event.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "فراخواندن؛ احضار کردن؛ دعوت یا دستور به آمدن دادن"
+          }
+        ],
+        "register": [
+          "neutral"
+        ],
+        "countability": "not_applicable",
+        "transitivity": "transitive",
+        "comparability": "not_applicable",
+        "educational_priority": "medium",
+        "cefr_relevance": [
+          "B2"
+        ],
+        "example_policy": {
+          "target_count": 6,
+          "actual_count": 1,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 0,
+            "A2": 0,
+            "B1": 0,
+            "B2": 1,
+            "C1": 0,
+            "C2": 0
+          }
+        },
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-call-b2-0001"
+          }
+        ],
+        "notes": [
+          "Common patterns include call someone in, call someone to a meeting and call an ambulance."
+        ]
+      },
+      {
+        "sense_id": "sen-call-noun-001",
+        "display_order": 5,
+        "part_of_speech": [
+          "noun"
+        ],
+        "definition": "An occasion when someone uses a telephone to speak to another person.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "تماس تلفنی؛ مکالمهٔ تلفنی"
+          }
+        ],
+        "register": [
+          "neutral"
+        ],
+        "countability": "countable",
+        "transitivity": "not_applicable",
+        "comparability": "not_applicable",
+        "educational_priority": "essential",
+        "cefr_relevance": [
+          "A2"
+        ],
+        "example_policy": {
+          "target_count": 12,
+          "actual_count": 1,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 0,
+            "A2": 1,
             "B1": 0,
             "B2": 0,
             "C1": 0,
@@ -79,16 +285,120 @@
         "example_refs": [
           {
             "entity_type": "example",
-            "id": "ex-en-call-a1-0001"
+            "id": "ex-en-call-a2-0002"
+          }
+        ],
+        "notes": [
+          "Common phrases include make a call, get a call, give someone a call and return a call."
+        ]
+      }
+    ]
+  },
+  "details": {
+    "word_forms": [
+      {
+        "form": "call",
+        "form_type": "base",
+        "is_irregular": false
+      },
+      {
+        "form": "calls",
+        "form_type": "third_person_singular",
+        "is_irregular": false
+      },
+      {
+        "form": "called",
+        "form_type": "past",
+        "is_irregular": false
+      },
+      {
+        "form": "called",
+        "form_type": "past_participle",
+        "is_irregular": false
+      },
+      {
+        "form": "calling",
+        "form_type": "present_participle",
+        "is_irregular": false
+      }
+    ],
+    "pronunciations": [
+      {
+        "notation": "IPA",
+        "value": "/kɔːl/",
+        "locale": "en-GB",
+        "accent": "Standard British English"
+      },
+      {
+        "notation": "IPA",
+        "value": "/kɑːl/",
+        "locale": "en-US",
+        "accent": "General American"
+      }
+    ],
+    "word_behavior_patterns": [
+      {
+        "pattern": "call + person / call someone",
+        "explanation": "Telephone use with or without a direct object.",
+        "sense_id": "sen-call-verb-001",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-call-a2-0001"
+          }
+        ]
+      },
+      {
+        "pattern": "call + object + noun/adjective",
+        "explanation": "Give someone or something a name or description.",
+        "sense_id": "sen-call-verb-002",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-call-b1-0001"
+          }
+        ]
+      },
+      {
+        "pattern": "call someone's name / call out",
+        "explanation": "Use a loud voice to attract attention.",
+        "sense_id": "sen-call-verb-003",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-call-b1-0002"
+          }
+        ]
+      },
+      {
+        "pattern": "call someone into/to + place/event",
+        "explanation": "Ask or order someone to come or attend.",
+        "sense_id": "sen-call-verb-004",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-call-b2-0001"
+          }
+        ]
+      },
+      {
+        "pattern": "make/get/give/return a call",
+        "explanation": "Common noun collocations for telephone calls.",
+        "sense_id": "sen-call-noun-001",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-call-a2-0002"
           }
         ]
       }
     ]
   },
-  "details": {},
   "supplementary": {
     "editorial_notes": [
-      "Initial core entry only; pronunciation, extended senses, collocations and research sources remain to be added."
+      "Call has several distinct verb senses; distinguish telephone, naming, shouting and summoning uses.",
+      "The noun a call can mean a telephone call, a short visit, a decision or an animal sound; this draft covers the high-priority telephone sense only.",
+      "No frequency rank or etymological claim is made."
     ]
   },
   "vocabulary_dossier": {
@@ -97,171 +407,332 @@
       {
         "group_id": "identity_spelling",
         "title": "Identity & Spelling",
-        "purpose": "Identity & Spelling",
+        "purpose": "Headword and spelling verified against Cambridge.",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Headword and spelling verified against Cambridge."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "meanings_senses",
         "title": "Meanings & Senses",
-        "purpose": "Meanings & Senses",
+        "purpose": "Four verb senses and one high-priority noun telephone sense distinguished.",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Four verb senses and one high-priority noun telephone sense distinguished."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "translations",
         "title": "Translations",
-        "purpose": "Translations",
+        "purpose": "Persian glosses supplied per sense; contextual review remains.",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Persian glosses supplied per sense; contextual review remains."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "pronunciation",
         "title": "Pronunciation",
-        "purpose": "Pronunciation",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "UK /kɔːl/ and US /kɑːl/ IPA recorded.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "UK /kɔːl/ and US /kɑːl/ IPA recorded."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "word_forms_inflections",
         "title": "Word Forms & Inflections",
-        "purpose": "Word Forms & Inflections",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "Regular calls/called/calling forms recorded.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Regular calls/called/calling forms recorded."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "grammar_word_patterns",
         "title": "Grammar & Word Patterns",
-        "purpose": "Grammar & Word Patterns",
+        "purpose": "Telephone, naming, shouting, summoning and telephone-call patterns documented.",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Telephone, naming, shouting, summoning and telephone-call patterns documented."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "examples_sentence_structure",
         "title": "Examples & Sentence Structure",
-        "purpose": "Examples & Sentence Structure",
+        "purpose": "Six original translated examples linked to all five senses.",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Six original translated examples linked to all five senses."
+          }
+        ],
         "content_refs": [
           {
             "entity_type": "example",
-            "id": "ex-en-call-a1-0001"
+            "id": "ex-en-call-a2-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-call-a2-0002"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-call-b1-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-call-b1-0002"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-call-b2-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-call-b2-0002"
           }
         ]
       },
       {
         "group_id": "expressions_idioms",
         "title": "Expressions & Idioms",
-        "purpose": "Expressions & Idioms",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "Call it a day, a close call and good call identified; dedicated coverage remains.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Call it a day, a close call and good call identified; dedicated coverage remains."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "phrasal_verbs",
         "title": "Phrasal Verbs",
-        "purpose": "Phrasal Verbs",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "Call back, call for, call in, call off, call on, call out and call up identified; separate entities remain.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Call back, call for, call in, call off, call on, call out and call up identified; separate entities remain."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "collocations",
         "title": "Collocations",
-        "purpose": "Collocations",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "make a call, give someone a call, call someone by name and call for help identified.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "make a call, give someone a call, call someone by name and call for help identified."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "word_formation_compounds",
         "title": "Word Formation & Compounds",
-        "purpose": "Word Formation & Compounds",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "Caller and call-in derivatives identified; full word family remains.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Caller and call-in derivatives identified; full word family remains."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "semantic_relations",
         "title": "Semantic Relations",
-        "purpose": "Semantic Relations",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "Phone, name, shout, summon, visit and decision meanings contrasted.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Phone, name, shout, summon, visit and decision meanings contrasted."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "homophones_confusables",
         "title": "Homophones & Confusables",
-        "purpose": "Homophones & Confusables",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "No high-priority homophone identified; call/call out distinction requires review.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "No high-priority homophone identified; call/call out distinction requires review."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "usage_register",
         "title": "Usage & Register",
-        "purpose": "Usage & Register",
+        "purpose": "Neutral core uses; idiomatic and informal noun uses need register labels.",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Neutral core uses; idiomatic and informal noun uses need register labels."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "regional_usage",
         "title": "Regional Usage",
-        "purpose": "Regional Usage",
-        "status": "not_researched",
-        "subtopics": [],
+        "purpose": "UK/US vowel differences recorded; broader regional patterns remain.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "UK/US vowel differences recorded; broader regional patterns remain."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "domain_specific_usage",
         "title": "Domain-Specific Usage",
-        "purpose": "Domain-Specific Usage",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "Telephone, emergency response, meetings and animal communication identified.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Telephone, emergency response, meetings and animal communication identified."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "etymology_history",
         "title": "Etymology & History",
-        "purpose": "Etymology & History",
+        "purpose": "Not researched; no historical claim added.",
         "status": "not_researched",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "not_researched",
+            "explanation": "Not researched; no historical claim added."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "culture_sensitive_usage",
         "title": "Culture & Sensitive Usage",
-        "purpose": "Culture & Sensitive Usage",
-        "status": "not_researched",
-        "subtopics": [],
+        "purpose": "No specific sensitive-use claim asserted; review remains.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "No specific sensitive-use claim asserted; review remains."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "common_mistakes",
         "title": "Common Mistakes",
-        "purpose": "Common Mistakes",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "Call vs phone, call someone vs call to someone, and call/called forms flagged.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Call vs phone, call someone vs call to someone, and call/called forms flagged."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "learning_support",
         "title": "Learning Support",
-        "purpose": "Learning Support",
+        "purpose": "Persian senses, patterns and translations drafted; exercises/audio remain.",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Persian senses, patterns and translations drafted; exercises/audio remain."
+          }
+        ],
         "content_refs": []
       }
     ],
     "overall_notes": [
-      "20-group coverage tracker; sections not researched are not marked complete."
+      "Source-informed draft; not complete or approved for publication.",
+      "Cambridge Dictionary consulted; full noun polysemy, phrasal-verb entities, corpus frequency, etymology and independent editorial review remain outstanding."
     ]
   }
 }
