@@ -180,18 +180,23 @@
         ],
         "example_policy": {
           "target_count": 3,
-          "actual_count": 0,
+          "actual_count": 1,
           "coverage_status": "in_progress",
           "distribution": {
             "A1": 0,
             "A2": 0,
-            "B1": 0,
+            "B1": 1,
             "B2": 0,
             "C1": 0,
             "C2": 0
           }
         },
-        "example_refs": [],
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-man-b1-0002"
+          }
+        ],
         "notes": [
           "A specialist game-related sense; the particular piece is often named more specifically (king, pawn, etc.)."
         ]
@@ -458,6 +463,10 @@
           {
             "entity_type": "example",
             "id": "ex-en-man-b1-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-man-b1-0002"
           }
         ]
       },

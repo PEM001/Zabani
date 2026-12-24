@@ -139,18 +139,23 @@
         ],
         "example_policy": {
           "target_count": 3,
-          "actual_count": 0,
+          "actual_count": 1,
           "coverage_status": "in_progress",
           "distribution": {
             "A1": 0,
             "A2": 0,
             "B1": 0,
-            "B2": 0,
+            "B2": 1,
             "C1": 0,
             "C2": 0
           }
         },
-        "example_refs": [],
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-woman-b2-0001"
+          }
+        ],
         "notes": [
           "This use can sound possessive or disrespectful depending on context; use partner or wife when more precise and appropriate."
         ]
@@ -399,6 +404,10 @@
           {
             "entity_type": "example",
             "id": "ex-en-woman-a2-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-woman-b2-0001"
           }
         ]
       },
