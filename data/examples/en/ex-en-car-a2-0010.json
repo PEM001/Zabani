@@ -1,0 +1,137 @@
+{
+  "id": "ex-en-car-a2-0010",
+  "entity_type": "example",
+  "schema_version": "1.0.0",
+  "content_version": 1,
+  "lifecycle_status": "draft",
+  "created_at": "2026-12-24T00:00:00Z",
+  "updated_at": "2026-12-24T00:00:00Z",
+  "language_context": {
+    "target_language": "en",
+    "supported_explanation_languages": [
+      "fa-IR"
+    ]
+  },
+  "provenance": {
+    "created_by": "Zabani editorial seed",
+    "sources": [],
+    "review": {
+      "review_status": "not_reviewed",
+      "notes": "Original editorial example; pending linguistic and pedagogical review."
+    }
+  },
+  "coverage": {
+    "educational": {
+      "status": "in_progress"
+    },
+    "research": {
+      "status": "not_researched"
+    },
+    "publication_readiness": {
+      "status": "not_started"
+    }
+  },
+  "primary": {
+    "text": "They parked the car near the station.",
+    "target_language": "en",
+    "translations": [
+      {
+        "language": "fa-IR",
+        "text": "آن‌ها ماشین را نزدیک ایستگاه پارک کردند.",
+        "translation_style": "natural"
+      }
+    ],
+    "cefr": "A2",
+    "difficulty": "moderate",
+    "sense_refs": [
+      {
+        "entry_id": "voc-en-car-0001",
+        "sense_id": "sen-car-noun-001"
+      }
+    ]
+  },
+  "details": {
+    "tokens": [
+      {
+        "token_id": "tok-ex-en-car-a2-0010-1",
+        "surface": "They",
+        "normalized": "they",
+        "sequence": 0,
+        "start_offset": 0,
+        "end_offset": 4,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-a2-0010-2",
+        "surface": "parked",
+        "normalized": "parked",
+        "sequence": 1,
+        "start_offset": 5,
+        "end_offset": 11,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-a2-0010-3",
+        "surface": "the",
+        "normalized": "the",
+        "sequence": 2,
+        "start_offset": 12,
+        "end_offset": 15,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-a2-0010-4",
+        "surface": "car",
+        "normalized": "car",
+        "sequence": 3,
+        "start_offset": 16,
+        "end_offset": 19,
+        "token_kind": "word",
+        "vocabulary_ref": {
+          "entity_type": "vocabulary_entry",
+          "id": "voc-en-car-0001"
+        },
+        "sense_ref": {
+          "entry_id": "voc-en-car-0001",
+          "sense_id": "sen-car-noun-001"
+        }
+      },
+      {
+        "token_id": "tok-ex-en-car-a2-0010-5",
+        "surface": "near",
+        "normalized": "near",
+        "sequence": 4,
+        "start_offset": 20,
+        "end_offset": 24,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-a2-0010-6",
+        "surface": "the",
+        "normalized": "the",
+        "sequence": 5,
+        "start_offset": 25,
+        "end_offset": 28,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-a2-0010-7",
+        "surface": "station",
+        "normalized": "station",
+        "sequence": 6,
+        "start_offset": 29,
+        "end_offset": 36,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-a2-0010-8",
+        "surface": ".",
+        "sequence": 7,
+        "start_offset": 36,
+        "end_offset": 37,
+        "token_kind": "punctuation"
+      }
+    ]
+  },
+  "supplementary": {}
+}
