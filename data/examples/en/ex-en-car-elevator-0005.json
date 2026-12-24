@@ -1,0 +1,155 @@
+{
+  "id": "ex-en-car-elevator-0005",
+  "entity_type": "example",
+  "schema_version": "1.0.0",
+  "content_version": 1,
+  "lifecycle_status": "draft",
+  "created_at": "2026-12-24T00:00:00Z",
+  "updated_at": "2026-12-24T00:00:00Z",
+  "language_context": {
+    "target_language": "en",
+    "supported_explanation_languages": [
+      "fa-IR"
+    ]
+  },
+  "provenance": {
+    "created_by": "Zabani editorial seed",
+    "sources": [],
+    "review": {
+      "review_status": "not_reviewed",
+      "notes": "Original editorial example; pending linguistic, domain and pedagogical review."
+    }
+  },
+  "coverage": {
+    "educational": {
+      "status": "in_progress"
+    },
+    "research": {
+      "status": "not_researched"
+    },
+    "publication_readiness": {
+      "status": "not_started"
+    }
+  },
+  "primary": {
+    "text": "An emergency phone is installed inside the elevator car.",
+    "target_language": "en",
+    "translations": [
+      {
+        "language": "fa-IR",
+        "text": "یک تلفن اضطراری داخل کابین آسانسور نصب شده است.",
+        "translation_style": "natural"
+      }
+    ],
+    "cefr": "B2",
+    "difficulty": "challenging",
+    "sense_refs": [
+      {
+        "entry_id": "voc-en-car-0001",
+        "sense_id": "sen-car-noun-003"
+      }
+    ]
+  },
+  "details": {
+    "tokens": [
+      {
+        "token_id": "tok-ex-en-car-elevator-0005-1",
+        "surface": "An",
+        "normalized": "an",
+        "sequence": 0,
+        "start_offset": 0,
+        "end_offset": 2,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-elevator-0005-2",
+        "surface": "emergency",
+        "normalized": "emergency",
+        "sequence": 1,
+        "start_offset": 3,
+        "end_offset": 12,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-elevator-0005-3",
+        "surface": "phone",
+        "normalized": "phone",
+        "sequence": 2,
+        "start_offset": 13,
+        "end_offset": 18,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-elevator-0005-4",
+        "surface": "is",
+        "normalized": "is",
+        "sequence": 3,
+        "start_offset": 19,
+        "end_offset": 21,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-elevator-0005-5",
+        "surface": "installed",
+        "normalized": "installed",
+        "sequence": 4,
+        "start_offset": 22,
+        "end_offset": 31,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-elevator-0005-6",
+        "surface": "inside",
+        "normalized": "inside",
+        "sequence": 5,
+        "start_offset": 32,
+        "end_offset": 38,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-elevator-0005-7",
+        "surface": "the",
+        "normalized": "the",
+        "sequence": 6,
+        "start_offset": 39,
+        "end_offset": 42,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-elevator-0005-8",
+        "surface": "elevator",
+        "normalized": "elevator",
+        "sequence": 7,
+        "start_offset": 43,
+        "end_offset": 51,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-elevator-0005-9",
+        "surface": "car",
+        "normalized": "car",
+        "sequence": 8,
+        "start_offset": 52,
+        "end_offset": 55,
+        "token_kind": "word",
+        "vocabulary_ref": {
+          "entity_type": "vocabulary_entry",
+          "id": "voc-en-car-0001"
+        },
+        "sense_ref": {
+          "entry_id": "voc-en-car-0001",
+          "sense_id": "sen-car-noun-003"
+        }
+      },
+      {
+        "token_id": "tok-ex-en-car-elevator-0005-10",
+        "surface": ".",
+        "sequence": 9,
+        "start_offset": 55,
+        "end_offset": 56,
+        "token_kind": "punctuation"
+      }
+    ]
+  },
+  "supplementary": {}
+}
