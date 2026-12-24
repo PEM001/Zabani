@@ -11,6 +11,8 @@ import argparse
 import hashlib
 import json
 import re
+import sqlite3
+import tempfile
 import unicodedata
 from collections import defaultdict
 from pathlib import Path
