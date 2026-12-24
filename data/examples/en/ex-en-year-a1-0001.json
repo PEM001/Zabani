@@ -32,13 +32,13 @@
     }
   },
   "primary": {
-    "text": "I have a year.",
+    "text": "She studies English every year.",
     "target_language": "en",
     "translations": [
       {
         "language": "fa-IR",
-        "text": "من یک سال دارم.",
-        "translation_style": "learner_friendly"
+        "text": "او هر سال انگلیسی می‌خواند.",
+        "translation_style": "natural"
       }
     ],
     "cefr": "A1",
