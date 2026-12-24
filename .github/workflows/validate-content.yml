@@ -13,6 +13,7 @@ on:
       - "tools/ingest_vocabulary.py"
       - "tools/import_wiktextract.py"
       - "tools/prepare_wiktextract_review.py"
+      - "tools/audit_wiktextract_sample.py"
       - "tests/**"
       - "tools/audit_vocabulary_completeness.py"
       - "requirements-dev.txt"
@@ -51,3 +52,49 @@ jobs:
         run: python tools/build_vocabulary_index.py --check
       - name: Validate schemas and content
         run: python tools/validate_content.py
+
+  wiktextract-live-smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Download small live Wiktextract source sample
+        run: |
+          mkdir -p build/staging
+          curl --fail --location --retry 3 --retry-delay 2 \
+            https://kaikki.org/dictionary/downloads/simple/simple-extract.jsonl.gz \
+            --output build/staging/simple-extract.jsonl.gz
+          gzip -t build/staging/simple-extract.jsonl.gz
+      - name: Import 1000 source-backed candidate records
+        run: |
+          python tools/import_wiktextract.py \
+            --input build/staging/simple-extract.jsonl.gz \
+            --output build/staging/candidates.jsonl \
+            --limit 1000 \
+            --edition simplewiktionary
+      - name: Group candidates and prepare Persian translation queue
+        run: |
+          python tools/prepare_wiktextract_review.py \
+            --input build/staging/candidates.jsonl \
+            --output build/staging/review-packages.jsonl \
+            --summary build/staging/review-summary.json
+      - name: Audit live sample output
+        run: |
+          python tools/audit_wiktextract_sample.py \
+            --candidates build/staging/candidates.jsonl \
+            --packages build/staging/review-packages.jsonl \
+            --summary build/staging/review-summary.json \
+            --report build/staging/live-source-report.json
+      - name: Upload live source smoke-test report
+        uses: actions/upload-artifact@v4
+        with:
+          name: wiktextract-live-source-smoke-report
+          path: |
+            build/staging/live-source-report.json
+            build/staging/review-summary.json
+          if-no-files-found: error
+          retention-days: 14
