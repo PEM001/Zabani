@@ -1,0 +1,200 @@
+{
+  "id": "ex-en-car-c1-0005",
+  "entity_type": "example",
+  "schema_version": "1.0.0",
+  "content_version": 1,
+  "lifecycle_status": "draft",
+  "created_at": "2026-12-24T00:00:00Z",
+  "updated_at": "2026-12-24T00:00:00Z",
+  "language_context": {
+    "target_language": "en",
+    "supported_explanation_languages": [
+      "fa-IR"
+    ]
+  },
+  "provenance": {
+    "created_by": "Zabani editorial seed",
+    "sources": [],
+    "review": {
+      "review_status": "not_reviewed",
+      "notes": "Original editorial example; pending linguistic and pedagogical review."
+    }
+  },
+  "coverage": {
+    "educational": {
+      "status": "in_progress"
+    },
+    "research": {
+      "status": "not_researched"
+    },
+    "publication_readiness": {
+      "status": "not_started"
+    }
+  },
+  "primary": {
+    "text": "A car may be marketed as sustainable while its full environmental costs remain obscured.",
+    "target_language": "en",
+    "translations": [
+      {
+        "language": "fa-IR",
+        "text": "ممکن است خودرویی به‌عنوان محصولی پایدار بازاریابی شود، درحالی‌که هزینه‌های زیست‌محیطی کامل آن پنهان بماند.",
+        "translation_style": "natural"
+      }
+    ],
+    "cefr": "C1",
+    "difficulty": "advanced",
+    "sense_refs": [
+      {
+        "entry_id": "voc-en-car-0001",
+        "sense_id": "sen-car-noun-001"
+      }
+    ]
+  },
+  "details": {
+    "tokens": [
+      {
+        "token_id": "tok-ex-en-car-c1-0005-1",
+        "surface": "A",
+        "normalized": "a",
+        "sequence": 0,
+        "start_offset": 0,
+        "end_offset": 1,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-c1-0005-2",
+        "surface": "car",
+        "normalized": "car",
+        "sequence": 1,
+        "start_offset": 2,
+        "end_offset": 5,
+        "token_kind": "word",
+        "vocabulary_ref": {
+          "entity_type": "vocabulary_entry",
+          "id": "voc-en-car-0001"
+        },
+        "sense_ref": {
+          "entry_id": "voc-en-car-0001",
+          "sense_id": "sen-car-noun-001"
+        }
+      },
+      {
+        "token_id": "tok-ex-en-car-c1-0005-3",
+        "surface": "may",
+        "normalized": "may",
+        "sequence": 2,
+        "start_offset": 6,
+        "end_offset": 9,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-c1-0005-4",
+        "surface": "be",
+        "normalized": "be",
+        "sequence": 3,
+        "start_offset": 10,
+        "end_offset": 12,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-c1-0005-5",
+        "surface": "marketed",
+        "normalized": "marketed",
+        "sequence": 4,
+        "start_offset": 13,
+        "end_offset": 21,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-c1-0005-6",
+        "surface": "as",
+        "normalized": "as",
+        "sequence": 5,
+        "start_offset": 22,
+        "end_offset": 24,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-c1-0005-7",
+        "surface": "sustainable",
+        "normalized": "sustainable",
+        "sequence": 6,
+        "start_offset": 25,
+        "end_offset": 36,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-c1-0005-8",
+        "surface": "while",
+        "normalized": "while",
+        "sequence": 7,
+        "start_offset": 37,
+        "end_offset": 42,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-c1-0005-9",
+        "surface": "its",
+        "normalized": "its",
+        "sequence": 8,
+        "start_offset": 43,
+        "end_offset": 46,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-c1-0005-10",
+        "surface": "full",
+        "normalized": "full",
+        "sequence": 9,
+        "start_offset": 47,
+        "end_offset": 51,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-c1-0005-11",
+        "surface": "environmental",
+        "normalized": "environmental",
+        "sequence": 10,
+        "start_offset": 52,
+        "end_offset": 65,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-c1-0005-12",
+        "surface": "costs",
+        "normalized": "costs",
+        "sequence": 11,
+        "start_offset": 66,
+        "end_offset": 71,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-c1-0005-13",
+        "surface": "remain",
+        "normalized": "remain",
+        "sequence": 12,
+        "start_offset": 72,
+        "end_offset": 78,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-c1-0005-14",
+        "surface": "obscured",
+        "normalized": "obscured",
+        "sequence": 13,
+        "start_offset": 79,
+        "end_offset": 87,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-c1-0005-15",
+        "surface": ".",
+        "sequence": 14,
+        "start_offset": 87,
+        "end_offset": 88,
+        "token_kind": "punctuation"
+      }
+    ]
+  },
+  "supplementary": {}
+}
