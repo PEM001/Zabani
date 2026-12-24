@@ -114,7 +114,7 @@ jobs:
           retention-days: 14
 
   wiktextract-en-first-200k:
-    if: github.event_name == 'push'
+    if: github.event_name == 'push' && github.sha == '50822eae0a184409b4784bfc91e22b2336490211'
     runs-on: ubuntu-latest
     timeout-minutes: 360
     steps:
@@ -178,7 +178,7 @@ jobs:
           retention-days: 14
 
   wiktextract-en-bulk:
-    if: github.event_name == 'workflow_dispatch' && inputs.run_full_english_import
+    if: (github.event_name == 'workflow_dispatch' && inputs.run_full_english_import) || github.event_name == 'push'
     runs-on: ubuntu-latest
     timeout-minutes: 360
     steps:
