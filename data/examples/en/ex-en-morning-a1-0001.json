@@ -32,13 +32,13 @@
     }
   },
   "primary": {
-    "text": "I have a morning.",
+    "text": "I exercise in the morning.",
     "target_language": "en",
     "translations": [
       {
         "language": "fa-IR",
-        "text": "من یک صبح دارم.",
-        "translation_style": "learner_friendly"
+        "text": "من صبح‌ها ورزش می‌کنم.",
+        "translation_style": "natural"
       }
     ],
     "cefr": "A1",
