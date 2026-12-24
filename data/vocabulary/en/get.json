@@ -2,10 +2,10 @@
   "id": "voc-en-get-0001",
   "entity_type": "vocabulary_entry",
   "schema_version": "1.0.0",
-  "content_version": 2,
+  "content_version": 3,
   "lifecycle_status": "draft",
   "created_at": "2026-12-24T00:00:00Z",
-  "updated_at": "2026-12-24T12:15:00Z",
+  "updated_at": "2026-12-24T14:00:00Z",
   "language_context": {
     "target_language": "en",
     "supported_explanation_languages": [
@@ -42,17 +42,17 @@
     ],
     "review": {
       "review_status": "not_reviewed",
-      "notes": "Cambridge dictionary and grammar references consulted; independent review and corpus verification remain outstanding."
+      "notes": "Cambridge dictionary and grammar references consulted. New original sense-linked examples and expanded usage patterns added; independent editorial review and corpus verification remain outstanding."
     }
   },
   "coverage": {
     "educational": {
       "status": "in_progress",
-      "notes": "Core senses, translations, inflections, IPA, patterns and original sense-linked examples expanded; phrasal verbs, collocations, errors, exercises and review remain."
+      "notes": "Core senses, translations, inflections, IPA, grammar patterns and expanded original sense-linked examples are present. Full phrasal-verb and expression inventories, systematic collocations, common-error explanations, exercises and independent review remain outstanding."
     },
     "research": {
       "status": "in_progress",
-      "notes": "Cambridge references attached; corpus frequency and etymology not established."
+      "notes": "Dictionary and grammar references are attached. Corpus frequency, comprehensive regional usage and etymology are not claimed as researched."
     },
     "publication_readiness": {
       "status": "not_started",
@@ -89,11 +89,11 @@
         ],
         "example_policy": {
           "target_count": 20,
-          "actual_count": 3,
+          "actual_count": 4,
           "coverage_status": "in_progress",
           "distribution": {
             "A1": 2,
-            "A2": 1,
+            "A2": 2,
             "B1": 0,
             "B2": 0,
             "C1": 0,
@@ -112,6 +112,10 @@
           {
             "entity_type": "example",
             "id": "ex-en-get-expanded-02"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-get-deep-02"
           }
         ],
         "source_ids": [
@@ -146,10 +150,10 @@
         ],
         "example_policy": {
           "target_count": 10,
-          "actual_count": 2,
+          "actual_count": 3,
           "coverage_status": "in_progress",
           "distribution": {
-            "A1": 1,
+            "A1": 2,
             "A2": 1,
             "B1": 0,
             "B2": 0,
@@ -165,6 +169,10 @@
           {
             "entity_type": "example",
             "id": "ex-en-get-expanded-04"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-get-deep-01"
           }
         ],
         "source_ids": [
@@ -199,12 +207,12 @@
         ],
         "example_policy": {
           "target_count": 10,
-          "actual_count": 2,
+          "actual_count": 4,
           "coverage_status": "in_progress",
           "distribution": {
             "A1": 0,
-            "A2": 1,
-            "B1": 1,
+            "A2": 2,
+            "B1": 2,
             "B2": 0,
             "C1": 0,
             "C2": 0
@@ -218,6 +226,14 @@
           {
             "entity_type": "example",
             "id": "ex-en-get-expanded-06"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-get-deep-03"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-get-deep-04"
           }
         ],
         "source_ids": [
@@ -252,11 +268,11 @@
         ],
         "example_policy": {
           "target_count": 10,
-          "actual_count": 2,
+          "actual_count": 4,
           "coverage_status": "in_progress",
           "distribution": {
-            "A1": 1,
-            "A2": 1,
+            "A1": 2,
+            "A2": 2,
             "B1": 0,
             "B2": 0,
             "C1": 0,
@@ -271,6 +287,14 @@
           {
             "entity_type": "example",
             "id": "ex-en-get-expanded-08"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-get-deep-05"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-get-deep-06"
           }
         ],
         "source_ids": [
@@ -304,13 +328,13 @@
         ],
         "example_policy": {
           "target_count": 10,
-          "actual_count": 2,
+          "actual_count": 4,
           "coverage_status": "in_progress",
           "distribution": {
             "A1": 0,
             "A2": 0,
-            "B1": 2,
-            "B2": 0,
+            "B1": 3,
+            "B2": 1,
             "C1": 0,
             "C2": 0
           }
@@ -323,6 +347,14 @@
           {
             "entity_type": "example",
             "id": "ex-en-get-expanded-10"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-get-deep-07"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-get-deep-08"
           }
         ],
         "source_ids": [
@@ -411,6 +443,36 @@
         "pattern": "get + object + to-infinitive",
         "explanation": "A causative pattern meaning persuade or cause someone to do something.",
         "sense_id": "sen-get-001"
+      },
+      {
+        "pattern": "get + noun",
+        "explanation": "Obtain, receive, buy or fetch something; context determines the exact meaning.",
+        "sense_id": "sen-get-001"
+      },
+      {
+        "pattern": "get + adjective",
+        "explanation": "Become or change into the state named by the adjective.",
+        "sense_id": "sen-get-003"
+      },
+      {
+        "pattern": "get someone something",
+        "explanation": "Obtain or bring something for another person.",
+        "sense_id": "sen-get-001"
+      },
+      {
+        "pattern": "get + past participle",
+        "explanation": "Often describes a change or an event affecting the subject.",
+        "sense_id": "sen-get-003"
+      },
+      {
+        "pattern": "get to + place / get home",
+        "explanation": "Use get to with most destinations, but normally omit to before home, here and there.",
+        "sense_id": "sen-get-004"
+      },
+      {
+        "pattern": "get it",
+        "explanation": "Understand an idea, joke or point.",
+        "sense_id": "sen-get-005"
       }
     ]
   },
@@ -601,6 +663,38 @@
             "entity_type": "example",
             "id": "ex-en-get-expanded-10",
             "content_version": 1
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-get-deep-01"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-get-deep-02"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-get-deep-03"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-get-deep-04"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-get-deep-05"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-get-deep-06"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-get-deep-07"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-get-deep-08"
           }
         ],
         "explanation": "Initial source-informed pass only; this section is not complete."
