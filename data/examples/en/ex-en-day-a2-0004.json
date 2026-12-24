@@ -1,0 +1,63 @@
+{
+  "id": "ex-en-day-a2-0004",
+  "entity_type": "example",
+  "schema_version": "1.0.0",
+  "content_version": 1,
+  "lifecycle_status": "draft",
+  "created_at": "2026-12-24T00:00:00Z",
+  "updated_at": "2026-12-24T00:00:00Z",
+  "language_context": {
+    "target_language": "en",
+    "supported_explanation_languages": [
+      "fa-IR"
+    ]
+  },
+  "provenance": {
+    "created_by": "Zabani editorial",
+    "sources": [],
+    "review": {
+      "review_status": "not_reviewed",
+      "notes": "Original learner example; linguistic and translation review remains required."
+    }
+  },
+  "coverage": {
+    "educational": {
+      "status": "in_progress"
+    },
+    "research": {
+      "status": "not_researched"
+    },
+    "publication_readiness": {
+      "status": "not_started"
+    }
+  },
+  "primary": {
+    "text": "These animals sleep during the day and hunt at night.",
+    "target_language": "en",
+    "translations": [
+      {
+        "language": "fa-IR",
+        "text": "این حیوانات روزها می‌خوابند و شب‌ها شکار می‌کنند.",
+        "translation_style": "natural"
+      }
+    ],
+    "cefr": "A2",
+    "difficulty": "medium",
+    "sense_refs": [
+      {
+        "entry_id": "voc-en-day-0001",
+        "sense_id": "sen-day-002"
+      }
+    ]
+  },
+  "details": {
+    "teaching_notes": [
+      {
+        "language": "fa-IR",
+        "text": "این مثال کاربرد معنی دوم واژهٔ day را در بافت طبیعی نشان می‌دهد.",
+        "note_type": "vocabulary"
+      }
+    ]
+  },
+  "supplementary": {}
+}
