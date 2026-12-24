@@ -1,0 +1,66 @@
+{
+  "id": "ex-en-go-b1-0001",
+  "entity_type": "example",
+  "schema_version": "1.0.0",
+  "content_version": 1,
+  "lifecycle_status": "draft",
+  "created_at": "2026-12-24T00:00:00Z",
+  "updated_at": "2026-12-24T00:00:00Z",
+  "language_context": {
+    "target_language": "en",
+    "supported_explanation_languages": [
+      "fa-IR"
+    ]
+  },
+  "provenance": {
+    "created_by": "Zabani editorial team",
+    "sources": [],
+    "review": {
+      "review_status": "not_reviewed",
+      "notes": "Original Zabani example; translation and CEFR level require editorial review."
+    }
+  },
+  "coverage": {
+    "educational": {
+      "status": "in_progress"
+    },
+    "research": {
+      "status": "not_researched"
+    },
+    "publication_readiness": {
+      "status": "not_started"
+    }
+  },
+  "primary": {
+    "text": "The meeting went well, and everyone agreed on the plan.",
+    "target_language": "en",
+    "translations": [
+      {
+        "language": "fa-IR",
+        "text": "جلسه خوب پیش رفت و همه با طرح موافقت کردند.",
+        "translation_style": "natural"
+      }
+    ],
+    "cefr": "B1",
+    "difficulty": "moderate",
+    "register": [
+      "neutral"
+    ],
+    "sense_refs": [
+      {
+        "entry_id": "voc-en-go-0001",
+        "sense_id": "sen-go-verb-004"
+      }
+    ]
+  },
+  "details": {
+    "teaching_notes": [
+      {
+        "language": "fa-IR",
+        "text": "Go well describes how an event or process develops.",
+        "note_type": "usage"
+      }
+    ]
+  },
+  "supplementary": {}
+}

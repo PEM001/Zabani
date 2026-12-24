@@ -2,10 +2,10 @@
   "id": "voc-en-break-0001",
   "entity_type": "vocabulary_entry",
   "schema_version": "1.0.0",
-  "content_version": 1,
+  "content_version": 2,
   "lifecycle_status": "draft",
   "created_at": "2026-12-23T00:00:00Z",
-  "updated_at": "2026-12-23T00:00:00Z",
+  "updated_at": "2026-12-24T00:00:00Z",
   "language_context": {
     "target_language": "en",
     "supported_explanation_languages": [
@@ -14,24 +14,34 @@
   },
   "provenance": {
     "created_by": "Zabani editorial seed",
-    "sources": [],
+    "sources": [
+      {
+        "source_id": "cambridge-break-dictionary",
+        "source_type": "dictionary",
+        "title": "BREAK | English meaning - Cambridge Dictionary",
+        "author_or_publisher": "Cambridge University Press & Assessment",
+        "url": "https://dictionary.cambridge.org/dictionary/english/break",
+        "accessed_at": "2026-12-24T00:00:00Z",
+        "notes": "Consulted for physical damage, interruption, rest break, rule/promise violation, and record-related senses. Zabani examples are original."
+      }
+    ],
     "review": {
       "review_status": "not_reviewed",
-      "notes": "Pilot record; factual and linguistic review required before publication."
+      "notes": "Cambridge Dictionary consulted for core senses and usage. Original Zabani examples are drafts and require independent linguistic and editorial review."
     }
   },
   "coverage": {
     "educational": {
       "status": "in_progress",
-      "notes": "Initial structural pilot; full educational dossier not yet authored."
+      "notes": "Core sense inventory, inflections, pronunciation, learner patterns and new sense-linked examples expanded. Broader CEFR coverage, expressions, collocations, learner-error review and editorial review remain outstanding."
     },
     "research": {
-      "status": "not_researched",
-      "notes": "Corpus statistics, etymology and specialist claims are not populated."
+      "status": "in_progress",
+      "notes": "One Cambridge learner/dictionary source consulted for the documented senses and forms. Corpus frequency, etymology, historical development and independent source triangulation remain outstanding."
     },
     "publication_readiness": {
       "status": "not_started",
-      "notes": "Draft pilot only; not approved for learner-facing release."
+      "notes": "Draft content; not approved for publication."
     }
   },
   "primary": {
@@ -53,7 +63,33 @@
           }
         ],
         "countability": "not_applicable",
-        "transitivity": "transitive"
+        "transitivity": "both",
+        "source_ids": [
+          "cambridge-break-dictionary"
+        ],
+        "cefr_relevance": [
+          "A1",
+          "A2"
+        ],
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-break-a2-0002"
+          }
+        ],
+        "example_policy": {
+          "target_count": 8,
+          "actual_count": 1,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 0,
+            "A2": 1,
+            "B1": 0,
+            "B2": 0,
+            "C1": 0,
+            "C2": 0
+          }
+        }
       },
       {
         "sense_id": "sen-break-verb-002",
@@ -61,7 +97,7 @@
         "part_of_speech": [
           "verb"
         ],
-        "definition": "To stop doing something for a short time, or to interrupt an activity.",
+        "definition": "To stop an activity for a short time, or to interrupt or end something.",
         "translations": [
           {
             "language": "fa-IR",
@@ -69,7 +105,37 @@
           }
         ],
         "countability": "not_applicable",
-        "transitivity": "both"
+        "transitivity": "both",
+        "source_ids": [
+          "cambridge-break-dictionary"
+        ],
+        "cefr_relevance": [
+          "A2",
+          "B1"
+        ],
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-break-b1-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-break-b2-0001"
+          }
+        ],
+        "example_policy": {
+          "target_count": 8,
+          "actual_count": 2,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 0,
+            "A2": 0,
+            "B1": 1,
+            "B2": 1,
+            "C1": 0,
+            "C2": 0
+          }
+        }
       },
       {
         "sense_id": "sen-break-noun-001",
@@ -77,7 +143,7 @@
         "part_of_speech": [
           "noun"
         ],
-        "definition": "A short period of rest between activities.",
+        "definition": "A short period of rest between activities or parts of a journey.",
         "translations": [
           {
             "language": "fa-IR",
@@ -90,6 +156,12 @@
             "entity_type": "example",
             "id": "ex-en-break-a2-0001"
           }
+        ],
+        "source_ids": [
+          "cambridge-break-dictionary"
+        ],
+        "cefr_relevance": [
+          "A2"
         ]
       },
       {
@@ -98,7 +170,7 @@
         "part_of_speech": [
           "verb"
         ],
-        "definition": "To fail to obey a rule, promise, or law.",
+        "definition": "To fail to keep or obey a law, rule, promise, or agreement.",
         "translations": [
           {
             "language": "fa-IR",
@@ -106,7 +178,79 @@
           }
         ],
         "countability": "not_applicable",
-        "transitivity": "transitive"
+        "transitivity": "transitive",
+        "source_ids": [
+          "cambridge-break-dictionary"
+        ],
+        "cefr_relevance": [
+          "B1",
+          "B2"
+        ],
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-break-b1-0002"
+          }
+        ],
+        "example_policy": {
+          "target_count": 8,
+          "actual_count": 1,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 0,
+            "A2": 0,
+            "B1": 1,
+            "B2": 0,
+            "C1": 0,
+            "C2": 0
+          }
+        }
+      },
+      {
+        "sense_id": "sen-break-verb-004",
+        "display_order": 5,
+        "part_of_speech": [
+          "verb"
+        ],
+        "definition": "To achieve a better result than the best previous performance or record.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "رکورد را شکستن؛ رکوردی بهتر ثبت کردن"
+          }
+        ],
+        "countability": "not_applicable",
+        "transitivity": "transitive",
+        "educational_priority": "medium",
+        "cefr_relevance": [
+          "B2"
+        ],
+        "source_ids": [
+          "cambridge-break-dictionary"
+        ],
+        "example_policy": {
+          "target_count": 3,
+          "actual_count": 2,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 0,
+            "A2": 0,
+            "B1": 0,
+            "B2": 2,
+            "C1": 0,
+            "C2": 0
+          }
+        },
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-break-b2-0002"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-break-b2-0002"
+          }
+        ]
       }
     ]
   },
@@ -167,7 +311,341 @@
   },
   "supplementary": {
     "editorial_notes": [
-      "Pilot senses are illustrative, not exhaustive."
+      "The verb break has both transitive and intransitive uses in the physical-damage sense.",
+      "Break a promise/rule and break a record are distinct learner-relevant extensions and are kept as separate senses.",
+      "Break for lunch and take a break are different grammatical patterns: verb + for phrase versus take + noun phrase.",
+      "The past tense is broke; the past participle is broken.",
+      "No frequency rank, etymology, or unsupported regional claim is asserted."
+    ]
+  },
+  "vocabulary_dossier": {
+    "standard": "Zabani 20-group vocabulary dossier",
+    "groups": [
+      {
+        "group_id": "identity_spelling",
+        "title": "Identity & Spelling",
+        "purpose": "Headword and spelling verified against Cambridge Dictionary.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Headword and spelling verified against Cambridge Dictionary."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "meanings_senses",
+        "title": "Meanings & Senses",
+        "purpose": "Five senses: physical damage, interruption/pause, rest period, violation of rules/promises, and setting a record.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Five senses: physical damage, interruption/pause, rest period, violation of rules/promises, and setting a record."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "translations",
+        "title": "Translations",
+        "purpose": "Persian glosses are separated by sense; review remains.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Persian glosses are separated by sense; review remains."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "pronunciation",
+        "title": "Pronunciation",
+        "purpose": "IPA /breɪk/ recorded for standard US and UK; audio review remains.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "IPA /breɪk/ recorded for standard US and UK; audio review remains."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "word_forms_inflections",
+        "title": "Word Forms & Inflections",
+        "purpose": "break/breaks/broke/broken/breaking recorded; past forms are irregular.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "break/breaks/broke/broken/breaking recorded; past forms are irregular."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "grammar_word_patterns",
+        "title": "Grammar & Word Patterns",
+        "purpose": "break something, something breaks, break for lunch, take a break, break a promise and break a record recorded.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "break something, something breaks, break for lunch, take a break, break a promise and break a record recorded."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "examples_sentence_structure",
+        "title": "Examples & Sentence Structure",
+        "purpose": "Examples linked to five senses; broader CEFR distribution remains.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Examples linked to five senses; broader CEFR distribution remains."
+          }
+        ],
+        "content_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-break-a2-0002"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-break-b1-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-break-b1-0002"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-break-b2-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-break-b2-0002"
+          }
+        ]
+      },
+      {
+        "group_id": "expressions_idioms",
+        "title": "Expressions & Idioms",
+        "purpose": "Existing break the ice and take a break records are linked; broader inventory remains.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Existing break the ice and take a break records are linked; broader inventory remains."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "phrasal_verbs",
+        "title": "Phrasal Verbs",
+        "purpose": "break down, break up, break out and break in require distinct sense-specific records; not yet covered.",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "not_researched",
+            "explanation": "break down, break up, break out and break in require distinct sense-specific records; not yet covered."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "collocations",
+        "title": "Collocations",
+        "purpose": "break a promise, break the law, break a record and take a break identified; separate records and review remain.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "break a promise, break the law, break a record and take a break identified; separate records and review remain."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "word_formation_compounds",
+        "title": "Word Formation & Compounds",
+        "purpose": "breakable, unbreakable and breakdown require derivational review.",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "not_researched",
+            "explanation": "breakable, unbreakable and breakdown require derivational review."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "semantic_relations",
+        "title": "Semantic Relations",
+        "purpose": "damage, shatter, interrupt, violate and pause are related but not interchangeable.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "damage, shatter, interrupt, violate and pause are related but not interchangeable."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "homophones_confusables",
+        "title": "Homophones & Confusables",
+        "purpose": "No high-priority homophone identified; confusable review remains.",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "not_researched",
+            "explanation": "No high-priority homophone identified; confusable review remains."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "usage_register",
+        "title": "Usage & Register",
+        "purpose": "Core senses neutral; figurative extensions and idioms require further review.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Core senses neutral; figurative extensions and idioms require further review."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "regional_usage",
+        "title": "Regional Usage",
+        "purpose": "No regional contrast asserted; systematic US/UK review remains.",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "not_researched",
+            "explanation": "No regional contrast asserted; systematic US/UK review remains."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "domain_specific_usage",
+        "title": "Domain-Specific Usage",
+        "purpose": "Sports record-breaking and legal rule-breaking contexts identified; specialist usage review remains.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Sports record-breaking and legal rule-breaking contexts identified; specialist usage review remains."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "etymology_history",
+        "title": "Etymology & History",
+        "purpose": "Not researched; no unsupported historical claim added.",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "not_researched",
+            "explanation": "Not researched; no unsupported historical claim added."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "culture_sensitive_usage",
+        "title": "Culture & Sensitive Usage",
+        "purpose": "No culture-specific claim asserted; contextual review remains.",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "not_researched",
+            "explanation": "No culture-specific claim asserted; contextual review remains."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "common_mistakes",
+        "title": "Common Mistakes",
+        "purpose": "Irregular past broke vs past participle broken flagged; further learner-error research remains.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Irregular past broke vs past participle broken flagged; further learner-error research remains."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "learning_support",
+        "title": "Learning Support",
+        "purpose": "Persian glosses, irregular forms, patterns and translated examples added; exercises/audio remain.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Persian glosses, irregular forms, patterns and translated examples added; exercises/audio remain."
+          }
+        ],
+        "content_refs": []
+      }
+    ],
+    "overall_notes": [
+      "Source-informed draft; not complete or approved for publication.",
+      "Cambridge Dictionary consulted; corpus frequency, etymology and independent editorial review remain outstanding."
     ]
   }
 }

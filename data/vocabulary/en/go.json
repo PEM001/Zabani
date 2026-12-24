@@ -2,10 +2,10 @@
   "id": "voc-en-go-0001",
   "entity_type": "vocabulary_entry",
   "schema_version": "1.0.0",
-  "content_version": 1,
+  "content_version": 2,
   "lifecycle_status": "draft",
   "created_at": "2026-12-23T00:00:00Z",
-  "updated_at": "2026-12-23T00:00:00Z",
+  "updated_at": "2026-12-24T00:00:00Z",
   "language_context": {
     "target_language": "en",
     "supported_explanation_languages": [
@@ -14,24 +14,34 @@
   },
   "provenance": {
     "created_by": "Zabani editorial seed",
-    "sources": [],
+    "sources": [
+      {
+        "source_id": "cambridge-go-learner-dictionary",
+        "source_type": "dictionary",
+        "title": "GO | meaning - Cambridge Learner's Dictionary",
+        "author_or_publisher": "Cambridge University Press & Assessment",
+        "url": "https://dictionary.cambridge.org/dictionary/learner-english/go",
+        "accessed_at": "2026-12-24T00:00:00Z",
+        "notes": "Consulted for movement, purpose/activity, disappearance, development, and functioning senses; standard US/UK IPA and irregular forms. Zabani examples are original."
+      }
+    ],
     "review": {
       "review_status": "not_reviewed",
-      "notes": "Pilot record; factual and linguistic review required before publication."
+      "notes": "Cambridge Dictionary consulted for core senses and usage. Original Zabani examples are drafts and require independent linguistic and editorial review."
     }
   },
   "coverage": {
     "educational": {
       "status": "in_progress",
-      "notes": "Initial structural pilot; full educational dossier not yet authored."
+      "notes": "Core sense inventory, inflections, pronunciation, learner patterns and new sense-linked examples expanded. Broader CEFR coverage, expressions, collocations, learner-error review and editorial review remain outstanding."
     },
     "research": {
-      "status": "not_researched",
-      "notes": "Corpus statistics, etymology and specialist claims are not populated."
+      "status": "in_progress",
+      "notes": "One Cambridge learner/dictionary source consulted for the documented senses and forms. Corpus frequency, etymology, historical development and independent source triangulation remain outstanding."
     },
     "publication_readiness": {
       "status": "not_started",
-      "notes": "Draft pilot only; not approved for learner-facing release."
+      "notes": "Draft content; not approved for publication."
     }
   },
   "primary": {
@@ -45,7 +55,7 @@
         "part_of_speech": [
           "verb"
         ],
-        "definition": "To move or travel from one place to another.",
+        "definition": "To move or travel from one place to another, usually away from the speaker or starting point.",
         "translations": [
           {
             "language": "fa-IR",
@@ -59,6 +69,12 @@
             "entity_type": "example",
             "id": "ex-en-go-a1-0001"
           }
+        ],
+        "source_ids": [
+          "cambridge-go-learner-dictionary"
+        ],
+        "cefr_relevance": [
+          "A1"
         ]
       },
       {
@@ -74,7 +90,33 @@
             "text": "ترک کردن؛ رفتن"
           }
         ],
-        "transitivity": "intransitive"
+        "transitivity": "intransitive",
+        "source_ids": [
+          "cambridge-go-learner-dictionary"
+        ],
+        "cefr_relevance": [
+          "A1",
+          "A2"
+        ],
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-go-a2-0001"
+          }
+        ],
+        "example_policy": {
+          "target_count": 8,
+          "actual_count": 1,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 0,
+            "A2": 1,
+            "B1": 0,
+            "B2": 0,
+            "C1": 0,
+            "C2": 0
+          }
+        }
       },
       {
         "sense_id": "sen-go-verb-003",
@@ -82,14 +124,40 @@
         "part_of_speech": [
           "verb"
         ],
-        "definition": "To attend or visit a place or event.",
+        "definition": "To visit or attend a place, event, or activity.",
         "translations": [
           {
             "language": "fa-IR",
             "text": "به جایی رفتن؛ شرکت کردن"
           }
         ],
-        "transitivity": "intransitive"
+        "transitivity": "intransitive",
+        "source_ids": [
+          "cambridge-go-learner-dictionary"
+        ],
+        "cefr_relevance": [
+          "A1",
+          "A2"
+        ],
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-go-a1-0002"
+          }
+        ],
+        "example_policy": {
+          "target_count": 8,
+          "actual_count": 1,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 1,
+            "A2": 0,
+            "B1": 0,
+            "B2": 0,
+            "C1": 0,
+            "C2": 0
+          }
+        }
       },
       {
         "sense_id": "sen-go-verb-004",
@@ -97,14 +165,39 @@
         "part_of_speech": [
           "verb"
         ],
-        "definition": "To function or operate in a particular way.",
+        "definition": "To work or function in a particular way.",
         "translations": [
           {
             "language": "fa-IR",
             "text": "کار کردن؛ عمل کردن"
           }
         ],
-        "transitivity": "intransitive"
+        "transitivity": "intransitive",
+        "source_ids": [
+          "cambridge-go-learner-dictionary"
+        ],
+        "cefr_relevance": [
+          "B2"
+        ],
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-go-b1-0001"
+          }
+        ],
+        "example_policy": {
+          "target_count": 8,
+          "actual_count": 1,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 0,
+            "A2": 0,
+            "B1": 1,
+            "B2": 0,
+            "C1": 0,
+            "C2": 0
+          }
+        }
       },
       {
         "sense_id": "sen-go-noun-001",
@@ -119,7 +212,125 @@
             "text": "تلاش؛ نوبت"
           }
         ],
-        "countability": "countable"
+        "countability": "countable",
+        "source_ids": [
+          "cambridge-go-learner-dictionary"
+        ],
+        "cefr_relevance": [
+          "B1",
+          "B2"
+        ],
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-go-b1-0003"
+          }
+        ],
+        "example_policy": {
+          "target_count": 8,
+          "actual_count": 1,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 0,
+            "A2": 0,
+            "B1": 1,
+            "B2": 0,
+            "C1": 0,
+            "C2": 0
+          }
+        }
+      },
+      {
+        "sense_id": "sen-go-verb-005",
+        "display_order": 6,
+        "part_of_speech": [
+          "verb"
+        ],
+        "definition": "To become or change into a particular state, especially an undesirable one.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "شدن؛ تغییر حالت دادن"
+          }
+        ],
+        "transitivity": "intransitive",
+        "educational_priority": "medium",
+        "cefr_relevance": [
+          "B1",
+          "B2"
+        ],
+        "source_ids": [
+          "cambridge-go-learner-dictionary"
+        ],
+        "example_policy": {
+          "target_count": 4,
+          "actual_count": 2,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 0,
+            "A2": 0,
+            "B1": 2,
+            "B2": 0,
+            "C1": 0,
+            "C2": 0
+          }
+        },
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-go-b1-0002"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-go-b1-0002"
+          }
+        ]
+      },
+      {
+        "sense_id": "sen-go-verb-006",
+        "display_order": 7,
+        "part_of_speech": [
+          "verb"
+        ],
+        "definition": "If a road, path, or route goes somewhere, it leads there.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "منتهی شدن؛ راه داشتن به"
+          }
+        ],
+        "transitivity": "intransitive",
+        "educational_priority": "medium",
+        "cefr_relevance": [
+          "B1",
+          "B2"
+        ],
+        "source_ids": [
+          "cambridge-go-learner-dictionary"
+        ],
+        "example_policy": {
+          "target_count": 3,
+          "actual_count": 2,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 0,
+            "A2": 0,
+            "B1": 0,
+            "B2": 2,
+            "C1": 0,
+            "C2": 0
+          }
+        },
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-go-b2-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-go-b2-0001"
+          }
+        ]
       }
     ]
   },
@@ -174,7 +385,346 @@
   },
   "supplementary": {
     "editorial_notes": [
-      "Phrasal verbs such as go on, go out and go off are separate entities with sense-specific links."
+      "Go is highly polysemous; senses are separated where the learner meaning and grammar differ.",
+      "Go home normally takes no to; most destination nouns use go to + place.",
+      "Go + -ing expresses an activity (go swimming/shopping); go + adjective can mean become.",
+      "The verb is irregular: go, went, gone; the US and UK IPA differ in the final vowel.",
+      "The noun a go meaning a turn or attempt is conversational; regional usage needs further verification.",
+      "No frequency rank or etymology is asserted."
+    ]
+  },
+  "vocabulary_dossier": {
+    "standard": "Zabani 20-group vocabulary dossier",
+    "groups": [
+      {
+        "group_id": "identity_spelling",
+        "title": "Identity & Spelling",
+        "purpose": "Headword, spelling and lexical identity confirmed in the consulted Cambridge entry.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Headword, spelling and lexical identity confirmed in the consulted Cambridge entry."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "meanings_senses",
+        "title": "Meanings & Senses",
+        "purpose": "Seven senses represented: movement, leaving, visiting/attending, functioning/development, a turn or attempt, becoming, and routes leading somewhere.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Seven senses represented: movement, leaving, visiting/attending, functioning/development, a turn or attempt, becoming, and routes leading somewhere."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "translations",
+        "title": "Translations",
+        "purpose": "Persian glosses supplied per sense; contrastive review remains.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Persian glosses supplied per sense; contrastive review remains."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "pronunciation",
+        "title": "Pronunciation",
+        "purpose": "Cambridge IPA /ɡəʊ/ UK and /ɡoʊ/ US recorded; audio and phonetic review remain.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Cambridge IPA /ɡəʊ/ UK and /ɡoʊ/ US recorded; audio and phonetic review remain."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "word_forms_inflections",
+        "title": "Word Forms & Inflections",
+        "purpose": "Irregular forms go/went/gone and regular -s/-ing forms recorded.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Irregular forms go/went/gone and regular -s/-ing forms recorded."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "grammar_word_patterns",
+        "title": "Grammar & Word Patterns",
+        "purpose": "go to + place, go home, go + -ing, go + adjective and route subject patterns recorded.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "go to + place, go home, go + -ing, go + adjective and route subject patterns recorded."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "examples_sentence_structure",
+        "title": "Examples & Sentence Structure",
+        "purpose": "Original examples linked to each major sense; further CEFR and editorial review remain.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Original examples linked to each major sense; further CEFR and editorial review remain."
+          }
+        ],
+        "content_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-go-a1-0002"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-go-a2-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-go-b1-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-go-b1-0002"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-go-b2-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-go-b1-0003"
+          }
+        ]
+      },
+      {
+        "group_id": "expressions_idioms",
+        "title": "Expressions & Idioms",
+        "purpose": "Go for a walk, go on a trip and go to bed identified as patterns; dedicated expression inventory remains.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Go for a walk, go on a trip and go to bed identified as patterns; dedicated expression inventory remains."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "phrasal_verbs",
+        "title": "Phrasal Verbs",
+        "purpose": "go on already linked; go out, go off and go by require separate sense-specific records and review.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "go on already linked; go out, go off and go by require separate sense-specific records and review."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "collocations",
+        "title": "Collocations",
+        "purpose": "go home, go to school, go for a walk and go on a trip are high-value patterns; systematic collocation inventory remains.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "go home, go to school, go for a walk and go on a trip are high-value patterns; systematic collocation inventory remains."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "word_formation_compounds",
+        "title": "Word Formation & Compounds",
+        "purpose": "Went/gone suppletion recorded; derivational family and compounds require further research.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Went/gone suppletion recorded; derivational family and compounds require further research."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "semantic_relations",
+        "title": "Semantic Relations",
+        "purpose": "Come is a directional contrast; leave, travel and visit overlap in selected contexts.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Come is a directional contrast; leave, travel and visit overlap in selected contexts."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "homophones_confusables",
+        "title": "Homophones & Confusables",
+        "purpose": "No high-priority homophone identified; confusable review remains.",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "not_researched",
+            "explanation": "No high-priority homophone identified; confusable review remains."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "usage_register",
+        "title": "Usage & Register",
+        "purpose": "Core movement and leave senses are neutral; go meaning a turn/attempt is conversational and regional detail requires review.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Core movement and leave senses are neutral; go meaning a turn/attempt is conversational and regional detail requires review."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "regional_usage",
+        "title": "Regional Usage",
+        "purpose": "UK/US IPA and informal noun use flagged; systematic regional comparison remains.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "UK/US IPA and informal noun use flagged; systematic regional comparison remains."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "domain_specific_usage",
+        "title": "Domain-Specific Usage",
+        "purpose": "Sports/game use of a go as a turn or attempt identified; specialist domain coverage remains.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Sports/game use of a go as a turn or attempt identified; specialist domain coverage remains."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "etymology_history",
+        "title": "Etymology & History",
+        "purpose": "Not researched; no unsupported historical claim added.",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "not_researched",
+            "explanation": "Not researched; no unsupported historical claim added."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "culture_sensitive_usage",
+        "title": "Culture & Sensitive Usage",
+        "purpose": "No culture-specific claim asserted; contextual review remains.",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "not_researched",
+            "explanation": "No culture-specific claim asserted; contextual review remains."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "common_mistakes",
+        "title": "Common Mistakes",
+        "purpose": "go home (not go to home), go to + most destinations, and go + -ing patterns flagged for learner review.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "go home (not go to home), go to + most destinations, and go + -ing patterns flagged for learner review."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "learning_support",
+        "title": "Learning Support",
+        "purpose": "Persian glosses, irregular forms, patterns and linked examples added; exercises and audio remain.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Persian glosses, irregular forms, patterns and linked examples added; exercises and audio remain."
+          }
+        ],
+        "content_refs": []
+      }
+    ],
+    "overall_notes": [
+      "Source-informed draft; not complete or approved for publication.",
+      "Cambridge Learner's Dictionary consulted; corpus frequency, etymology, and independent editorial review remain outstanding."
     ]
   }
 }

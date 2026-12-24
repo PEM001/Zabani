@@ -1,0 +1,66 @@
+{
+  "id": "ex-en-go-b1-0002",
+  "entity_type": "example",
+  "schema_version": "1.0.0",
+  "content_version": 1,
+  "lifecycle_status": "draft",
+  "created_at": "2026-12-24T00:00:00Z",
+  "updated_at": "2026-12-24T00:00:00Z",
+  "language_context": {
+    "target_language": "en",
+    "supported_explanation_languages": [
+      "fa-IR"
+    ]
+  },
+  "provenance": {
+    "created_by": "Zabani editorial team",
+    "sources": [],
+    "review": {
+      "review_status": "not_reviewed",
+      "notes": "Original Zabani example; translation and CEFR level require editorial review."
+    }
+  },
+  "coverage": {
+    "educational": {
+      "status": "in_progress"
+    },
+    "research": {
+      "status": "not_researched"
+    },
+    "publication_readiness": {
+      "status": "not_started"
+    }
+  },
+  "primary": {
+    "text": "The milk will go bad if you leave it out overnight.",
+    "target_language": "en",
+    "translations": [
+      {
+        "language": "fa-IR",
+        "text": "اگر شیر را تمام شب بیرون بگذاری، فاسد می‌شود.",
+        "translation_style": "natural"
+      }
+    ],
+    "cefr": "B1",
+    "difficulty": "moderate",
+    "register": [
+      "neutral"
+    ],
+    "sense_refs": [
+      {
+        "entry_id": "voc-en-go-0001",
+        "sense_id": "sen-go-verb-005"
+      }
+    ]
+  },
+  "details": {
+    "teaching_notes": [
+      {
+        "language": "fa-IR",
+        "text": "Go + adjective can mean become or change into a state.",
+        "note_type": "usage"
+      }
+    ]
+  },
+  "supplementary": {}
+}

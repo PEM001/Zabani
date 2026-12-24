@@ -7,7 +7,7 @@
   "created_at": "2026-12-23T00:00:00Z",
   "record_counts": {
     "vocabulary_entry": 100,
-    "example": 198,
+    "example": 209,
     "idiom": 2,
     "common_expression": 1,
     "phrasal_verb": 5,
@@ -1665,6 +1665,61 @@
       "entity_type": "collocation",
       "id": "exp-en-friend-collocation-0005",
       "path": "expressions/en/exp-en-friend-collocation-0005.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-break-a2-0002",
+      "path": "examples/en/ex-en-break-a2-0002.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-break-b1-0001",
+      "path": "examples/en/ex-en-break-b1-0001.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-break-b1-0002",
+      "path": "examples/en/ex-en-break-b1-0002.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-break-b2-0001",
+      "path": "examples/en/ex-en-break-b2-0001.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-break-b2-0002",
+      "path": "examples/en/ex-en-break-b2-0002.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-go-a1-0002",
+      "path": "examples/en/ex-en-go-a1-0002.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-go-a2-0001",
+      "path": "examples/en/ex-en-go-a2-0001.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-go-b1-0001",
+      "path": "examples/en/ex-en-go-b1-0001.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-go-b1-0002",
+      "path": "examples/en/ex-en-go-b1-0002.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-go-b2-0001",
+      "path": "examples/en/ex-en-go-b2-0001.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-go-b1-0003",
+      "path": "examples/en/ex-en-go-b1-0003.json"
     }
   ],
   "notes": [
