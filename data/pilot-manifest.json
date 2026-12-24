@@ -6,8 +6,8 @@
   ],
   "created_at": "2026-12-23T00:00:00Z",
   "record_counts": {
-    "vocabulary_entry": 5,
-    "example": 50,
+    "vocabulary_entry": 25,
+    "example": 70,
     "idiom": 2,
     "common_expression": 1,
     "phrasal_verb": 5,
@@ -425,6 +425,206 @@
       "entity_type": "example",
       "id": "ex-en-car-phrasal-pull-over-0001",
       "path": "examples/en/ex-en-car-phrasal-pull-over-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-home-0001",
+      "path": "vocabulary/en/home.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-home-a1-0001",
+      "path": "examples/en/ex-en-home-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-family-0001",
+      "path": "vocabulary/en/family.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-family-a1-0001",
+      "path": "examples/en/ex-en-family-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-food-0001",
+      "path": "vocabulary/en/food.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-food-a1-0001",
+      "path": "examples/en/ex-en-food-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-water-0001",
+      "path": "vocabulary/en/water.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-water-a1-0001",
+      "path": "examples/en/ex-en-water-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-work-0001",
+      "path": "vocabulary/en/work.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-work-a1-0001",
+      "path": "examples/en/ex-en-work-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-school-0001",
+      "path": "vocabulary/en/school.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-school-a1-0001",
+      "path": "examples/en/ex-en-school-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-time-0001",
+      "path": "vocabulary/en/time.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-time-a1-0001",
+      "path": "examples/en/ex-en-time-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-day-0001",
+      "path": "vocabulary/en/day.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-day-a1-0001",
+      "path": "examples/en/ex-en-day-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-people-0001",
+      "path": "vocabulary/en/people.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-people-a1-0001",
+      "path": "examples/en/ex-en-people-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-make-0001",
+      "path": "vocabulary/en/make.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-make-a1-0001",
+      "path": "examples/en/ex-en-make-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-take-0001",
+      "path": "vocabulary/en/take.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-take-a1-0001",
+      "path": "examples/en/ex-en-take-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-have-0001",
+      "path": "vocabulary/en/have.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-have-a1-0001",
+      "path": "examples/en/ex-en-have-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-get-0001",
+      "path": "vocabulary/en/get.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-get-a1-0001",
+      "path": "examples/en/ex-en-get-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-come-0001",
+      "path": "vocabulary/en/come.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-come-a1-0001",
+      "path": "examples/en/ex-en-come-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-see-0001",
+      "path": "vocabulary/en/see.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-see-a1-0001",
+      "path": "examples/en/ex-en-see-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-know-0001",
+      "path": "vocabulary/en/know.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-know-a1-0001",
+      "path": "examples/en/ex-en-know-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-think-0001",
+      "path": "vocabulary/en/think.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-think-a1-0001",
+      "path": "examples/en/ex-en-think-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-want-0001",
+      "path": "vocabulary/en/want.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-want-a1-0001",
+      "path": "examples/en/ex-en-want-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-need-0001",
+      "path": "vocabulary/en/need.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-need-a1-0001",
+      "path": "examples/en/ex-en-need-a1-0001.json"
+    },
+    {
+      "entity_type": "vocabulary_entry",
+      "id": "voc-en-good-0001",
+      "path": "vocabulary/en/good.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-good-a1-0001",
+      "path": "examples/en/ex-en-good-a1-0001.json"
     }
   ],
   "notes": [
