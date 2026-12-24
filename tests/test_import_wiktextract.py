@@ -84,7 +84,8 @@ class WiktextractAdapterTests(unittest.TestCase):
                 "--input", str(source), "--output", str(output),
                 "--checkpoint", str(checkpoint), "--resume",
                 "--checkpoint-every", "1",
-            ], capture_output=True, text=True, check=True)
+            ], capture_output=True, text=True)
+            self.assertEqual(result.returncode, 0, msg=result.stderr)
             rows = [json.loads(line) for line in output.read_text(encoding="utf-8").splitlines()]
             state = json.loads(checkpoint.read_text(encoding="utf-8"))
             self.assertEqual([row["headword"] for row in rows], ["sample", "samples"])
