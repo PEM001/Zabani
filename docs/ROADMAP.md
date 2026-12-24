@@ -58,3 +58,9 @@ Bulk vocabulary creation begins only after:
 5. package and release manifests can be generated reproducibly.
 
 Batch size will be selected from measured validation and review throughput. We will increase batch size gradually rather than commit thousands of unreviewed records at once.
+
+## Vocabulary inventory and dossier
+
+- [x] Canonical vocabulary registry with normalized duplicate keys and homograph identity support.
+- [x] Generated vocabulary statistics and CI freshness/duplicate checks.
+- [ ] Expand the vocabulary dossier contract to cover all 20 reference groups and their section-level coverage.
