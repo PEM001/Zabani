@@ -57,7 +57,8 @@
     "teaching_notes": [
       {
         "language": "fa-IR",
-        "note_type": "grammar"
+        "note_type": "grammar",
+        "text": "پس از every از اسم مفرد شمارش‌پذیر استفاده می‌کنیم؛ بنابراین child مفرد آمده است."
       }
     ]
   },

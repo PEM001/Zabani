@@ -57,7 +57,8 @@
     "teaching_notes": [
       {
         "language": "fa-IR",
-        "note_type": "grammar"
+        "note_type": "grammar",
+        "text": "در این جمله peoples جمعِ people به معنی ملت‌ها یا گروه‌های قومی متمایز است، نه جمع معمولِ person."
       }
     ]
   },
