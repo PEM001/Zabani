@@ -1,0 +1,66 @@
+{
+  "id": "ex-en-family-b1-0001",
+  "entity_type": "example",
+  "schema_version": "1.0.0",
+  "content_version": 1,
+  "lifecycle_status": "draft",
+  "created_at": "2026-12-24T00:00:00Z",
+  "updated_at": "2026-12-24T00:00:00Z",
+  "language_context": {
+    "target_language": "en",
+    "supported_explanation_languages": [
+      "fa-IR"
+    ]
+  },
+  "provenance": {
+    "created_by": "Zabani editorial draft",
+    "sources": [],
+    "review": {
+      "review_status": "not_reviewed",
+      "notes": "Original example written for the documented sense; independent editorial review remains required."
+    }
+  },
+  "coverage": {
+    "educational": {
+      "status": "in_progress"
+    },
+    "research": {
+      "status": "not_researched"
+    },
+    "publication_readiness": {
+      "status": "not_started"
+    }
+  },
+  "primary": {
+    "text": "The lion belongs to the cat family.",
+    "target_language": "en",
+    "translations": [
+      {
+        "language": "fa-IR",
+        "text": "شیر به خانوادهٔ گربه‌سانان تعلق دارد.",
+        "translation_style": "natural"
+      }
+    ],
+    "cefr": "B1",
+    "difficulty": "moderate",
+    "register": [
+      "neutral"
+    ],
+    "sense_refs": [
+      {
+        "entry_id": "voc-en-family-0001",
+        "sense_id": "sen-family-002"
+      }
+    ]
+  },
+  "details": {
+    "teaching_notes": [
+      {
+        "language": "fa-IR",
+        "text": "در زیست‌شناسی، family به گروهی از جانداران خویشاوند در رده‌بندی اشاره می‌کند.",
+        "note_type": "grammar"
+      }
+    ]
+  },
+  "supplementary": {}
+}
