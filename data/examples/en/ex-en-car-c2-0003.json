@@ -1,0 +1,236 @@
+{
+  "id": "ex-en-car-c2-0003",
+  "entity_type": "example",
+  "schema_version": "1.0.0",
+  "content_version": 1,
+  "lifecycle_status": "draft",
+  "created_at": "2026-12-24T00:00:00Z",
+  "updated_at": "2026-12-24T00:00:00Z",
+  "language_context": {
+    "target_language": "en",
+    "supported_explanation_languages": [
+      "fa-IR"
+    ]
+  },
+  "provenance": {
+    "created_by": "Zabani editorial seed",
+    "sources": [],
+    "review": {
+      "review_status": "not_reviewed",
+      "notes": "Original editorial example; pending linguistic and pedagogical review."
+    }
+  },
+  "coverage": {
+    "educational": {
+      "status": "in_progress"
+    },
+    "research": {
+      "status": "not_researched"
+    },
+    "publication_readiness": {
+      "status": "not_started"
+    }
+  },
+  "primary": {
+    "text": "The author uses the car as a metaphor for the uneasy relationship between technological progress and individual autonomy.",
+    "target_language": "en",
+    "translations": [
+      {
+        "language": "fa-IR",
+        "text": "نویسنده از خودرو به‌عنوان استعاره‌ای برای رابطهٔ پرتنش میان پیشرفت فناوری و استقلال فردی استفاده می‌کند.",
+        "translation_style": "natural"
+      }
+    ],
+    "cefr": "C2",
+    "difficulty": "advanced",
+    "sense_refs": [
+      {
+        "entry_id": "voc-en-car-0001",
+        "sense_id": "sen-car-noun-001"
+      }
+    ]
+  },
+  "details": {
+    "tokens": [
+      {
+        "token_id": "tok-ex-en-car-c2-0003-1",
+        "surface": "The",
+        "normalized": "the",
+        "sequence": 0,
+        "start_offset": 0,
+        "end_offset": 3,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-c2-0003-2",
+        "surface": "author",
+        "normalized": "author",
+        "sequence": 1,
+        "start_offset": 4,
+        "end_offset": 10,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-c2-0003-3",
+        "surface": "uses",
+        "normalized": "uses",
+        "sequence": 2,
+        "start_offset": 11,
+        "end_offset": 15,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-c2-0003-4",
+        "surface": "the",
+        "normalized": "the",
+        "sequence": 3,
+        "start_offset": 16,
+        "end_offset": 19,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-c2-0003-5",
+        "surface": "car",
+        "normalized": "car",
+        "sequence": 4,
+        "start_offset": 20,
+        "end_offset": 23,
+        "token_kind": "word",
+        "vocabulary_ref": {
+          "entity_type": "vocabulary_entry",
+          "id": "voc-en-car-0001"
+        },
+        "sense_ref": {
+          "entry_id": "voc-en-car-0001",
+          "sense_id": "sen-car-noun-001"
+        }
+      },
+      {
+        "token_id": "tok-ex-en-car-c2-0003-6",
+        "surface": "as",
+        "normalized": "as",
+        "sequence": 5,
+        "start_offset": 24,
+        "end_offset": 26,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-c2-0003-7",
+        "surface": "a",
+        "normalized": "a",
+        "sequence": 6,
+        "start_offset": 27,
+        "end_offset": 28,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-c2-0003-8",
+        "surface": "metaphor",
+        "normalized": "metaphor",
+        "sequence": 7,
+        "start_offset": 29,
+        "end_offset": 37,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-c2-0003-9",
+        "surface": "for",
+        "normalized": "for",
+        "sequence": 8,
+        "start_offset": 38,
+        "end_offset": 41,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-c2-0003-10",
+        "surface": "the",
+        "normalized": "the",
+        "sequence": 9,
+        "start_offset": 42,
+        "end_offset": 45,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-c2-0003-11",
+        "surface": "uneasy",
+        "normalized": "uneasy",
+        "sequence": 10,
+        "start_offset": 46,
+        "end_offset": 52,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-c2-0003-12",
+        "surface": "relationship",
+        "normalized": "relationship",
+        "sequence": 11,
+        "start_offset": 53,
+        "end_offset": 65,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-c2-0003-13",
+        "surface": "between",
+        "normalized": "between",
+        "sequence": 12,
+        "start_offset": 66,
+        "end_offset": 73,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-c2-0003-14",
+        "surface": "technological",
+        "normalized": "technological",
+        "sequence": 13,
+        "start_offset": 74,
+        "end_offset": 87,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-c2-0003-15",
+        "surface": "progress",
+        "normalized": "progress",
+        "sequence": 14,
+        "start_offset": 88,
+        "end_offset": 96,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-c2-0003-16",
+        "surface": "and",
+        "normalized": "and",
+        "sequence": 15,
+        "start_offset": 97,
+        "end_offset": 100,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-c2-0003-17",
+        "surface": "individual",
+        "normalized": "individual",
+        "sequence": 16,
+        "start_offset": 101,
+        "end_offset": 111,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-c2-0003-18",
+        "surface": "autonomy",
+        "normalized": "autonomy",
+        "sequence": 17,
+        "start_offset": 112,
+        "end_offset": 120,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-c2-0003-19",
+        "surface": ".",
+        "sequence": 18,
+        "start_offset": 120,
+        "end_offset": 121,
+        "token_kind": "punctuation"
+      }
+    ]
+  },
+  "supplementary": {}
+}
