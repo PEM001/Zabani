@@ -1,22 +1,22 @@
 {
   "statistics_version": "1.0.0",
   "scope": "Generated from canonical JSON content under data/; registry and statistics files excluded.",
-  "vocabulary_entries": 5,
-  "unique_vocabulary_keys": 5,
-  "senses": 16,
+  "vocabulary_entries": 25,
+  "unique_vocabulary_keys": 25,
+  "senses": 36,
   "word_forms": 14,
   "content_entities_by_type": {
     "collocation": 12,
     "common_expression": 1,
     "common_mistake": 4,
-    "example": 50,
+    "example": 70,
     "grammar_concept": 3,
     "idiom": 2,
     "phrasal_verb": 5,
-    "vocabulary_entry": 5
+    "vocabulary_entry": 25
   },
   "examples_by_cefr": {
-    "A1": 7,
+    "A1": 27,
     "A2": 10,
     "B1": 12,
     "B2": 11,
@@ -25,18 +25,18 @@
   },
   "by_language": {
     "en": {
-      "senses": 16,
-      "vocabulary_entries": 5
+      "senses": 36,
+      "vocabulary_entries": 25
     }
   },
   "by_lifecycle_status": {
-    "draft": 5
+    "draft": 25
   },
   "by_production_status": {
-    "draft": 5
+    "draft": 25
   },
   "by_priority_tier": {
-    "unassigned": 5
+    "unassigned": 25
   },
   "coverage_by_section": {
     "educational": {
