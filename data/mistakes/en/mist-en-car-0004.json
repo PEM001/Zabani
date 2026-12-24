@@ -1,0 +1,73 @@
+{
+  "id": "mist-en-car-0004",
+  "entity_type": "common_mistake",
+  "schema_version": "1.0.0",
+  "content_version": 1,
+  "lifecycle_status": "draft",
+  "created_at": "2026-12-24T00:00:00Z",
+  "updated_at": "2026-12-24T00:00:00Z",
+  "language_context": {
+    "target_language": "en",
+    "supported_explanation_languages": [
+      "fa-IR"
+    ]
+  },
+  "provenance": {
+    "created_by": "Zabani editorial seed",
+    "sources": [],
+    "review": {
+      "review_status": "not_reviewed",
+      "notes": "Original instructional record; pending linguistic and pedagogical review."
+    }
+  },
+  "coverage": {
+    "educational": {
+      "status": "in_progress"
+    },
+    "research": {
+      "status": "not_researched"
+    },
+    "publication_readiness": {
+      "status": "not_started"
+    }
+  },
+  "primary": {
+    "mistake_type": "grammatically_incorrect",
+    "incorrect_form": "I left my bag by the car.",
+    "correct_form": "I left my bag in the car.",
+    "explanation": "The sentence uses by, which means near or beside. If the intended meaning is inside the vehicle, use in.",
+    "incorrect_translation": [
+      {
+        "language": "fa-IR",
+        "text": "کیفم را کنار ماشین گذاشتم."
+      }
+    ],
+    "correct_translation": [
+      {
+        "language": "fa-IR",
+        "text": "کیفم را داخل ماشین گذاشتم."
+      }
+    ],
+    "error_reason": "The sentence uses by, which means near or beside. If the intended meaning is inside the vehicle, use in.",
+    "correction_reason": "Use in the car for something located inside the vehicle; use by the car for something beside it.",
+    "vocabulary_refs": [
+      {
+        "entity_type": "vocabulary_entry",
+        "id": "voc-en-car-0001"
+      }
+    ],
+    "cefr": "A2",
+    "source_ids": []
+  },
+  "details": {
+    "formula": "in the car = inside; by the car = beside",
+    "exceptions": [],
+    "regional_notes": []
+  },
+  "supplementary": {
+    "teaching_tips": [
+      "Compare the incorrect and corrected sentence aloud.",
+      "Notice whether the noun refers to one countable object or to a means of transport."
+    ]
+  }
+}
