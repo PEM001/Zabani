@@ -1,0 +1,267 @@
+{
+  "id": "voc-en-close-0001",
+  "entity_type": "vocabulary_entry",
+  "schema_version": "1.0.0",
+  "content_version": 1,
+  "lifecycle_status": "draft",
+  "created_at": "2026-12-24T00:00:00Z",
+  "updated_at": "2026-12-24T00:00:00Z",
+  "language_context": {
+    "target_language": "en",
+    "supported_explanation_languages": [
+      "fa-IR"
+    ]
+  },
+  "provenance": {
+    "created_by": "Zabani editorial seed",
+    "sources": [],
+    "review": {
+      "review_status": "not_reviewed",
+      "notes": "Draft seed; linguistic and reference verification required."
+    }
+  },
+  "coverage": {
+    "educational": {
+      "status": "in_progress",
+      "notes": "Core sense, Persian gloss, part of speech and linked example supplied; full dossier content remains incomplete."
+    },
+    "research": {
+      "status": "not_researched",
+      "notes": "No dictionary/corpus evidence; frequency and etymology not asserted."
+    },
+    "publication_readiness": {
+      "status": "not_started",
+      "notes": "Not reviewed or approved."
+    }
+  },
+  "primary": {
+    "headword": "close",
+    "normalized_headword": "close",
+    "entry_kind": "lexeme",
+    "senses": [
+      {
+        "sense_id": "sen-close-001",
+        "display_order": 1,
+        "part_of_speech": [
+          "verb"
+        ],
+        "definition": "A verb expressing the action of بستن.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "بستن"
+          }
+        ],
+        "register": [
+          "neutral"
+        ],
+        "countability": "not_applicable",
+        "transitivity": "unknown",
+        "comparability": "not_applicable",
+        "educational_priority": "essential",
+        "cefr_relevance": [
+          "A1",
+          "A2"
+        ],
+        "example_policy": {
+          "target_count": 20,
+          "actual_count": 1,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 1,
+            "A2": 0,
+            "B1": 0,
+            "B2": 0,
+            "C1": 0,
+            "C2": 0
+          }
+        },
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-close-a1-0001"
+          }
+        ]
+      }
+    ]
+  },
+  "details": {},
+  "supplementary": {
+    "editorial_notes": [
+      "Initial core entry only; pronunciation, extended senses, collocations and research sources remain to be added."
+    ]
+  },
+  "vocabulary_dossier": {
+    "dossier_version": "1.0.0",
+    "groups": [
+      {
+        "group_id": "identity_spelling",
+        "title": "Identity & Spelling",
+        "purpose": "Identity & Spelling",
+        "status": "in_progress",
+        "subtopics": [],
+        "content_refs": []
+      },
+      {
+        "group_id": "meanings_senses",
+        "title": "Meanings & Senses",
+        "purpose": "Meanings & Senses",
+        "status": "in_progress",
+        "subtopics": [],
+        "content_refs": []
+      },
+      {
+        "group_id": "translations",
+        "title": "Translations",
+        "purpose": "Translations",
+        "status": "in_progress",
+        "subtopics": [],
+        "content_refs": []
+      },
+      {
+        "group_id": "pronunciation",
+        "title": "Pronunciation",
+        "purpose": "Pronunciation",
+        "status": "not_started",
+        "subtopics": [],
+        "content_refs": []
+      },
+      {
+        "group_id": "word_forms_inflections",
+        "title": "Word Forms & Inflections",
+        "purpose": "Word Forms & Inflections",
+        "status": "not_started",
+        "subtopics": [],
+        "content_refs": []
+      },
+      {
+        "group_id": "grammar_word_patterns",
+        "title": "Grammar & Word Patterns",
+        "purpose": "Grammar & Word Patterns",
+        "status": "in_progress",
+        "subtopics": [],
+        "content_refs": []
+      },
+      {
+        "group_id": "examples_sentence_structure",
+        "title": "Examples & Sentence Structure",
+        "purpose": "Examples & Sentence Structure",
+        "status": "in_progress",
+        "subtopics": [],
+        "content_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-close-a1-0001"
+          }
+        ]
+      },
+      {
+        "group_id": "expressions_idioms",
+        "title": "Expressions & Idioms",
+        "purpose": "Expressions & Idioms",
+        "status": "not_started",
+        "subtopics": [],
+        "content_refs": []
+      },
+      {
+        "group_id": "phrasal_verbs",
+        "title": "Phrasal Verbs",
+        "purpose": "Phrasal Verbs",
+        "status": "not_started",
+        "subtopics": [],
+        "content_refs": []
+      },
+      {
+        "group_id": "collocations",
+        "title": "Collocations",
+        "purpose": "Collocations",
+        "status": "not_started",
+        "subtopics": [],
+        "content_refs": []
+      },
+      {
+        "group_id": "word_formation_compounds",
+        "title": "Word Formation & Compounds",
+        "purpose": "Word Formation & Compounds",
+        "status": "not_started",
+        "subtopics": [],
+        "content_refs": []
+      },
+      {
+        "group_id": "semantic_relations",
+        "title": "Semantic Relations",
+        "purpose": "Semantic Relations",
+        "status": "not_started",
+        "subtopics": [],
+        "content_refs": []
+      },
+      {
+        "group_id": "homophones_confusables",
+        "title": "Homophones & Confusables",
+        "purpose": "Homophones & Confusables",
+        "status": "not_started",
+        "subtopics": [],
+        "content_refs": []
+      },
+      {
+        "group_id": "usage_register",
+        "title": "Usage & Register",
+        "purpose": "Usage & Register",
+        "status": "in_progress",
+        "subtopics": [],
+        "content_refs": []
+      },
+      {
+        "group_id": "regional_usage",
+        "title": "Regional Usage",
+        "purpose": "Regional Usage",
+        "status": "not_researched",
+        "subtopics": [],
+        "content_refs": []
+      },
+      {
+        "group_id": "domain_specific_usage",
+        "title": "Domain-Specific Usage",
+        "purpose": "Domain-Specific Usage",
+        "status": "not_started",
+        "subtopics": [],
+        "content_refs": []
+      },
+      {
+        "group_id": "etymology_history",
+        "title": "Etymology & History",
+        "purpose": "Etymology & History",
+        "status": "not_researched",
+        "subtopics": [],
+        "content_refs": []
+      },
+      {
+        "group_id": "culture_sensitive_usage",
+        "title": "Culture & Sensitive Usage",
+        "purpose": "Culture & Sensitive Usage",
+        "status": "not_researched",
+        "subtopics": [],
+        "content_refs": []
+      },
+      {
+        "group_id": "common_mistakes",
+        "title": "Common Mistakes",
+        "purpose": "Common Mistakes",
+        "status": "not_started",
+        "subtopics": [],
+        "content_refs": []
+      },
+      {
+        "group_id": "learning_support",
+        "title": "Learning Support",
+        "purpose": "Learning Support",
+        "status": "in_progress",
+        "subtopics": [],
+        "content_refs": []
+      }
+    ],
+    "overall_notes": [
+      "20-group coverage tracker; sections not researched are not marked complete."
+    ]
+  }
+}
