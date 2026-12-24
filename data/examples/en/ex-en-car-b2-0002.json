@@ -1,0 +1,199 @@
+{
+  "id": "ex-en-car-b2-0002",
+  "entity_type": "example",
+  "schema_version": "1.0.0",
+  "content_version": 1,
+  "lifecycle_status": "draft",
+  "created_at": "2026-12-24T00:00:00Z",
+  "updated_at": "2026-12-24T00:00:00Z",
+  "language_context": {
+    "target_language": "en",
+    "supported_explanation_languages": [
+      "fa-IR"
+    ]
+  },
+  "provenance": {
+    "created_by": "Zabani editorial seed",
+    "sources": [],
+    "review": {
+      "review_status": "not_reviewed",
+      "notes": "Original editorial example; pending linguistic and pedagogical review."
+    }
+  },
+  "coverage": {
+    "educational": {
+      "status": "in_progress"
+    },
+    "research": {
+      "status": "not_researched"
+    },
+    "publication_readiness": {
+      "status": "not_started"
+    }
+  },
+  "primary": {
+    "text": "Although the car looked compact, its interior offered plenty of room for passengers.",
+    "target_language": "en",
+    "translations": [
+      {
+        "language": "fa-IR",
+        "text": "با اینکه ماشین جمع‌وجور به نظر می‌رسید، فضای داخلی آن جای زیادی برای سرنشینان داشت.",
+        "translation_style": "natural"
+      }
+    ],
+    "cefr": "B2",
+    "difficulty": "challenging",
+    "sense_refs": [
+      {
+        "entry_id": "voc-en-car-0001",
+        "sense_id": "sen-car-noun-001"
+      }
+    ]
+  },
+  "details": {
+    "tokens": [
+      {
+        "token_id": "tok-ex-en-car-b2-0002-1",
+        "surface": "Although",
+        "normalized": "although",
+        "sequence": 0,
+        "start_offset": 0,
+        "end_offset": 8,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-b2-0002-2",
+        "surface": "the",
+        "normalized": "the",
+        "sequence": 1,
+        "start_offset": 9,
+        "end_offset": 12,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-b2-0002-3",
+        "surface": "car",
+        "normalized": "car",
+        "sequence": 2,
+        "start_offset": 13,
+        "end_offset": 16,
+        "token_kind": "word",
+        "vocabulary_ref": {
+          "entity_type": "vocabulary_entry",
+          "id": "voc-en-car-0001"
+        },
+        "sense_ref": {
+          "entry_id": "voc-en-car-0001",
+          "sense_id": "sen-car-noun-001"
+        }
+      },
+      {
+        "token_id": "tok-ex-en-car-b2-0002-4",
+        "surface": "looked",
+        "normalized": "looked",
+        "sequence": 3,
+        "start_offset": 17,
+        "end_offset": 23,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-b2-0002-5",
+        "surface": "compact",
+        "normalized": "compact",
+        "sequence": 4,
+        "start_offset": 24,
+        "end_offset": 31,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-b2-0002-6",
+        "surface": ",",
+        "sequence": 5,
+        "start_offset": 31,
+        "end_offset": 32,
+        "token_kind": "punctuation"
+      },
+      {
+        "token_id": "tok-ex-en-car-b2-0002-7",
+        "surface": "its",
+        "normalized": "its",
+        "sequence": 6,
+        "start_offset": 33,
+        "end_offset": 36,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-b2-0002-8",
+        "surface": "interior",
+        "normalized": "interior",
+        "sequence": 7,
+        "start_offset": 37,
+        "end_offset": 45,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-b2-0002-9",
+        "surface": "offered",
+        "normalized": "offered",
+        "sequence": 8,
+        "start_offset": 46,
+        "end_offset": 53,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-b2-0002-10",
+        "surface": "plenty",
+        "normalized": "plenty",
+        "sequence": 9,
+        "start_offset": 54,
+        "end_offset": 60,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-b2-0002-11",
+        "surface": "of",
+        "normalized": "of",
+        "sequence": 10,
+        "start_offset": 61,
+        "end_offset": 63,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-b2-0002-12",
+        "surface": "room",
+        "normalized": "room",
+        "sequence": 11,
+        "start_offset": 64,
+        "end_offset": 68,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-b2-0002-13",
+        "surface": "for",
+        "normalized": "for",
+        "sequence": 12,
+        "start_offset": 69,
+        "end_offset": 72,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-b2-0002-14",
+        "surface": "passengers",
+        "normalized": "passengers",
+        "sequence": 13,
+        "start_offset": 73,
+        "end_offset": 83,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-b2-0002-15",
+        "surface": ".",
+        "sequence": 14,
+        "start_offset": 83,
+        "end_offset": 84,
+        "token_kind": "punctuation"
+      }
+    ]
+  },
+  "supplementary": {}
+}
