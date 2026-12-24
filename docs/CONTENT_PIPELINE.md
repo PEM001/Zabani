@@ -44,6 +44,7 @@ Prioritize frequency, everyday usefulness, learner value, broad contexts, CEFR r
 
 Generate and review manageable batches. Each batch must:
 - have a manifest and stable IDs;
+- keep the manifest an exact inventory: every listed path, ID, entity type and per-type count must match canonical files, with no omitted or duplicate records;
 - validate against the pinned schema version;
 - pass duplicate and reference checks;
 - report errors, warnings and coverage;
