@@ -2,10 +2,10 @@
   "id": "voc-en-see-0001",
   "entity_type": "vocabulary_entry",
   "schema_version": "1.0.0",
-  "content_version": 1,
+  "content_version": 2,
   "lifecycle_status": "draft",
   "created_at": "2026-12-24T00:00:00Z",
-  "updated_at": "2026-12-24T00:00:00Z",
+  "updated_at": "2026-12-24T12:45:00Z",
   "language_context": {
     "target_language": "en",
     "supported_explanation_languages": [
@@ -14,24 +14,49 @@
   },
   "provenance": {
     "created_by": "Zabani editorial seed",
-    "sources": [],
+    "sources": [
+      {
+        "source_id": "src-cambridge-see-2026",
+        "source_type": "dictionary",
+        "title": "Cambridge Dictionary: see",
+        "author_or_publisher": "Cambridge University Press",
+        "url": "https://dictionary.cambridge.org/dictionary/english/see",
+        "accessed_at": "2026-12-24T12:45:00Z"
+      },
+      {
+        "source_id": "src-cambridge-see-grammar-2026",
+        "source_type": "dictionary",
+        "title": "Cambridge Grammar: see",
+        "author_or_publisher": "Cambridge University Press",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/see",
+        "accessed_at": "2026-12-24T12:45:00Z"
+      },
+      {
+        "source_id": "src-cambridge-see-learner-2026",
+        "source_type": "dictionary",
+        "title": "Cambridge Learner's Dictionary: see",
+        "author_or_publisher": "Cambridge University Press",
+        "url": "https://dictionary.cambridge.org/dictionary/learner-english/see",
+        "accessed_at": "2026-12-24T12:45:00Z"
+      }
+    ],
     "review": {
       "review_status": "not_reviewed",
-      "notes": "Original learner-oriented draft; requires dictionary/corpus verification and editorial review."
+      "notes": "Cambridge dictionary and grammar references consulted; independent review and corpus verification remain outstanding."
     }
   },
   "coverage": {
     "educational": {
       "status": "in_progress",
-      "notes": "Core learner sense, Persian translation and one linked example drafted; additional senses and learning sections remain to be developed."
+      "notes": "Core senses, translations, inflections, IPA, grammar patterns and original sense-linked examples expanded; phraseology, collocations, errors, exercises and review remain."
     },
     "research": {
-      "status": "not_researched",
-      "notes": "No external dictionary or corpus evidence attached; frequency is not asserted."
+      "status": "in_progress",
+      "notes": "Cambridge references attached; corpus frequency and etymology not established."
     },
     "publication_readiness": {
       "status": "not_started",
-      "notes": "Draft only; not approved for publication."
+      "notes": "Draft only; not independently approved."
     }
   },
   "primary": {
@@ -56,7 +81,7 @@
           "neutral"
         ],
         "countability": "not_applicable",
-        "transitivity": "unknown",
+        "transitivity": "both",
         "educational_priority": "essential",
         "cefr_relevance": [
           "A1",
@@ -64,11 +89,11 @@
         ],
         "example_policy": {
           "target_count": 20,
-          "actual_count": 1,
+          "actual_count": 3,
           "coverage_status": "in_progress",
           "distribution": {
-            "A1": 1,
-            "A2": 0,
+            "A1": 2,
+            "A2": 1,
             "B1": 0,
             "B2": 0,
             "C1": 0,
@@ -79,15 +104,739 @@
           {
             "entity_type": "example",
             "id": "ex-en-see-a1-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-see-expanded-01"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-see-expanded-02"
           }
+        ],
+        "source_ids": [
+          "src-cambridge-see-2026",
+          "src-cambridge-see-grammar-2026",
+          "src-cambridge-see-learner-2026"
+        ]
+      },
+      {
+        "sense_id": "sen-see-002",
+        "display_order": 2,
+        "part_of_speech": [
+          "verb"
+        ],
+        "definition": "To understand, realize, or become aware of an idea, reason, or situation.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "فهمیدن؛ متوجه شدن؛ دریافتن"
+          }
+        ],
+        "register": [
+          "neutral"
+        ],
+        "countability": "not_applicable",
+        "transitivity": "both",
+        "comparability": "not_applicable",
+        "educational_priority": "essential",
+        "cefr_relevance": [
+          "A2",
+          "B1"
+        ],
+        "example_policy": {
+          "target_count": 10,
+          "actual_count": 2,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 0,
+            "A2": 1,
+            "B1": 1,
+            "B2": 0,
+            "C1": 0,
+            "C2": 0
+          }
+        },
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-see-expanded-03"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-see-expanded-04"
+          }
+        ],
+        "source_ids": [
+          "src-cambridge-see-2026",
+          "src-cambridge-see-grammar-2026",
+          "src-cambridge-see-learner-2026"
+        ]
+      },
+      {
+        "sense_id": "sen-see-003",
+        "display_order": 3,
+        "part_of_speech": [
+          "verb"
+        ],
+        "definition": "To meet or visit a person, or to visit a place.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "ملاقات کردن؛ دیدن؛ به دیدن کسی رفتن"
+          }
+        ],
+        "register": [
+          "neutral"
+        ],
+        "countability": "not_applicable",
+        "transitivity": "transitive",
+        "comparability": "not_applicable",
+        "educational_priority": "essential",
+        "cefr_relevance": [
+          "A1",
+          "A2"
+        ],
+        "example_policy": {
+          "target_count": 10,
+          "actual_count": 2,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 1,
+            "A2": 1,
+            "B1": 0,
+            "B2": 0,
+            "C1": 0,
+            "C2": 0
+          }
+        },
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-see-expanded-05"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-see-expanded-06"
+          }
+        ],
+        "source_ids": [
+          "src-cambridge-see-2026",
+          "src-cambridge-see-grammar-2026",
+          "src-cambridge-see-learner-2026"
+        ]
+      },
+      {
+        "sense_id": "sen-see-004",
+        "display_order": 4,
+        "part_of_speech": [
+          "verb"
+        ],
+        "definition": "To watch a film, programme, performance, or event.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "تماشا کردن؛ دیدن"
+          }
+        ],
+        "register": [
+          "neutral"
+        ],
+        "countability": "not_applicable",
+        "transitivity": "transitive",
+        "comparability": "not_applicable",
+        "educational_priority": "essential",
+        "cefr_relevance": [
+          "A2"
+        ],
+        "example_policy": {
+          "target_count": 10,
+          "actual_count": 2,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 0,
+            "A2": 1,
+            "B1": 1,
+            "B2": 0,
+            "C1": 0,
+            "C2": 0
+          }
+        },
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-see-expanded-07"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-see-expanded-08"
+          }
+        ],
+        "source_ids": [
+          "src-cambridge-see-2026",
+          "src-cambridge-see-grammar-2026",
+          "src-cambridge-see-learner-2026"
+        ]
+      },
+      {
+        "sense_id": "sen-see-005",
+        "display_order": 5,
+        "part_of_speech": [
+          "verb"
+        ],
+        "definition": "To make sure that something happens or that someone receives what is needed.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "مطمئن شدن؛ ترتیب دادن؛ اطمینان حاصل کردن"
+          }
+        ],
+        "register": [
+          "neutral"
+        ],
+        "countability": "not_applicable",
+        "transitivity": "transitive",
+        "comparability": "not_applicable",
+        "educational_priority": "essential",
+        "cefr_relevance": [
+          "B2",
+          "C1"
+        ],
+        "example_policy": {
+          "target_count": 10,
+          "actual_count": 2,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 0,
+            "A2": 0,
+            "B1": 0,
+            "B2": 2,
+            "C1": 0,
+            "C2": 0
+          }
+        },
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-see-expanded-09"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-see-expanded-10"
+          }
+        ],
+        "source_ids": [
+          "src-cambridge-see-2026",
+          "src-cambridge-see-grammar-2026",
+          "src-cambridge-see-learner-2026"
         ]
       }
     ]
   },
-  "details": {},
+  "details": {
+    "word_forms": [
+      {
+        "form": "see",
+        "form_type": "base",
+        "is_irregular": true
+      },
+      {
+        "form": "sees",
+        "form_type": "third_person_singular",
+        "is_irregular": true
+      },
+      {
+        "form": "saw",
+        "form_type": "past",
+        "is_irregular": true
+      },
+      {
+        "form": "seen",
+        "form_type": "past_participle",
+        "is_irregular": true
+      },
+      {
+        "form": "seeing",
+        "form_type": "present_participle",
+        "is_irregular": false
+      }
+    ],
+    "pronunciations": [
+      {
+        "notation": "IPA",
+        "value": "/siː/",
+        "locale": "en-GB",
+        "accent": "Standard British English",
+        "source_ids": [
+          "src-cambridge-see-2026",
+          "src-cambridge-see-grammar-2026",
+          "src-cambridge-see-learner-2026"
+        ]
+      },
+      {
+        "notation": "IPA",
+        "value": "/siː/",
+        "locale": "en-US",
+        "accent": "General American",
+        "source_ids": [
+          "src-cambridge-see-2026",
+          "src-cambridge-see-grammar-2026",
+          "src-cambridge-see-learner-2026"
+        ]
+      }
+    ],
+    "word_behavior_patterns": [
+      {
+        "pattern": "see + object + bare infinitive",
+        "explanation": "The bare infinitive often presents the observed action as a whole event.",
+        "sense_id": "sen-see-001"
+      },
+      {
+        "pattern": "see + object + -ing",
+        "explanation": "The -ing form often presents an action as ongoing or in progress when observed.",
+        "sense_id": "sen-see-001"
+      },
+      {
+        "pattern": "see + if / whether / question word",
+        "explanation": "Used when checking or discovering information.",
+        "sense_id": "sen-see-002"
+      },
+      {
+        "pattern": "see to it that + clause",
+        "explanation": "Means make sure that something happens.",
+        "sense_id": "sen-see-005"
+      }
+    ]
+  },
   "supplementary": {
     "editorial_notes": [
       "Initial high-utility vocabulary batch. Translation is sense-specific. No corpus rank is claimed."
+    ]
+  },
+  "vocabulary_dossier": {
+    "dossier_version": "1.0.0",
+    "groups": [
+      {
+        "group_id": "identity_spelling",
+        "title": "Identity & Spelling",
+        "purpose": "Identity & Spelling coverage for see; further evidence and content remain outstanding.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial coverage and remaining work",
+            "status": "in_progress",
+            "explanation": "A first pass exists; dedicated expansion and editorial review remain."
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Initial source-informed pass only; this section is not complete."
+      },
+      {
+        "group_id": "meanings_senses",
+        "title": "Meanings & Senses",
+        "purpose": "Meanings & Senses coverage for see; further evidence and content remain outstanding.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial coverage and remaining work",
+            "status": "in_progress",
+            "explanation": "A first pass exists; dedicated expansion and editorial review remain."
+          }
+        ],
+        "content_refs": [
+          {
+            "entity_type": "vocabulary_entry_sense",
+            "id": "sen-see-001",
+            "content_version": 2
+          },
+          {
+            "entity_type": "vocabulary_entry_sense",
+            "id": "sen-see-002",
+            "content_version": 2
+          },
+          {
+            "entity_type": "vocabulary_entry_sense",
+            "id": "sen-see-003",
+            "content_version": 2
+          },
+          {
+            "entity_type": "vocabulary_entry_sense",
+            "id": "sen-see-004",
+            "content_version": 2
+          },
+          {
+            "entity_type": "vocabulary_entry_sense",
+            "id": "sen-see-005",
+            "content_version": 2
+          }
+        ],
+        "explanation": "Initial source-informed pass only; this section is not complete."
+      },
+      {
+        "group_id": "translations",
+        "title": "Translations",
+        "purpose": "Translations coverage for see; further evidence and content remain outstanding.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial coverage and remaining work",
+            "status": "in_progress",
+            "explanation": "A first pass exists; dedicated expansion and editorial review remain."
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Initial source-informed pass only; this section is not complete."
+      },
+      {
+        "group_id": "pronunciation",
+        "title": "Pronunciation",
+        "purpose": "Pronunciation coverage for see; further evidence and content remain outstanding.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial coverage and remaining work",
+            "status": "in_progress",
+            "explanation": "A first pass exists; dedicated expansion and editorial review remain."
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Initial source-informed pass only; this section is not complete."
+      },
+      {
+        "group_id": "word_forms_inflections",
+        "title": "Word Forms & Inflections",
+        "purpose": "Word Forms & Inflections coverage for see; further evidence and content remain outstanding.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial coverage and remaining work",
+            "status": "in_progress",
+            "explanation": "A first pass exists; dedicated expansion and editorial review remain."
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Initial source-informed pass only; this section is not complete."
+      },
+      {
+        "group_id": "grammar_word_patterns",
+        "title": "Grammar & Word Patterns",
+        "purpose": "Grammar & Word Patterns coverage for see; further evidence and content remain outstanding.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial coverage and remaining work",
+            "status": "in_progress",
+            "explanation": "A first pass exists; dedicated expansion and editorial review remain."
+          }
+        ],
+        "content_refs": [
+          {
+            "entity_type": "grammar_pattern",
+            "id": "see-pattern-1",
+            "content_version": 1
+          },
+          {
+            "entity_type": "grammar_pattern",
+            "id": "see-pattern-2",
+            "content_version": 1
+          },
+          {
+            "entity_type": "grammar_pattern",
+            "id": "see-pattern-3",
+            "content_version": 1
+          },
+          {
+            "entity_type": "grammar_pattern",
+            "id": "see-pattern-4",
+            "content_version": 1
+          }
+        ],
+        "explanation": "Initial source-informed pass only; this section is not complete."
+      },
+      {
+        "group_id": "examples_sentence_structure",
+        "title": "Examples & Sentence Structure",
+        "purpose": "Examples & Sentence Structure coverage for see; further evidence and content remain outstanding.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial coverage and remaining work",
+            "status": "in_progress",
+            "explanation": "A first pass exists; dedicated expansion and editorial review remain."
+          }
+        ],
+        "content_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-see-expanded-01",
+            "content_version": 1
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-see-expanded-02",
+            "content_version": 1
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-see-expanded-03",
+            "content_version": 1
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-see-expanded-04",
+            "content_version": 1
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-see-expanded-05",
+            "content_version": 1
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-see-expanded-06",
+            "content_version": 1
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-see-expanded-07",
+            "content_version": 1
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-see-expanded-08",
+            "content_version": 1
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-see-expanded-09",
+            "content_version": 1
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-see-expanded-10",
+            "content_version": 1
+          }
+        ],
+        "explanation": "Initial source-informed pass only; this section is not complete."
+      },
+      {
+        "group_id": "expressions_idioms",
+        "title": "Expressions & Idioms",
+        "purpose": "Expressions & Idioms coverage for see; further evidence and content remain outstanding.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial coverage and remaining work",
+            "status": "in_progress",
+            "explanation": "A first pass exists; dedicated expansion and editorial review remain."
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Initial source-informed pass only; this section is not complete."
+      },
+      {
+        "group_id": "phrasal_verbs",
+        "title": "Phrasal Verbs",
+        "purpose": "Phrasal Verbs coverage for see; further evidence and content remain outstanding.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial coverage and remaining work",
+            "status": "in_progress",
+            "explanation": "A first pass exists; dedicated expansion and editorial review remain."
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Initial source-informed pass only; this section is not complete."
+      },
+      {
+        "group_id": "collocations",
+        "title": "Collocations",
+        "purpose": "Collocations coverage for see; further evidence and content remain outstanding.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial coverage and remaining work",
+            "status": "in_progress",
+            "explanation": "A first pass exists; dedicated expansion and editorial review remain."
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Initial source-informed pass only; this section is not complete."
+      },
+      {
+        "group_id": "word_formation_compounds",
+        "title": "Word Formation & Compounds",
+        "purpose": "Word Formation & Compounds coverage for see; further evidence and content remain outstanding.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial coverage and remaining work",
+            "status": "in_progress",
+            "explanation": "A first pass exists; dedicated expansion and editorial review remain."
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Initial source-informed pass only; this section is not complete."
+      },
+      {
+        "group_id": "semantic_relations",
+        "title": "Semantic Relations",
+        "purpose": "Semantic Relations coverage for see; further evidence and content remain outstanding.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial coverage and remaining work",
+            "status": "in_progress",
+            "explanation": "A first pass exists; dedicated expansion and editorial review remain."
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Initial source-informed pass only; this section is not complete."
+      },
+      {
+        "group_id": "homophones_confusables",
+        "title": "Homophones & Confusables",
+        "purpose": "Homophones & Confusables coverage for see; further evidence and content remain outstanding.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial coverage and remaining work",
+            "status": "in_progress",
+            "explanation": "A first pass exists; dedicated expansion and editorial review remain."
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Initial source-informed pass only; this section is not complete."
+      },
+      {
+        "group_id": "usage_register",
+        "title": "Usage & Register",
+        "purpose": "Usage & Register coverage for see; further evidence and content remain outstanding.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial coverage and remaining work",
+            "status": "in_progress",
+            "explanation": "A first pass exists; dedicated expansion and editorial review remain."
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Initial source-informed pass only; this section is not complete."
+      },
+      {
+        "group_id": "regional_usage",
+        "title": "Regional Usage",
+        "purpose": "Regional Usage coverage for see; further evidence and content remain outstanding.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial coverage and remaining work",
+            "status": "in_progress",
+            "explanation": "A first pass exists; dedicated expansion and editorial review remain."
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Initial source-informed pass only; this section is not complete."
+      },
+      {
+        "group_id": "domain_specific_usage",
+        "title": "Domain-Specific Usage",
+        "purpose": "Domain-Specific Usage coverage for see; further evidence and content remain outstanding.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial coverage and remaining work",
+            "status": "in_progress",
+            "explanation": "A first pass exists; dedicated expansion and editorial review remain."
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Initial source-informed pass only; this section is not complete."
+      },
+      {
+        "group_id": "etymology_history",
+        "title": "Etymology & Historical Usage",
+        "purpose": "Etymology & Historical Usage coverage for see; further evidence and content remain outstanding.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial coverage and remaining work",
+            "status": "in_progress",
+            "explanation": "A first pass exists; dedicated expansion and editorial review remain."
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Initial source-informed pass only; this section is not complete."
+      },
+      {
+        "group_id": "culture_sensitive_usage",
+        "title": "Culture & Sensitive Usage",
+        "purpose": "Culture & Sensitive Usage coverage for see; further evidence and content remain outstanding.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial coverage and remaining work",
+            "status": "in_progress",
+            "explanation": "A first pass exists; dedicated expansion and editorial review remain."
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Initial source-informed pass only; this section is not complete."
+      },
+      {
+        "group_id": "common_mistakes",
+        "title": "Common Mistakes",
+        "purpose": "Common Mistakes coverage for see; further evidence and content remain outstanding.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial coverage and remaining work",
+            "status": "in_progress",
+            "explanation": "A first pass exists; dedicated expansion and editorial review remain."
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Initial source-informed pass only; this section is not complete."
+      },
+      {
+        "group_id": "learning_support",
+        "title": "Learning Support",
+        "purpose": "Learning Support coverage for see; further evidence and content remain outstanding.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial coverage and remaining work",
+            "status": "in_progress",
+            "explanation": "A first pass exists; dedicated expansion and editorial review remain."
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Initial source-informed pass only; this section is not complete."
+      }
+    ],
+    "overall_notes": [
+      "Initial source-informed expansion only. All twenty groups remain in progress and require dedicated work and review."
     ]
   }
 }
