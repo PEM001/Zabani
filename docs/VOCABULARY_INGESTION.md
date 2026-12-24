@@ -191,3 +191,8 @@ The manual workflow `.github/workflows/persian-translation-pilot.yml` runs a bou
 ### Disk-backed translation at million-task scale
 
 The Persian translation worker builds a temporary SQLite index on local disk rather than loading the full queue and all completed task IDs into Python memory. Queue task payloads and completed IDs are indexed on disk; tasks are then read in deterministic queue order and written incrementally. On restart, the worker scans the existing output and reconstructs the completed-ID index, rejecting unknown or duplicate IDs before making further provider calls. The temporary index is discarded after the run; the JSONL output remains the durable resume record. This reduces RAM pressure, but requires free disk space for a SQLite copy of the queue and index. Provider calls remain opt-in, rate-limited and potentially billable; outputs remain machine drafts requiring human review.
+
+
+### Disk-backed translation submission validation
+
+The submission validator also builds a temporary SQLite index of queue task IDs and source payloads, then streams submissions directly into the validated JSONL output. It does not retain the 1.5-million-task queue or all accepted translations in RAM. Duplicate and unknown submissions are detected through indexed lookups. The report retains up to 1,000 detailed issue examples and includes the total invalid-row count plus an `issues_truncated` flag, preventing malformed large batches from exhausting memory. Structural validation still cannot judge semantic translation accuracy; every accepted row remains review data and canonical promotion stays blocked.
