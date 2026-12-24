@@ -32,13 +32,13 @@
     }
   },
   "primary": {
-    "text": "I have a week.",
+    "text": "We have a test next week.",
     "target_language": "en",
     "translations": [
       {
         "language": "fa-IR",
-        "text": "من یک هفته دارم.",
-        "translation_style": "learner_friendly"
+        "text": "هفتهٔ آینده امتحان داریم.",
+        "translation_style": "natural"
       }
     ],
     "cefr": "A1",
