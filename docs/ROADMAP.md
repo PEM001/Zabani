@@ -63,7 +63,7 @@ Batch size will be selected from measured validation and review throughput. We w
 
 - [x] Canonical vocabulary registry with normalized duplicate keys and homograph identity support.
 - [x] Generated vocabulary statistics and CI freshness/duplicate checks.
-- [ ] Expand the vocabulary dossier contract to cover all 20 reference groups and their section-level coverage.
+- [x] Expand the vocabulary dossier contract to cover all 20 reference groups and their section-level coverage.
 
 ## Vocabulary dossier milestone
 - [x] Define the 20-group vocabulary dossier schema and attach it to vocabulary entries.
