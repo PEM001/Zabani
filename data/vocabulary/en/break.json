@@ -2,7 +2,7 @@
   "id": "voc-en-break-0001",
   "entity_type": "vocabulary_entry",
   "schema_version": "1.0.0",
-  "content_version": 2,
+  "content_version": 3,
   "lifecycle_status": "draft",
   "created_at": "2026-12-23T00:00:00Z",
   "updated_at": "2026-12-24T00:00:00Z",
@@ -230,7 +230,7 @@
         ],
         "example_policy": {
           "target_count": 3,
-          "actual_count": 2,
+          "actual_count": 1,
           "coverage_status": "in_progress",
           "distribution": {
             "A1": 0,
@@ -242,10 +242,6 @@
           }
         },
         "example_refs": [
-          {
-            "entity_type": "example",
-            "id": "ex-en-break-b2-0002"
-          },
           {
             "entity_type": "example",
             "id": "ex-en-break-b2-0002"
@@ -315,7 +311,8 @@
       "Break a promise/rule and break a record are distinct learner-relevant extensions and are kept as separate senses.",
       "Break for lunch and take a break are different grammatical patterns: verb + for phrase versus take + noun phrase.",
       "The past tense is broke; the past participle is broken.",
-      "No frequency rank, etymology, or unsupported regional claim is asserted."
+      "No frequency rank, etymology, or unsupported regional claim is asserted.",
+      "Structural audit correction: removed 1 duplicate sense-to-example references; unique example links retained and per-sense actual counts synchronized. This does not constitute editorial approval or completeness."
     ]
   },
   "vocabulary_dossier": {
