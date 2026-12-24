@@ -1,0 +1,173 @@
+{
+  "id": "ex-en-car-rail-0007",
+  "entity_type": "example",
+  "schema_version": "1.0.0",
+  "content_version": 1,
+  "lifecycle_status": "draft",
+  "created_at": "2026-12-24T00:00:00Z",
+  "updated_at": "2026-12-24T00:00:00Z",
+  "language_context": {
+    "target_language": "en",
+    "supported_explanation_languages": [
+      "fa-IR"
+    ]
+  },
+  "provenance": {
+    "created_by": "Zabani editorial seed",
+    "sources": [],
+    "review": {
+      "review_status": "not_reviewed",
+      "notes": "Original editorial example; pending linguistic, domain and pedagogical review."
+    }
+  },
+  "coverage": {
+    "educational": {
+      "status": "in_progress"
+    },
+    "research": {
+      "status": "not_researched"
+    },
+    "publication_readiness": {
+      "status": "not_started"
+    }
+  },
+  "primary": {
+    "text": "The damaged car was detached from the rest of the train.",
+    "target_language": "en",
+    "translations": [
+      {
+        "language": "fa-IR",
+        "text": "واگن آسیب‌دیده از بقیهٔ قطار جدا شد.",
+        "translation_style": "natural"
+      }
+    ],
+    "cefr": "B2",
+    "difficulty": "challenging",
+    "sense_refs": [
+      {
+        "entry_id": "voc-en-car-0001",
+        "sense_id": "sen-car-noun-002"
+      }
+    ]
+  },
+  "details": {
+    "tokens": [
+      {
+        "token_id": "tok-ex-en-car-rail-0007-1",
+        "surface": "The",
+        "normalized": "the",
+        "sequence": 0,
+        "start_offset": 0,
+        "end_offset": 3,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-rail-0007-2",
+        "surface": "damaged",
+        "normalized": "damaged",
+        "sequence": 1,
+        "start_offset": 4,
+        "end_offset": 11,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-rail-0007-3",
+        "surface": "car",
+        "normalized": "car",
+        "sequence": 2,
+        "start_offset": 12,
+        "end_offset": 15,
+        "token_kind": "word",
+        "vocabulary_ref": {
+          "entity_type": "vocabulary_entry",
+          "id": "voc-en-car-0001"
+        },
+        "sense_ref": {
+          "entry_id": "voc-en-car-0001",
+          "sense_id": "sen-car-noun-002"
+        }
+      },
+      {
+        "token_id": "tok-ex-en-car-rail-0007-4",
+        "surface": "was",
+        "normalized": "was",
+        "sequence": 3,
+        "start_offset": 16,
+        "end_offset": 19,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-rail-0007-5",
+        "surface": "detached",
+        "normalized": "detached",
+        "sequence": 4,
+        "start_offset": 20,
+        "end_offset": 28,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-rail-0007-6",
+        "surface": "from",
+        "normalized": "from",
+        "sequence": 5,
+        "start_offset": 29,
+        "end_offset": 33,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-rail-0007-7",
+        "surface": "the",
+        "normalized": "the",
+        "sequence": 6,
+        "start_offset": 34,
+        "end_offset": 37,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-rail-0007-8",
+        "surface": "rest",
+        "normalized": "rest",
+        "sequence": 7,
+        "start_offset": 38,
+        "end_offset": 42,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-rail-0007-9",
+        "surface": "of",
+        "normalized": "of",
+        "sequence": 8,
+        "start_offset": 43,
+        "end_offset": 45,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-rail-0007-10",
+        "surface": "the",
+        "normalized": "the",
+        "sequence": 9,
+        "start_offset": 46,
+        "end_offset": 49,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-rail-0007-11",
+        "surface": "train",
+        "normalized": "train",
+        "sequence": 10,
+        "start_offset": 50,
+        "end_offset": 55,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-rail-0007-12",
+        "surface": ".",
+        "sequence": 11,
+        "start_offset": 55,
+        "end_offset": 56,
+        "token_kind": "punctuation"
+      }
+    ]
+  },
+  "supplementary": {}
+}
