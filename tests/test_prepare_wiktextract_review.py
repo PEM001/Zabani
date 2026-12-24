@@ -59,7 +59,7 @@ class ReviewPreparationTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
             source, output, summary = root / "in.jsonl", root / "out.jsonl", root / "summary.json"
-            source.write_text(json.dumps(candidate()) + "\\n" + json.dumps(candidate()) + "\\n", encoding="utf-8")
+            source.write_text(json.dumps(candidate()) + "\n" + json.dumps(candidate()) + "\n", encoding="utf-8")
             import subprocess, sys
             result = subprocess.run([sys.executable, str(MODULE_PATH), "--input", str(source),
                                      "--output", str(output), "--summary", str(summary)],
