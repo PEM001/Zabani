@@ -32,13 +32,13 @@
     }
   },
   "primary": {
-    "text": "I answer every day.",
+    "text": "Please answer the question.",
     "target_language": "en",
     "translations": [
       {
         "language": "fa-IR",
-        "text": "من هر روز پاسخ دادن.",
-        "translation_style": "learner_friendly"
+        "text": "لطفاً به سؤال پاسخ بده.",
+        "translation_style": "natural"
       }
     ],
     "cefr": "A1",
