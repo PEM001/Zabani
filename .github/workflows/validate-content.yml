@@ -8,7 +8,9 @@ on:
       - "schemas/**"
       - "data/**"
       - "tools/validate_content.py"
+      - "tools/audit_vocabulary_completeness.py"
       - "tools/build_vocabulary_index.py"
+      - "tools/audit_vocabulary_completeness.py"
       - "requirements-dev.txt"
       - ".github/workflows/validate-content.yml"
   pull_request:
