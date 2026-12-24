@@ -1,0 +1,217 @@
+{
+  "id": "ex-en-car-b2-0005",
+  "entity_type": "example",
+  "schema_version": "1.0.0",
+  "content_version": 1,
+  "lifecycle_status": "draft",
+  "created_at": "2026-12-24T00:00:00Z",
+  "updated_at": "2026-12-24T00:00:00Z",
+  "language_context": {
+    "target_language": "en",
+    "supported_explanation_languages": [
+      "fa-IR"
+    ]
+  },
+  "provenance": {
+    "created_by": "Zabani editorial seed",
+    "sources": [],
+    "review": {
+      "review_status": "not_reviewed",
+      "notes": "Original editorial example; pending linguistic and pedagogical review."
+    }
+  },
+  "coverage": {
+    "educational": {
+      "status": "in_progress"
+    },
+    "research": {
+      "status": "not_researched"
+    },
+    "publication_readiness": {
+      "status": "not_started"
+    }
+  },
+  "primary": {
+    "text": "By the time the emergency services arrived, the car had been moved off the road.",
+    "target_language": "en",
+    "translations": [
+      {
+        "language": "fa-IR",
+        "text": "تا زمانی که نیروهای امدادی رسیدند، ماشین را از جاده کنار برده بودند.",
+        "translation_style": "natural"
+      }
+    ],
+    "cefr": "B2",
+    "difficulty": "challenging",
+    "sense_refs": [
+      {
+        "entry_id": "voc-en-car-0001",
+        "sense_id": "sen-car-noun-001"
+      }
+    ]
+  },
+  "details": {
+    "tokens": [
+      {
+        "token_id": "tok-ex-en-car-b2-0005-1",
+        "surface": "By",
+        "normalized": "by",
+        "sequence": 0,
+        "start_offset": 0,
+        "end_offset": 2,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-b2-0005-2",
+        "surface": "the",
+        "normalized": "the",
+        "sequence": 1,
+        "start_offset": 3,
+        "end_offset": 6,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-b2-0005-3",
+        "surface": "time",
+        "normalized": "time",
+        "sequence": 2,
+        "start_offset": 7,
+        "end_offset": 11,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-b2-0005-4",
+        "surface": "the",
+        "normalized": "the",
+        "sequence": 3,
+        "start_offset": 12,
+        "end_offset": 15,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-b2-0005-5",
+        "surface": "emergency",
+        "normalized": "emergency",
+        "sequence": 4,
+        "start_offset": 16,
+        "end_offset": 25,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-b2-0005-6",
+        "surface": "services",
+        "normalized": "services",
+        "sequence": 5,
+        "start_offset": 26,
+        "end_offset": 34,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-b2-0005-7",
+        "surface": "arrived",
+        "normalized": "arrived",
+        "sequence": 6,
+        "start_offset": 35,
+        "end_offset": 42,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-b2-0005-8",
+        "surface": ",",
+        "sequence": 7,
+        "start_offset": 42,
+        "end_offset": 43,
+        "token_kind": "punctuation"
+      },
+      {
+        "token_id": "tok-ex-en-car-b2-0005-9",
+        "surface": "the",
+        "normalized": "the",
+        "sequence": 8,
+        "start_offset": 44,
+        "end_offset": 47,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-b2-0005-10",
+        "surface": "car",
+        "normalized": "car",
+        "sequence": 9,
+        "start_offset": 48,
+        "end_offset": 51,
+        "token_kind": "word",
+        "vocabulary_ref": {
+          "entity_type": "vocabulary_entry",
+          "id": "voc-en-car-0001"
+        },
+        "sense_ref": {
+          "entry_id": "voc-en-car-0001",
+          "sense_id": "sen-car-noun-001"
+        }
+      },
+      {
+        "token_id": "tok-ex-en-car-b2-0005-11",
+        "surface": "had",
+        "normalized": "had",
+        "sequence": 10,
+        "start_offset": 52,
+        "end_offset": 55,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-b2-0005-12",
+        "surface": "been",
+        "normalized": "been",
+        "sequence": 11,
+        "start_offset": 56,
+        "end_offset": 60,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-b2-0005-13",
+        "surface": "moved",
+        "normalized": "moved",
+        "sequence": 12,
+        "start_offset": 61,
+        "end_offset": 66,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-b2-0005-14",
+        "surface": "off",
+        "normalized": "off",
+        "sequence": 13,
+        "start_offset": 67,
+        "end_offset": 70,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-b2-0005-15",
+        "surface": "the",
+        "normalized": "the",
+        "sequence": 14,
+        "start_offset": 71,
+        "end_offset": 74,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-b2-0005-16",
+        "surface": "road",
+        "normalized": "road",
+        "sequence": 15,
+        "start_offset": 75,
+        "end_offset": 79,
+        "token_kind": "word"
+      },
+      {
+        "token_id": "tok-ex-en-car-b2-0005-17",
+        "surface": ".",
+        "sequence": 16,
+        "start_offset": 79,
+        "end_offset": 80,
+        "token_kind": "punctuation"
+      }
+    ]
+  },
+  "supplementary": {}
+}
