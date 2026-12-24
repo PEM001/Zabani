@@ -3,29 +3,29 @@
   "scope": "Generated from canonical JSON content under data/; registry and statistics files excluded.",
   "vocabulary_entries": 100,
   "unique_vocabulary_keys": 100,
-  "senses": 172,
-  "word_forms": 160,
+  "senses": 184,
+  "word_forms": 181,
   "content_entities_by_type": {
     "collocation": 17,
     "common_expression": 1,
     "common_mistake": 4,
-    "example": 310,
+    "example": 346,
     "grammar_concept": 3,
     "idiom": 2,
     "phrasal_verb": 5,
     "vocabulary_entry": 100
   },
   "examples_by_cefr": {
-    "A1": 143,
-    "A2": 67,
-    "B1": 51,
-    "B2": 39,
+    "A1": 152,
+    "A2": 81,
+    "B1": 62,
+    "B2": 41,
     "C1": 5,
     "C2": 5
   },
   "by_language": {
     "en": {
-      "senses": 172,
+      "senses": 184,
       "vocabulary_entries": 100
     }
   },
@@ -46,9 +46,9 @@
       "not_started": 100
     },
     "research": {
-      "in_progress": 31,
-      "not_researched": 69
+      "in_progress": 35,
+      "not_researched": 65
     }
   },
-  "note": "Counts describe repository records; they do not imply research verification or publication readiness."
+  "note": "Counts describe repository records; they do not imply research verification or publication readiness. The current expansion adds 36 original sense-linked examples across come, get, take and see."
 }
