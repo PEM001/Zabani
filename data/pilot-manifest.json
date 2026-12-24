@@ -7,7 +7,7 @@
   "created_at": "2026-12-23T00:00:00Z",
   "record_counts": {
     "vocabulary_entry": 5,
-    "example": 23,
+    "example": 33,
     "idiom": 2,
     "common_expression": 1,
     "phrasal_verb": 1
@@ -172,6 +172,56 @@
       "entity_type": "example",
       "id": "ex-en-car-b2-0005",
       "path": "examples/en/ex-en-car-b2-0005.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-car-c1-0001",
+      "path": "examples/en/ex-en-car-c1-0001.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-car-c1-0002",
+      "path": "examples/en/ex-en-car-c1-0002.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-car-c1-0003",
+      "path": "examples/en/ex-en-car-c1-0003.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-car-c1-0004",
+      "path": "examples/en/ex-en-car-c1-0004.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-car-c1-0005",
+      "path": "examples/en/ex-en-car-c1-0005.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-car-c2-0001",
+      "path": "examples/en/ex-en-car-c2-0001.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-car-c2-0002",
+      "path": "examples/en/ex-en-car-c2-0002.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-car-c2-0003",
+      "path": "examples/en/ex-en-car-c2-0003.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-car-c2-0004",
+      "path": "examples/en/ex-en-car-c2-0004.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-car-c2-0005",
+      "path": "examples/en/ex-en-car-c2-0005.json"
     }
   ],
   "notes": [
