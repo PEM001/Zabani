@@ -18,6 +18,9 @@ on:
       - "schemas/**"
       - "data/**"
       - "tools/validate_content.py"
+      - "tools/ingest_vocabulary.py"
+      - "tools/import_wiktextract.py"
+      - "tests/**"
       - "requirements-dev.txt"
       - ".github/workflows/validate-content.yml"
   workflow_dispatch:

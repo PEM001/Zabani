@@ -50,3 +50,23 @@ The output directory must be empty. Each record gets a deterministic UUIDv5 iden
 6. **Promotion:** a separate explicit promotion command will update canonical files and regenerate all indexes/manifests only after validation.
 
 Bulk ingestion must never silently turn a seed record into a completed learner dossier.
+
+
+## Wiktextract / Wiktionary source adapter
+
+The adapter `tools/import_wiktextract.py` reads an already downloaded Wiktextract JSONL or JSONL.GZ file incrementally and emits attributed lexical-candidate JSONL. It keeps entries whose language is English and whose POS is mapped, and preserves available glosses, tags, examples, IPA/audio metadata, inflection forms, lexical relations and etymology text.
+
+Download information and dataset formats: [Kaikki raw data](https://kaikki.org/dictionary/rawdata.html) and [Wiktextract documentation](https://github.com/tatuylonen/wiktextract). The full English-Wiktionary extract is large; download it to local storage and process it incrementally rather than committing the dump to Git.
+
+Example:
+
+```bash
+python tools/import_wiktextract.py \
+  --input /data/enwiktionary.jsonl.gz \
+  --output build/staging/wiktextract-en.jsonl \
+  --limit 1000
+```
+
+For a small smoke test, add `--word` with a known headword. The adapter does not download data, call an LLM, translate into Persian, or write canonical Zabani entries. Each output candidate carries Wiktionary source-page attribution and a CC BY-SA 4.0 license notice. Review the applicable license and attribution obligations before redistribution or canonical promotion; share-alike material must not be silently relicensed as proprietary or represented as original Zabani content.
+
+The output is a research/enrichment input, not a publication-ready dictionary entry. Definitions, examples and etymologies remain source-derived and unreviewed. Persian translations are explicitly marked missing. Audio URLs are metadata only and are not downloaded.
