@@ -2,10 +2,10 @@
   "id": "voc-en-finish-0001",
   "entity_type": "vocabulary_entry",
   "schema_version": "1.0.0",
-  "content_version": 1,
+  "content_version": 2,
   "lifecycle_status": "draft",
   "created_at": "2026-12-24T00:00:00Z",
-  "updated_at": "2026-12-24T00:00:00Z",
+  "updated_at": "2026-12-24T17:00:00Z",
   "language_context": {
     "target_language": "en",
     "supported_explanation_languages": [
@@ -13,25 +13,42 @@
     ]
   },
   "provenance": {
-    "created_by": "Zabani editorial seed",
-    "sources": [],
+    "created_by": "Zabani editorial",
+    "sources": [
+      {
+        "source_id": "src-cambridge-finish-2026",
+        "source_type": "dictionary",
+        "title": "Cambridge Dictionary: finish",
+        "author_or_publisher": "Cambridge University Press",
+        "url": "https://dictionary.cambridge.org/dictionary/english/finish",
+        "accessed_at": "2026-12-24T17:00:00Z"
+      },
+      {
+        "source_id": "src-cambridge-verb-forms-2026",
+        "source_type": "dictionary",
+        "title": "Cambridge Grammar: verbs—basic forms",
+        "author_or_publisher": "Cambridge University Press",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/verbs-forms",
+        "accessed_at": "2026-12-24T17:00:00Z"
+      }
+    ],
     "review": {
       "review_status": "not_reviewed",
-      "notes": "Draft seed; linguistic and reference verification required."
+      "notes": "Cambridge dictionary and verb-form reference consulted; original examples are editorially authored. Independent review and corpus verification remain outstanding."
     }
   },
   "coverage": {
     "educational": {
       "status": "in_progress",
-      "notes": "Core sense, Persian gloss, part of speech and linked example supplied; full dossier content remains incomplete."
+      "notes": "Five senses, Persian glosses, pronunciation, regular verb forms, grammar patterns and six original sense-linked examples expanded. Phraseology, collocations, exercises, common-error coverage and editorial review remain."
     },
     "research": {
-      "status": "not_researched",
-      "notes": "No dictionary/corpus evidence; frequency and etymology not asserted."
+      "status": "in_progress",
+      "notes": "Cambridge dictionary and verb-form reference consulted; corpus frequency, etymology and wider regional research are not asserted."
     },
     "publication_readiness": {
       "status": "not_started",
-      "notes": "Not reviewed or approved."
+      "notes": "Draft only; not independently reviewed or approved."
     }
   },
   "primary": {
@@ -45,18 +62,18 @@
         "part_of_speech": [
           "verb"
         ],
-        "definition": "A verb expressing the action of تمام کردن.",
+        "definition": "To complete an activity, task, or process, or reach its end.",
         "translations": [
           {
             "language": "fa-IR",
-            "text": "تمام کردن"
+            "text": "تمام کردن؛ به پایان رساندن؛ تمام شدن"
           }
         ],
         "register": [
           "neutral"
         ],
         "countability": "not_applicable",
-        "transitivity": "unknown",
+        "transitivity": "both",
         "comparability": "not_applicable",
         "educational_priority": "essential",
         "cefr_relevance": [
@@ -65,10 +82,10 @@
         ],
         "example_policy": {
           "target_count": 20,
-          "actual_count": 1,
+          "actual_count": 2,
           "coverage_status": "in_progress",
           "distribution": {
-            "A1": 1,
+            "A1": 2,
             "A2": 0,
             "B1": 0,
             "B2": 0,
@@ -79,16 +96,329 @@
         "example_refs": [
           {
             "entity_type": "example",
-            "id": "ex-en-finish-a1-0001"
+            "id": "ex-en-finish-deep-01"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-finish-deep-02"
+          }
+        ],
+        "source_ids": [
+          "src-cambridge-finish-2026",
+          "src-cambridge-verb-forms-2026"
+        ]
+      },
+      {
+        "sense_id": "sen-finish-002",
+        "display_order": 2,
+        "part_of_speech": [
+          "verb"
+        ],
+        "definition": "To eat, drink, or use all of something so that none remains.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "تمام کردن؛ تا آخر خوردن یا نوشیدن"
+          }
+        ],
+        "register": [
+          "neutral"
+        ],
+        "countability": "not_applicable",
+        "transitivity": "transitive",
+        "comparability": "not_applicable",
+        "educational_priority": "high",
+        "cefr_relevance": [
+          "B1"
+        ],
+        "example_policy": {
+          "target_count": 10,
+          "actual_count": 1,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 0,
+            "A2": 0,
+            "B1": 1,
+            "B2": 0,
+            "C1": 0,
+            "C2": 0
+          }
+        },
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-finish-deep-03"
+          }
+        ],
+        "source_ids": [
+          "src-cambridge-finish-2026",
+          "src-cambridge-verb-forms-2026"
+        ]
+      },
+      {
+        "sense_id": "sen-finish-003",
+        "display_order": 3,
+        "part_of_speech": [
+          "verb"
+        ],
+        "definition": "To apply the final surface treatment to wood or another material.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "پرداخت نهایی کردن؛ روکش یا جلای نهایی زدن"
+          }
+        ],
+        "register": [
+          "neutral"
+        ],
+        "countability": "not_applicable",
+        "transitivity": "transitive",
+        "comparability": "not_applicable",
+        "educational_priority": "high",
+        "cefr_relevance": [
+          "B2"
+        ],
+        "example_policy": {
+          "target_count": 10,
+          "actual_count": 1,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 0,
+            "A2": 0,
+            "B1": 0,
+            "B2": 1,
+            "C1": 0,
+            "C2": 0
+          }
+        },
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-finish-deep-04"
+          }
+        ],
+        "source_ids": [
+          "src-cambridge-finish-2026",
+          "src-cambridge-verb-forms-2026"
+        ]
+      },
+      {
+        "sense_id": "sen-finish-004",
+        "display_order": 4,
+        "part_of_speech": [
+          "noun"
+        ],
+        "definition": "The end of a race, event, or other activity, especially its final stage.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "خط پایان؛ پایان؛ بخش پایانی"
+          }
+        ],
+        "register": [
+          "neutral"
+        ],
+        "countability": "countable",
+        "transitivity": "not_applicable",
+        "comparability": "not_applicable",
+        "educational_priority": "high",
+        "cefr_relevance": [
+          "B1"
+        ],
+        "example_policy": {
+          "target_count": 10,
+          "actual_count": 1,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 0,
+            "A2": 0,
+            "B1": 1,
+            "B2": 0,
+            "C1": 0,
+            "C2": 0
+          }
+        },
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-finish-deep-05"
+          }
+        ],
+        "source_ids": [
+          "src-cambridge-finish-2026",
+          "src-cambridge-verb-forms-2026"
+        ]
+      },
+      {
+        "sense_id": "sen-finish-005",
+        "display_order": 5,
+        "part_of_speech": [
+          "noun"
+        ],
+        "definition": "The appearance or final protective/decorative coating of a surface.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "پرداخت نهایی؛ جلای سطح؛ پوشش نهایی"
+          }
+        ],
+        "register": [
+          "neutral"
+        ],
+        "countability": "countable",
+        "transitivity": "not_applicable",
+        "comparability": "not_applicable",
+        "educational_priority": "high",
+        "cefr_relevance": [
+          "B2"
+        ],
+        "example_policy": {
+          "target_count": 10,
+          "actual_count": 1,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 0,
+            "A2": 0,
+            "B1": 0,
+            "B2": 1,
+            "C1": 0,
+            "C2": 0
+          }
+        },
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-finish-deep-06"
+          }
+        ],
+        "source_ids": [
+          "src-cambridge-finish-2026",
+          "src-cambridge-verb-forms-2026"
+        ]
+      }
+    ]
+  },
+  "details": {
+    "word_forms": [
+      {
+        "form": "finish",
+        "form_type": "base",
+        "is_irregular": false
+      },
+      {
+        "form": "finishes",
+        "form_type": "third_person_singular",
+        "is_irregular": false
+      },
+      {
+        "form": "finished",
+        "form_type": "past",
+        "is_irregular": false
+      },
+      {
+        "form": "finished",
+        "form_type": "past_participle",
+        "is_irregular": false
+      },
+      {
+        "form": "finishing",
+        "form_type": "present_participle",
+        "is_irregular": false
+      }
+    ],
+    "pronunciations": [
+      {
+        "notation": "IPA",
+        "value": "/ˈfɪn.ɪʃ/",
+        "locale": "en-GB",
+        "accent": "Standard British English",
+        "source_ids": [
+          "src-cambridge-finish-2026"
+        ]
+      },
+      {
+        "notation": "IPA",
+        "value": "/ˈfɪn.ɪʃ/",
+        "locale": "en-US",
+        "accent": "General American",
+        "source_ids": [
+          "src-cambridge-finish-2026"
+        ]
+      }
+    ],
+    "word_behavior_patterns": [
+      {
+        "pattern": "finish + noun",
+        "explanation": "Complete a task, activity, or piece of work.",
+        "sense_id": "sen-finish-001",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-finish-deep-01"
+          }
+        ]
+      },
+      {
+        "pattern": "finish + -ing",
+        "explanation": "Complete an activity expressed by an -ing form.",
+        "sense_id": "sen-finish-001",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-finish-deep-02"
+          }
+        ]
+      },
+      {
+        "pattern": "finish + food/drink",
+        "explanation": "Consume the remaining amount.",
+        "sense_id": "sen-finish-002",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-finish-deep-03"
+          }
+        ]
+      },
+      {
+        "pattern": "finish + object + with + noun",
+        "explanation": "End an event or performance using something as its final part.",
+        "sense_id": "sen-finish-001",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-finish-deep-02"
+          }
+        ]
+      },
+      {
+        "pattern": "finish + wood/surface",
+        "explanation": "Apply a final protective or decorative treatment.",
+        "sense_id": "sen-finish-003",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-finish-deep-04"
+          }
+        ]
+      },
+      {
+        "pattern": "a close/exciting finish",
+        "explanation": "Describe the final stage of a race or contest.",
+        "sense_id": "sen-finish-004",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-finish-deep-05"
           }
         ]
       }
     ]
   },
-  "details": {},
   "supplementary": {
     "editorial_notes": [
-      "Initial core entry only; pronunciation, extended senses, collocations and research sources remain to be added."
+      "Finish is used for completing activities, consuming something completely, and applying a final surface treatment; the noun also refers to the end of a race or the appearance of a surface.",
+      "Examples and Persian translations are original Zabani editorial content. No corpus frequency or etymology is asserted."
     ]
   },
   "vocabulary_dossier": {
@@ -97,171 +427,457 @@
       {
         "group_id": "identity_spelling",
         "title": "Identity & Spelling",
-        "purpose": "Identity & Spelling",
+        "purpose": "Source-informed initial coverage added; depth and independent review remain.",
         "status": "in_progress",
-        "subtopics": [],
-        "content_refs": []
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial source-informed coverage",
+            "status": "in_progress",
+            "explanation": "Draft material added in this pass; independent review and further depth remain.",
+            "content_refs": []
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Initial source-informed draft material exists; this section is not complete and still requires review or expansion.",
+        "source_ids": [
+          "src-cambridge-finish-2026",
+          "src-cambridge-verb-forms-2026"
+        ]
       },
       {
         "group_id": "meanings_senses",
         "title": "Meanings & Senses",
-        "purpose": "Meanings & Senses",
+        "purpose": "Source-informed initial coverage added; depth and independent review remain.",
         "status": "in_progress",
-        "subtopics": [],
-        "content_refs": []
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial source-informed coverage",
+            "status": "in_progress",
+            "explanation": "Draft material added in this pass; independent review and further depth remain.",
+            "content_refs": []
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Initial source-informed draft material exists; this section is not complete and still requires review or expansion.",
+        "source_ids": [
+          "src-cambridge-finish-2026",
+          "src-cambridge-verb-forms-2026"
+        ]
       },
       {
         "group_id": "translations",
         "title": "Translations",
-        "purpose": "Translations",
+        "purpose": "Source-informed initial coverage added; depth and independent review remain.",
         "status": "in_progress",
-        "subtopics": [],
-        "content_refs": []
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial source-informed coverage",
+            "status": "in_progress",
+            "explanation": "Draft material added in this pass; independent review and further depth remain.",
+            "content_refs": []
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Initial source-informed draft material exists; this section is not complete and still requires review or expansion.",
+        "source_ids": [
+          "src-cambridge-finish-2026",
+          "src-cambridge-verb-forms-2026"
+        ]
       },
       {
         "group_id": "pronunciation",
         "title": "Pronunciation",
-        "purpose": "Pronunciation",
-        "status": "not_started",
-        "subtopics": [],
-        "content_refs": []
+        "purpose": "Source-informed initial coverage added; depth and independent review remain.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial source-informed coverage",
+            "status": "in_progress",
+            "explanation": "Draft material added in this pass; independent review and further depth remain.",
+            "content_refs": []
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Initial source-informed draft material exists; this section is not complete and still requires review or expansion.",
+        "source_ids": [
+          "src-cambridge-finish-2026",
+          "src-cambridge-verb-forms-2026"
+        ]
       },
       {
         "group_id": "word_forms_inflections",
         "title": "Word Forms & Inflections",
-        "purpose": "Word Forms & Inflections",
-        "status": "not_started",
-        "subtopics": [],
-        "content_refs": []
+        "purpose": "Source-informed initial coverage added; depth and independent review remain.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial source-informed coverage",
+            "status": "in_progress",
+            "explanation": "Draft material added in this pass; independent review and further depth remain.",
+            "content_refs": []
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Initial source-informed draft material exists; this section is not complete and still requires review or expansion.",
+        "source_ids": [
+          "src-cambridge-finish-2026",
+          "src-cambridge-verb-forms-2026"
+        ]
       },
       {
         "group_id": "grammar_word_patterns",
         "title": "Grammar & Word Patterns",
-        "purpose": "Grammar & Word Patterns",
+        "purpose": "Source-informed initial coverage added; depth and independent review remain.",
         "status": "in_progress",
-        "subtopics": [],
-        "content_refs": []
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial source-informed coverage",
+            "status": "in_progress",
+            "explanation": "Draft material added in this pass; independent review and further depth remain.",
+            "content_refs": []
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Initial source-informed draft material exists; this section is not complete and still requires review or expansion.",
+        "source_ids": [
+          "src-cambridge-finish-2026",
+          "src-cambridge-verb-forms-2026"
+        ]
       },
       {
         "group_id": "examples_sentence_structure",
         "title": "Examples & Sentence Structure",
-        "purpose": "Examples & Sentence Structure",
+        "purpose": "Source-informed initial coverage added; depth and independent review remain.",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial source-informed coverage",
+            "status": "in_progress",
+            "explanation": "Draft material added in this pass; independent review and further depth remain.",
+            "content_refs": []
+          }
+        ],
         "content_refs": [
           {
             "entity_type": "example",
-            "id": "ex-en-finish-a1-0001"
+            "id": "ex-en-finish-deep-01",
+            "content_version": 1
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-finish-deep-02",
+            "content_version": 1
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-finish-deep-03",
+            "content_version": 1
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-finish-deep-04",
+            "content_version": 1
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-finish-deep-05",
+            "content_version": 1
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-finish-deep-06",
+            "content_version": 1
           }
+        ],
+        "explanation": "Initial source-informed draft material exists; this section is not complete and still requires review or expansion.",
+        "source_ids": [
+          "src-cambridge-finish-2026",
+          "src-cambridge-verb-forms-2026"
         ]
       },
       {
         "group_id": "expressions_idioms",
         "title": "Expressions & Idioms",
         "purpose": "Expressions & Idioms",
-        "status": "not_started",
-        "subtopics": [],
-        "content_refs": []
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial source-informed coverage",
+            "status": "in_progress",
+            "explanation": "Draft material added in this pass; independent review and further depth remain.",
+            "content_refs": []
+          }
+        ],
+        "content_refs": [],
+        "explanation": "No adequate research or editorial coverage has yet been completed; not marked complete.",
+        "source_ids": [
+          "src-cambridge-finish-2026",
+          "src-cambridge-verb-forms-2026"
+        ]
       },
       {
         "group_id": "phrasal_verbs",
         "title": "Phrasal Verbs",
         "purpose": "Phrasal Verbs",
-        "status": "not_started",
-        "subtopics": [],
-        "content_refs": []
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial source-informed coverage",
+            "status": "in_progress",
+            "explanation": "Draft material added in this pass; independent review and further depth remain.",
+            "content_refs": []
+          }
+        ],
+        "content_refs": [],
+        "explanation": "No adequate research or editorial coverage has yet been completed; not marked complete.",
+        "source_ids": [
+          "src-cambridge-finish-2026",
+          "src-cambridge-verb-forms-2026"
+        ]
       },
       {
         "group_id": "collocations",
         "title": "Collocations",
         "purpose": "Collocations",
-        "status": "not_started",
-        "subtopics": [],
-        "content_refs": []
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial source-informed coverage",
+            "status": "in_progress",
+            "explanation": "Draft material added in this pass; independent review and further depth remain.",
+            "content_refs": []
+          }
+        ],
+        "content_refs": [],
+        "explanation": "No adequate research or editorial coverage has yet been completed; not marked complete.",
+        "source_ids": [
+          "src-cambridge-finish-2026",
+          "src-cambridge-verb-forms-2026"
+        ]
       },
       {
         "group_id": "word_formation_compounds",
         "title": "Word Formation & Compounds",
         "purpose": "Word Formation & Compounds",
-        "status": "not_started",
-        "subtopics": [],
-        "content_refs": []
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial source-informed coverage",
+            "status": "in_progress",
+            "explanation": "Draft material added in this pass; independent review and further depth remain.",
+            "content_refs": []
+          }
+        ],
+        "content_refs": [],
+        "explanation": "No adequate research or editorial coverage has yet been completed; not marked complete.",
+        "source_ids": [
+          "src-cambridge-finish-2026",
+          "src-cambridge-verb-forms-2026"
+        ]
       },
       {
         "group_id": "semantic_relations",
         "title": "Semantic Relations",
         "purpose": "Semantic Relations",
-        "status": "not_started",
-        "subtopics": [],
-        "content_refs": []
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial source-informed coverage",
+            "status": "in_progress",
+            "explanation": "Draft material added in this pass; independent review and further depth remain.",
+            "content_refs": []
+          }
+        ],
+        "content_refs": [],
+        "explanation": "No adequate research or editorial coverage has yet been completed; not marked complete.",
+        "source_ids": [
+          "src-cambridge-finish-2026",
+          "src-cambridge-verb-forms-2026"
+        ]
       },
       {
         "group_id": "homophones_confusables",
         "title": "Homophones & Confusables",
         "purpose": "Homophones & Confusables",
-        "status": "not_started",
-        "subtopics": [],
-        "content_refs": []
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial source-informed coverage",
+            "status": "in_progress",
+            "explanation": "Draft material added in this pass; independent review and further depth remain.",
+            "content_refs": []
+          }
+        ],
+        "content_refs": [],
+        "explanation": "No adequate research or editorial coverage has yet been completed; not marked complete.",
+        "source_ids": [
+          "src-cambridge-finish-2026",
+          "src-cambridge-verb-forms-2026"
+        ]
       },
       {
         "group_id": "usage_register",
         "title": "Usage & Register",
-        "purpose": "Usage & Register",
+        "purpose": "Source-informed initial coverage added; depth and independent review remain.",
         "status": "in_progress",
-        "subtopics": [],
-        "content_refs": []
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial source-informed coverage",
+            "status": "in_progress",
+            "explanation": "Draft material added in this pass; independent review and further depth remain.",
+            "content_refs": []
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Initial source-informed draft material exists; this section is not complete and still requires review or expansion.",
+        "source_ids": [
+          "src-cambridge-finish-2026",
+          "src-cambridge-verb-forms-2026"
+        ]
       },
       {
         "group_id": "regional_usage",
         "title": "Regional Usage",
         "purpose": "Regional Usage",
         "status": "not_researched",
-        "subtopics": [],
-        "content_refs": []
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial source-informed coverage",
+            "status": "in_progress",
+            "explanation": "Draft material added in this pass; independent review and further depth remain.",
+            "content_refs": []
+          }
+        ],
+        "content_refs": [],
+        "explanation": "No adequate research or editorial coverage has yet been completed; not marked complete.",
+        "source_ids": [
+          "src-cambridge-finish-2026",
+          "src-cambridge-verb-forms-2026"
+        ]
       },
       {
         "group_id": "domain_specific_usage",
         "title": "Domain-Specific Usage",
         "purpose": "Domain-Specific Usage",
-        "status": "not_started",
-        "subtopics": [],
-        "content_refs": []
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial source-informed coverage",
+            "status": "in_progress",
+            "explanation": "Draft material added in this pass; independent review and further depth remain.",
+            "content_refs": []
+          }
+        ],
+        "content_refs": [],
+        "explanation": "No adequate research or editorial coverage has yet been completed; not marked complete.",
+        "source_ids": [
+          "src-cambridge-finish-2026",
+          "src-cambridge-verb-forms-2026"
+        ]
       },
       {
         "group_id": "etymology_history",
         "title": "Etymology & History",
         "purpose": "Etymology & History",
         "status": "not_researched",
-        "subtopics": [],
-        "content_refs": []
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial source-informed coverage",
+            "status": "in_progress",
+            "explanation": "Draft material added in this pass; independent review and further depth remain.",
+            "content_refs": []
+          }
+        ],
+        "content_refs": [],
+        "explanation": "No adequate research or editorial coverage has yet been completed; not marked complete.",
+        "source_ids": [
+          "src-cambridge-finish-2026",
+          "src-cambridge-verb-forms-2026"
+        ]
       },
       {
         "group_id": "culture_sensitive_usage",
         "title": "Culture & Sensitive Usage",
         "purpose": "Culture & Sensitive Usage",
         "status": "not_researched",
-        "subtopics": [],
-        "content_refs": []
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial source-informed coverage",
+            "status": "in_progress",
+            "explanation": "Draft material added in this pass; independent review and further depth remain.",
+            "content_refs": []
+          }
+        ],
+        "content_refs": [],
+        "explanation": "No adequate research or editorial coverage has yet been completed; not marked complete.",
+        "source_ids": [
+          "src-cambridge-finish-2026",
+          "src-cambridge-verb-forms-2026"
+        ]
       },
       {
         "group_id": "common_mistakes",
         "title": "Common Mistakes",
         "purpose": "Common Mistakes",
-        "status": "not_started",
-        "subtopics": [],
-        "content_refs": []
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial source-informed coverage",
+            "status": "in_progress",
+            "explanation": "Draft material added in this pass; independent review and further depth remain.",
+            "content_refs": []
+          }
+        ],
+        "content_refs": [],
+        "explanation": "No adequate research or editorial coverage has yet been completed; not marked complete.",
+        "source_ids": [
+          "src-cambridge-finish-2026",
+          "src-cambridge-verb-forms-2026"
+        ]
       },
       {
         "group_id": "learning_support",
         "title": "Learning Support",
-        "purpose": "Learning Support",
+        "purpose": "Source-informed initial coverage added; depth and independent review remain.",
         "status": "in_progress",
-        "subtopics": [],
-        "content_refs": []
+        "subtopics": [
+          {
+            "subtopic_id": "initial_coverage",
+            "title": "Initial source-informed coverage",
+            "status": "in_progress",
+            "explanation": "Draft material added in this pass; independent review and further depth remain.",
+            "content_refs": []
+          }
+        ],
+        "content_refs": [],
+        "explanation": "Initial source-informed draft material exists; this section is not complete and still requires review or expansion.",
+        "source_ids": [
+          "src-cambridge-finish-2026",
+          "src-cambridge-verb-forms-2026"
+        ]
       }
     ],
     "overall_notes": [
-      "20-group coverage tracker; sections not researched are not marked complete."
+      "Twenty coverage groups retained. Nine groups have initial source-informed work in progress; the remaining groups are explicitly not researched. No word is marked complete."
     ]
   }
 }
