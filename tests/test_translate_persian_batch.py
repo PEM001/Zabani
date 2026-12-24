@@ -34,11 +34,11 @@ class TranslationWorkerTests(unittest.TestCase):
     def test_repair_jsonl_tail_truncates_only_incomplete_record(self):
         with tempfile.TemporaryDirectory() as tmp:
             path = Path(tmp) / "drafts.jsonl"
-            path.write_bytes(b'{"task_id":"ok"}\\n{"task_id":"partial"')
+            path.write_bytes(b'{"task_id":"ok"}\n{"task_id":"partial"')
             module.repair_jsonl_tail(path)
-            self.assertEqual(path.read_bytes(), b'{"task_id":"ok"}\\n')
+            self.assertEqual(path.read_bytes(), b'{"task_id":"ok"}\n')
             module.repair_jsonl_tail(path)
-            self.assertEqual(path.read_bytes(), b'{"task_id":"ok"}\\n')
+            self.assertEqual(path.read_bytes(), b'{"task_id":"ok"}\n')
 
     def test_repair_jsonl_tail_handles_file_without_complete_record(self):
         with tempfile.TemporaryDirectory() as tmp:
