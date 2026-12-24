@@ -1,0 +1,63 @@
+{
+  "id": "ex-en-open-deep-06",
+  "entity_type": "example",
+  "schema_version": "1.0.0",
+  "content_version": 1,
+  "lifecycle_status": "draft",
+  "created_at": "2026-12-24T16:45:00Z",
+  "updated_at": "2026-12-24T16:45:00Z",
+  "language_context": {
+    "target_language": "en",
+    "supported_explanation_languages": [
+      "fa-IR"
+    ]
+  },
+  "provenance": {
+    "created_by": "Zabani editorial",
+    "sources": [],
+    "review": {
+      "review_status": "not_reviewed",
+      "notes": "Original editorial example; independent naturalness and translation review remains pending."
+    }
+  },
+  "coverage": {
+    "educational": {
+      "status": "in_progress"
+    },
+    "research": {
+      "status": "not_researched"
+    },
+    "publication_readiness": {
+      "status": "not_started"
+    }
+  },
+  "primary": {
+    "text": "The committee is open to suggestions from local residents.",
+    "target_language": "en",
+    "translations": [
+      {
+        "language": "fa-IR",
+        "text": "کمیته پذیرای پیشنهادهای ساکنان محلی است.",
+        "translation_style": "natural"
+      }
+    ],
+    "cefr": "B2",
+    "difficulty": "challenging",
+    "register": [
+      "neutral"
+    ],
+    "sense_refs": [
+      {
+        "entry_id": "voc-en-open-0001",
+        "sense_id": "sen-open-005"
+      }
+    ],
+    "source_ids": []
+  },
+  "details": {},
+  "supplementary": {
+    "context_notes": [
+      "Original Zabani example; sense assignment follows the cited dictionary distinction."
+    ]
+  }
+}
