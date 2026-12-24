@@ -32,13 +32,13 @@
     }
   },
   "primary": {
-    "text": "I use every day.",
+    "text": "I use this app every day.",
     "target_language": "en",
     "translations": [
       {
         "language": "fa-IR",
-        "text": "من هر روز استفاده کردن.",
-        "translation_style": "learner_friendly"
+        "text": "من هر روز از این برنامه استفاده می‌کنم.",
+        "translation_style": "natural"
       }
     ],
     "cefr": "A1",
