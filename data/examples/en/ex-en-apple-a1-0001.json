@@ -17,7 +17,7 @@
     "sources": [],
     "review": {
       "review_status": "not_reviewed",
-      "notes": "Template-based initial example; requires editorial review for naturalness."
+      "notes": "Curated learner example; pending independent linguistic and Persian localization review."
     }
   },
   "coverage": {
@@ -32,13 +32,13 @@
     }
   },
   "primary": {
-    "text": "I have a apple.",
+    "text": "I eat an apple every morning.",
     "target_language": "en",
     "translations": [
       {
         "language": "fa-IR",
-        "text": "من یک سیب دارم.",
-        "translation_style": "learner_friendly"
+        "text": "من هر روز صبح یک سیب می‌خورم.",
+        "translation_style": "natural"
       }
     ],
     "cefr": "A1",
