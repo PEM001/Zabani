@@ -32,13 +32,13 @@
     }
   },
   "primary": {
-    "text": "I pay every day.",
+    "text": "I pay the bill online.",
     "target_language": "en",
     "translations": [
       {
         "language": "fa-IR",
-        "text": "من هر روز پرداخت کردن.",
-        "translation_style": "learner_friendly"
+        "text": "من صورت‌حساب را آنلاین پرداخت می‌کنم.",
+        "translation_style": "natural"
       }
     ],
     "cefr": "A1",
