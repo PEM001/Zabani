@@ -1,0 +1,66 @@
+{
+  "id": "ex-en-ask-b2-0001",
+  "entity_type": "example",
+  "schema_version": "1.0.0",
+  "content_version": 1,
+  "lifecycle_status": "draft",
+  "created_at": "2026-12-24T00:00:00Z",
+  "updated_at": "2026-12-24T00:00:00Z",
+  "language_context": {
+    "target_language": "en",
+    "supported_explanation_languages": [
+      "fa-IR"
+    ]
+  },
+  "provenance": {
+    "created_by": "Zabani editorial team",
+    "sources": [],
+    "review": {
+      "review_status": "not_reviewed",
+      "notes": "Original Zabani example informed by Cambridge lexical research; translation and CEFR assignment require independent review."
+    }
+  },
+  "coverage": {
+    "educational": {
+      "status": "in_progress"
+    },
+    "research": {
+      "status": "not_researched"
+    },
+    "publication_readiness": {
+      "status": "not_started"
+    }
+  },
+  "primary": {
+    "text": "Moving the whole department by Friday is a big ask.",
+    "target_language": "en",
+    "translations": [
+      {
+        "language": "fa-IR",
+        "text": "انتقال کل بخش تا روز جمعه درخواست دشواری است.",
+        "translation_style": "natural"
+      }
+    ],
+    "cefr": "B2",
+    "difficulty": "moderate",
+    "register": [
+      "neutral"
+    ],
+    "sense_refs": [
+      {
+        "entry_id": "voc-en-ask-0001",
+        "sense_id": "sen-ask-noun-001"
+      }
+    ]
+  },
+  "details": {
+    "teaching_notes": [
+      {
+        "language": "fa-IR",
+        "text": "این مثال یکی از معانی مستقل واژه را در بافت طبیعی نشان می‌دهد.",
+        "note_type": "vocabulary"
+      }
+    ]
+  },
+  "supplementary": {}
+}

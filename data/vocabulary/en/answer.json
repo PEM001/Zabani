@@ -2,7 +2,7 @@
   "id": "voc-en-answer-0001",
   "entity_type": "vocabulary_entry",
   "schema_version": "1.0.0",
-  "content_version": 1,
+  "content_version": 2,
   "lifecycle_status": "draft",
   "created_at": "2026-12-24T00:00:00Z",
   "updated_at": "2026-12-24T00:00:00Z",
@@ -13,25 +13,44 @@
     ]
   },
   "provenance": {
-    "created_by": "Zabani editorial seed",
-    "sources": [],
+    "created_by": "Zabani editorial team",
+    "sources": [
+      {
+        "source_id": "cambridge-answer-learner",
+        "source_type": "dictionary",
+        "title": "ANSWER | meaning - Cambridge Learner's Dictionary",
+        "author_or_publisher": "Cambridge University Press & Assessment",
+        "url": "https://dictionary.cambridge.org/dictionary/learner-english/answer",
+        "accessed_at": "2026-12-24T00:00:00Z",
+        "notes": "Consulted for answering words, the door and telephone, and test responses."
+      },
+      {
+        "source_id": "cambridge-answer-dictionary",
+        "source_type": "dictionary",
+        "title": "ANSWER | English meaning - Cambridge Dictionary",
+        "author_or_publisher": "Cambridge University Press & Assessment",
+        "url": "https://dictionary.cambridge.org/dictionary/english/answer",
+        "accessed_at": "2026-12-24T00:00:00Z",
+        "notes": "Consulted for noun senses: reaction and solution."
+      }
+    ],
     "review": {
       "review_status": "not_reviewed",
-      "notes": "Draft seed; linguistic and reference verification required."
+      "notes": "Cambridge dictionaries consulted. Sense boundaries, Persian glosses and original examples require independent review."
     }
   },
   "coverage": {
     "educational": {
       "status": "in_progress",
-      "notes": "Core sense, Persian gloss, part of speech and linked example supplied; full dossier content remains incomplete."
+      "notes": "Five senses across verb and noun, IPA, forms, patterns and six translated examples drafted; further learner support remains."
     },
     "research": {
-      "status": "not_researched",
-      "notes": "No dictionary/corpus evidence; frequency and etymology not asserted."
+      "status": "in_progress",
+      "notes": "Cambridge sources consulted; corpus frequency, etymology and full phrasal-verb inventory remain."
     },
     "publication_readiness": {
       "status": "not_started",
-      "notes": "Not reviewed or approved."
+      "notes": "Draft only; not approved for publication."
     }
   },
   "primary": {
@@ -40,23 +59,23 @@
     "entry_kind": "lexeme",
     "senses": [
       {
-        "sense_id": "sen-answer-001",
+        "sense_id": "sen-answer-verb-001",
         "display_order": 1,
         "part_of_speech": [
           "verb"
         ],
-        "definition": "A verb expressing the action of پاسخ دادن.",
+        "definition": "To say or write something in response to a question, letter, or message.",
         "translations": [
           {
             "language": "fa-IR",
-            "text": "پاسخ دادن"
+            "text": "پاسخ دادن؛ جواب دادن"
           }
         ],
         "register": [
           "neutral"
         ],
         "countability": "not_applicable",
-        "transitivity": "unknown",
+        "transitivity": "both",
         "comparability": "not_applicable",
         "educational_priority": "essential",
         "cefr_relevance": [
@@ -65,6 +84,154 @@
         ],
         "example_policy": {
           "target_count": 20,
+          "actual_count": 3,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 2,
+            "A2": 0,
+            "B1": 1,
+            "B2": 0,
+            "C1": 0,
+            "C2": 0
+          }
+        },
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-answer-a1-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-answer-a1-0002"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-answer-b1-0002"
+          }
+        ],
+        "notes": [
+          "Answer is transitive when followed by a question or message, and can be used without an object."
+        ]
+      },
+      {
+        "sense_id": "sen-answer-verb-002",
+        "display_order": 2,
+        "part_of_speech": [
+          "verb"
+        ],
+        "definition": "To open a door when someone knocks or to pick up a telephone when it rings.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "در را باز کردن؛ تلفن را جواب دادن"
+          }
+        ],
+        "register": [
+          "neutral"
+        ],
+        "countability": "not_applicable",
+        "transitivity": "transitive",
+        "comparability": "not_applicable",
+        "educational_priority": "high",
+        "cefr_relevance": [
+          "A2"
+        ],
+        "example_policy": {
+          "target_count": 8,
+          "actual_count": 1,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 0,
+            "A2": 1,
+            "B1": 0,
+            "B2": 0,
+            "C1": 0,
+            "C2": 0
+          }
+        },
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-answer-a2-0001"
+          }
+        ],
+        "notes": [
+          "Common objects: the door, the phone, the bell."
+        ]
+      },
+      {
+        "sense_id": "sen-answer-verb-003",
+        "display_order": 3,
+        "part_of_speech": [
+          "verb"
+        ],
+        "definition": "To provide a solution or response to a problem, need, or question.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "پاسخ‌گو بودن؛ راه‌حل یا پاسخِ چیزی را ارائه کردن"
+          }
+        ],
+        "register": [
+          "neutral"
+        ],
+        "countability": "not_applicable",
+        "transitivity": "transitive",
+        "comparability": "not_applicable",
+        "educational_priority": "medium",
+        "cefr_relevance": [
+          "B1",
+          "B2"
+        ],
+        "example_policy": {
+          "target_count": 8,
+          "actual_count": 1,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 0,
+            "A2": 0,
+            "B1": 1,
+            "B2": 0,
+            "C1": 0,
+            "C2": 0
+          }
+        },
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-answer-b1-0001"
+          }
+        ],
+        "notes": [
+          "Often used with questions, needs, problems and challenges."
+        ]
+      },
+      {
+        "sense_id": "sen-answer-noun-001",
+        "display_order": 4,
+        "part_of_speech": [
+          "noun"
+        ],
+        "definition": "Something said or written in response to a question, letter, statement, or phone call.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "پاسخ؛ جواب؛ واکنش"
+          }
+        ],
+        "register": [
+          "neutral"
+        ],
+        "countability": "countable",
+        "transitivity": "not_applicable",
+        "comparability": "not_applicable",
+        "educational_priority": "essential",
+        "cefr_relevance": [
+          "A1",
+          "A2"
+        ],
+        "example_policy": {
+          "target_count": 12,
           "actual_count": 1,
           "coverage_status": "in_progress",
           "distribution": {
@@ -79,16 +246,144 @@
         "example_refs": [
           {
             "entity_type": "example",
-            "id": "ex-en-answer-a1-0001"
+            "id": "ex-en-answer-a1-0003"
+          }
+        ],
+        "notes": [
+          "Common phrases: the answer to a question, give an answer, no answer."
+        ]
+      },
+      {
+        "sense_id": "sen-answer-noun-002",
+        "display_order": 5,
+        "part_of_speech": [
+          "noun"
+        ],
+        "definition": "A solution to a problem or a way of dealing with a difficult situation.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "راه‌حل؛ پاسخِ یک مسئله"
+          }
+        ],
+        "register": [
+          "neutral"
+        ],
+        "countability": "countable",
+        "transitivity": "not_applicable",
+        "comparability": "not_applicable",
+        "educational_priority": "high",
+        "cefr_relevance": [
+          "B2"
+        ],
+        "example_policy": {
+          "target_count": 6,
+          "actual_count": 1,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 0,
+            "A2": 0,
+            "B1": 0,
+            "B2": 1,
+            "C1": 0,
+            "C2": 0
+          }
+        },
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-answer-b2-0001"
+          }
+        ],
+        "notes": [
+          "Often appears in the pattern answer to + problem/question."
+        ]
+      }
+    ]
+  },
+  "details": {
+    "word_forms": [
+      {
+        "form": "answer",
+        "form_type": "base",
+        "is_irregular": false
+      },
+      {
+        "form": "answers",
+        "form_type": "third_person_singular",
+        "is_irregular": false
+      },
+      {
+        "form": "answered",
+        "form_type": "past",
+        "is_irregular": false
+      },
+      {
+        "form": "answered",
+        "form_type": "past_participle",
+        "is_irregular": false
+      },
+      {
+        "form": "answering",
+        "form_type": "present_participle",
+        "is_irregular": false
+      }
+    ],
+    "pronunciations": [
+      {
+        "notation": "IPA",
+        "value": "/ˈɑːn.sə/",
+        "locale": "en-GB",
+        "accent": "Standard British English"
+      },
+      {
+        "notation": "IPA",
+        "value": "/ˈæn.sɚ/",
+        "locale": "en-US",
+        "accent": "General American"
+      }
+    ],
+    "word_behavior_patterns": [
+      {
+        "pattern": "answer + question/letter/message",
+        "explanation": "Transitive use for responding to a question or message.",
+        "sense_id": "sen-answer-verb-001",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-answer-a1-0002"
+          }
+        ]
+      },
+      {
+        "pattern": "answer the door/phone",
+        "explanation": "Use answer directly with door or phone, without a preposition.",
+        "sense_id": "sen-answer-verb-002",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-answer-a2-0001"
+          }
+        ]
+      },
+      {
+        "pattern": "the answer to + question/problem",
+        "explanation": "Common noun pattern.",
+        "sense_id": "sen-answer-noun-001",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-answer-a1-0003"
           }
         ]
       }
     ]
   },
-  "details": {},
   "supplementary": {
     "editorial_notes": [
-      "Initial core entry only; pronunciation, extended senses, collocations and research sources remain to be added."
+      "Answer can mean respond to a question, open the door/pick up the phone, or provide a solution.",
+      "Distinguish answer the phone from answer to the phone; the verb takes a direct object.",
+      "No frequency ranking or etymological claim is made."
     ]
   },
   "vocabulary_dossier": {
@@ -97,171 +392,332 @@
       {
         "group_id": "identity_spelling",
         "title": "Identity & Spelling",
-        "purpose": "Identity & Spelling",
+        "purpose": "Headword and spelling verified against Cambridge.",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Headword and spelling verified against Cambridge."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "meanings_senses",
         "title": "Meanings & Senses",
-        "purpose": "Meanings & Senses",
+        "purpose": "Three verb senses and two noun senses distinguished.",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Three verb senses and two noun senses distinguished."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "translations",
         "title": "Translations",
-        "purpose": "Translations",
+        "purpose": "Persian glosses supplied per sense; contextual review remains.",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Persian glosses supplied per sense; contextual review remains."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "pronunciation",
         "title": "Pronunciation",
-        "purpose": "Pronunciation",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "UK /ˈɑːn.sə/ and US /ˈæn.sɚ/ recorded.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "UK /ˈɑːn.sə/ and US /ˈæn.sɚ/ recorded."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "word_forms_inflections",
         "title": "Word Forms & Inflections",
-        "purpose": "Word Forms & Inflections",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "Regular answers/answered/answering forms recorded.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Regular answers/answered/answering forms recorded."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "grammar_word_patterns",
         "title": "Grammar & Word Patterns",
-        "purpose": "Grammar & Word Patterns",
+        "purpose": "answer + object, answer the phone/door and answer to patterns documented.",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "answer + object, answer the phone/door and answer to patterns documented."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "examples_sentence_structure",
         "title": "Examples & Sentence Structure",
-        "purpose": "Examples & Sentence Structure",
+        "purpose": "Six original translated examples linked to all five senses.",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Six original translated examples linked to all five senses."
+          }
+        ],
         "content_refs": [
           {
             "entity_type": "example",
-            "id": "ex-en-answer-a1-0001"
+            "id": "ex-en-answer-a1-0002"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-answer-a2-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-answer-b1-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-answer-a1-0003"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-answer-b2-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-answer-b1-0002"
           }
         ]
       },
       {
         "group_id": "expressions_idioms",
         "title": "Expressions & Idioms",
-        "purpose": "Expressions & Idioms",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "Answer for, answer back and the answer is... identified; full coverage remains.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Answer for, answer back and the answer is... identified; full coverage remains."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "phrasal_verbs",
         "title": "Phrasal Verbs",
-        "purpose": "Phrasal Verbs",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "Answer back, answer for and answer to identified; separate entities remain.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Answer back, answer for and answer to identified; separate entities remain."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "collocations",
         "title": "Collocations",
-        "purpose": "Collocations",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "answer a question, answer the phone, correct answer and no answer identified.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "answer a question, answer the phone, correct answer and no answer identified."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "word_formation_compounds",
         "title": "Word Formation & Compounds",
-        "purpose": "Word Formation & Compounds",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "Derivational family not researched.",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "not_researched",
+            "explanation": "Derivational family not researched."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "semantic_relations",
         "title": "Semantic Relations",
-        "purpose": "Semantic Relations",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "Reply, respond, solution and reaction contrasted.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Reply, respond, solution and reaction contrasted."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "homophones_confusables",
         "title": "Homophones & Confusables",
-        "purpose": "Homophones & Confusables",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "No homophone review completed.",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "not_researched",
+            "explanation": "No homophone review completed."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "usage_register",
         "title": "Usage & Register",
-        "purpose": "Usage & Register",
+        "purpose": "Neutral core senses recorded.",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Neutral core senses recorded."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "regional_usage",
         "title": "Regional Usage",
-        "purpose": "Regional Usage",
-        "status": "not_researched",
-        "subtopics": [],
+        "purpose": "UK/US pronunciation recorded; broader regional comparison remains.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "UK/US pronunciation recorded; broader regional comparison remains."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "domain_specific_usage",
         "title": "Domain-Specific Usage",
-        "purpose": "Domain-Specific Usage",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "Education, communication and problem-solving contexts identified.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Education, communication and problem-solving contexts identified."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "etymology_history",
         "title": "Etymology & History",
-        "purpose": "Etymology & History",
+        "purpose": "Not researched.",
         "status": "not_researched",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "not_researched",
+            "explanation": "Not researched."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "culture_sensitive_usage",
         "title": "Culture & Sensitive Usage",
-        "purpose": "Culture & Sensitive Usage",
+        "purpose": "No specific culture claim asserted.",
         "status": "not_researched",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "not_researched",
+            "explanation": "No specific culture claim asserted."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "common_mistakes",
         "title": "Common Mistakes",
-        "purpose": "Common Mistakes",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "answer the phone vs answer to the phone flagged.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "answer the phone vs answer to the phone flagged."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "learning_support",
         "title": "Learning Support",
-        "purpose": "Learning Support",
+        "purpose": "Persian glosses, forms and patterns drafted; exercises/audio remain.",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Persian glosses, forms and patterns drafted; exercises/audio remain."
+          }
+        ],
         "content_refs": []
       }
     ],
     "overall_notes": [
-      "20-group coverage tracker; sections not researched are not marked complete."
+      "Source-informed answer draft; not complete or approved for publication.",
+      "Cambridge sources consulted; corpus frequency, full phraseology, etymology and independent editorial review remain outstanding."
     ]
   }
 }

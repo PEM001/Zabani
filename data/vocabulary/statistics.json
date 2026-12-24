@@ -3,29 +3,29 @@
   "scope": "Generated from canonical JSON content under data/; registry and statistics files excluded.",
   "vocabulary_entries": 100,
   "unique_vocabulary_keys": 100,
-  "senses": 151,
-  "word_forms": 126,
+  "senses": 159,
+  "word_forms": 136,
   "content_entities_by_type": {
     "collocation": 17,
     "common_expression": 1,
     "common_mistake": 4,
-    "example": 265,
+    "example": 277,
     "grammar_concept": 3,
     "idiom": 2,
     "phrasal_verb": 5,
     "vocabulary_entry": 100
   },
   "examples_by_cefr": {
-    "A1": 130,
-    "A2": 55,
-    "B1": 37,
-    "B2": 33,
+    "A1": 133,
+    "A2": 58,
+    "B1": 41,
+    "B2": 35,
     "C1": 5,
     "C2": 5
   },
   "by_language": {
     "en": {
-      "senses": 151,
+      "senses": 159,
       "vocabulary_entries": 100
     }
   },
@@ -46,8 +46,8 @@
       "not_started": 100
     },
     "research": {
-      "in_progress": 23,
-      "not_researched": 77
+      "in_progress": 25,
+      "not_researched": 75
     }
   },
   "note": "Counts describe repository records; they do not imply research verification or publication readiness."

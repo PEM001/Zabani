@@ -2,7 +2,7 @@
   "id": "voc-en-ask-0001",
   "entity_type": "vocabulary_entry",
   "schema_version": "1.0.0",
-  "content_version": 1,
+  "content_version": 2,
   "lifecycle_status": "draft",
   "created_at": "2026-12-24T00:00:00Z",
   "updated_at": "2026-12-24T00:00:00Z",
@@ -13,25 +13,44 @@
     ]
   },
   "provenance": {
-    "created_by": "Zabani editorial seed",
-    "sources": [],
+    "created_by": "Zabani editorial team",
+    "sources": [
+      {
+        "source_id": "cambridge-ask-dictionary",
+        "source_type": "dictionary",
+        "title": "ASK | English meaning - Cambridge Dictionary",
+        "author_or_publisher": "Cambridge University Press & Assessment",
+        "url": "https://dictionary.cambridge.org/dictionary/english/ask",
+        "accessed_at": "2026-12-24T00:00:00Z",
+        "notes": "Consulted for question, request, invitation, price and noun request senses."
+      },
+      {
+        "source_id": "cambridge-ask-grammar",
+        "source_type": "grammar_reference",
+        "title": "Ask and ask for - English Grammar Today",
+        "author_or_publisher": "Cambridge University Press & Assessment",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/ask-ask-for",
+        "accessed_at": "2026-12-24T00:00:00Z",
+        "notes": "Consulted for ask + object, ask + to-infinitive, ask for and common learner errors."
+      }
+    ],
     "review": {
       "review_status": "not_reviewed",
-      "notes": "Draft seed; linguistic and reference verification required."
+      "notes": "Cambridge Dictionary and Grammar Today consulted. Sense boundaries, Persian glosses and examples require independent review."
     }
   },
   "coverage": {
     "educational": {
       "status": "in_progress",
-      "notes": "Core sense, Persian gloss, part of speech and linked example supplied; full dossier content remains incomplete."
+      "notes": "Five senses across verb and noun, IPA, forms, patterns and six translated examples drafted; broader learner support remains."
     },
     "research": {
-      "status": "not_researched",
-      "notes": "No dictionary/corpus evidence; frequency and etymology not asserted."
+      "status": "in_progress",
+      "notes": "Cambridge sources consulted; corpus frequency, etymology and full phraseology remain."
     },
     "publication_readiness": {
       "status": "not_started",
-      "notes": "Not reviewed or approved."
+      "notes": "Draft only; not approved for publication."
     }
   },
   "primary": {
@@ -40,23 +59,23 @@
     "entry_kind": "lexeme",
     "senses": [
       {
-        "sense_id": "sen-ask-001",
+        "sense_id": "sen-ask-verb-001",
         "display_order": 1,
         "part_of_speech": [
           "verb"
         ],
-        "definition": "A verb expressing the action of پرسیدن.",
+        "definition": "To put a question to someone or seek information from them.",
         "translations": [
           {
             "language": "fa-IR",
-            "text": "پرسیدن"
+            "text": "پرسیدن؛ سؤال کردن"
           }
         ],
         "register": [
           "neutral"
         ],
         "countability": "not_applicable",
-        "transitivity": "unknown",
+        "transitivity": "both",
         "comparability": "not_applicable",
         "educational_priority": "essential",
         "cefr_relevance": [
@@ -81,14 +100,314 @@
             "entity_type": "example",
             "id": "ex-en-ask-a1-0001"
           }
+        ],
+        "notes": [
+          "Common patterns: ask someone a question, ask about something, ask what/why/when."
+        ]
+      },
+      {
+        "sense_id": "sen-ask-verb-002",
+        "display_order": 2,
+        "part_of_speech": [
+          "verb"
+        ],
+        "definition": "To make a request for something, for permission, or for someone to do something.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "درخواست کردن؛ تقاضا کردن؛ اجازه خواستن"
+          }
+        ],
+        "register": [
+          "neutral"
+        ],
+        "countability": "not_applicable",
+        "transitivity": "both",
+        "comparability": "not_applicable",
+        "educational_priority": "essential",
+        "cefr_relevance": [
+          "A2",
+          "B1"
+        ],
+        "example_policy": {
+          "target_count": 15,
+          "actual_count": 2,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 0,
+            "A2": 1,
+            "B1": 1,
+            "B2": 0,
+            "C1": 0,
+            "C2": 0
+          }
+        },
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-ask-a2-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-ask-b1-0002"
+          }
+        ],
+        "notes": [
+          "Use ask for + noun when requesting something to be given; use ask someone to + verb when requesting an action.",
+          "Ask for is not the same as demand; demand is stronger."
+        ]
+      },
+      {
+        "sense_id": "sen-ask-verb-003",
+        "display_order": 3,
+        "part_of_speech": [
+          "verb"
+        ],
+        "definition": "To invite someone to go somewhere or take part in an activity.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "دعوت کردن؛ پیشنهاد همراهی دادن"
+          }
+        ],
+        "register": [
+          "neutral"
+        ],
+        "countability": "not_applicable",
+        "transitivity": "transitive",
+        "comparability": "not_applicable",
+        "educational_priority": "high",
+        "cefr_relevance": [
+          "A2"
+        ],
+        "example_policy": {
+          "target_count": 8,
+          "actual_count": 1,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 0,
+            "A2": 1,
+            "B1": 0,
+            "B2": 0,
+            "C1": 0,
+            "C2": 0
+          }
+        },
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-ask-a2-0002"
+          }
+        ],
+        "notes": [
+          "Common patterns: ask someone out, ask someone to dinner, ask someone over."
+        ]
+      },
+      {
+        "sense_id": "sen-ask-verb-004",
+        "display_order": 4,
+        "part_of_speech": [
+          "verb"
+        ],
+        "definition": "To state the price that someone wants to receive for something they are selling.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "قیمت خواستن؛ مبلغی را برای فروش تعیین کردن"
+          }
+        ],
+        "register": [
+          "neutral"
+        ],
+        "domains": [
+          "business",
+          "commerce"
+        ],
+        "countability": "not_applicable",
+        "transitivity": "transitive",
+        "comparability": "not_applicable",
+        "educational_priority": "medium",
+        "cefr_relevance": [
+          "B1",
+          "B2"
+        ],
+        "example_policy": {
+          "target_count": 5,
+          "actual_count": 1,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 0,
+            "A2": 0,
+            "B1": 1,
+            "B2": 0,
+            "C1": 0,
+            "C2": 0
+          }
+        },
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-ask-b1-0001"
+          }
+        ],
+        "notes": [
+          "Common pattern: ask + amount + for + item."
+        ]
+      },
+      {
+        "sense_id": "sen-ask-noun-001",
+        "display_order": 5,
+        "part_of_speech": [
+          "noun"
+        ],
+        "definition": "A request or something difficult that someone is expected to do or provide.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "درخواست؛ تقاضا؛ خواستهٔ دشوار"
+          }
+        ],
+        "register": [
+          "informal"
+        ],
+        "countability": "countable",
+        "transitivity": "not_applicable",
+        "comparability": "not_applicable",
+        "educational_priority": "medium",
+        "cefr_relevance": [
+          "B2"
+        ],
+        "example_policy": {
+          "target_count": 4,
+          "actual_count": 1,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 0,
+            "A2": 0,
+            "B1": 0,
+            "B2": 1,
+            "C1": 0,
+            "C2": 0
+          }
+        },
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-ask-b2-0001"
+          }
+        ],
+        "notes": [
+          "Common phrase: a big ask; often used in workplace, fundraising and business contexts."
         ]
       }
     ]
   },
-  "details": {},
+  "details": {
+    "word_forms": [
+      {
+        "form": "ask",
+        "form_type": "base",
+        "is_irregular": false
+      },
+      {
+        "form": "asks",
+        "form_type": "third_person_singular",
+        "is_irregular": false
+      },
+      {
+        "form": "asked",
+        "form_type": "past",
+        "is_irregular": false
+      },
+      {
+        "form": "asked",
+        "form_type": "past_participle",
+        "is_irregular": false
+      },
+      {
+        "form": "asking",
+        "form_type": "present_participle",
+        "is_irregular": false
+      }
+    ],
+    "pronunciations": [
+      {
+        "notation": "IPA",
+        "value": "/ɑːsk/",
+        "locale": "en-GB",
+        "accent": "Standard British English"
+      },
+      {
+        "notation": "IPA",
+        "value": "/æsk/",
+        "locale": "en-US",
+        "accent": "General American"
+      }
+    ],
+    "word_behavior_patterns": [
+      {
+        "pattern": "ask + question / ask someone about + topic",
+        "explanation": "Use a direct object or about phrase for questions.",
+        "sense_id": "sen-ask-verb-001",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-ask-a1-0002"
+          }
+        ]
+      },
+      {
+        "pattern": "ask for + noun",
+        "explanation": "Use for when requesting that something be given.",
+        "sense_id": "sen-ask-verb-002",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-ask-b1-0002"
+          }
+        ]
+      },
+      {
+        "pattern": "ask + object + to-infinitive",
+        "explanation": "Use this structure to request an action.",
+        "sense_id": "sen-ask-verb-002",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-ask-a2-0001"
+          }
+        ]
+      },
+      {
+        "pattern": "ask someone to + event / ask someone out",
+        "explanation": "Invitation pattern.",
+        "sense_id": "sen-ask-verb-003",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-ask-a2-0002"
+          }
+        ]
+      },
+      {
+        "pattern": "ask + price + for + item",
+        "explanation": "Used to state the price requested by a seller.",
+        "sense_id": "sen-ask-verb-004",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-ask-b1-0001"
+          }
+        ]
+      }
+    ]
+  },
   "supplementary": {
     "editorial_notes": [
-      "Initial core entry only; pronunciation, extended senses, collocations and research sources remain to be added."
+      "Ask a question means seek information; ask for something means request that it be given.",
+      "Ask someone to do something is a request; ask someone to an event is an invitation.",
+      "Do not use ask for where ask is followed by a direct object question: ask a question, not ask for a question.",
+      "Demand is stronger than ask and often implies that refusal is not expected."
     ]
   },
   "vocabulary_dossier": {
@@ -97,171 +416,332 @@
       {
         "group_id": "identity_spelling",
         "title": "Identity & Spelling",
-        "purpose": "Identity & Spelling",
+        "purpose": "Headword and spelling verified against Cambridge.",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Headword and spelling verified against Cambridge."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "meanings_senses",
         "title": "Meanings & Senses",
-        "purpose": "Meanings & Senses",
+        "purpose": "Question, request, invitation, price verb senses and noun ask distinguished.",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Question, request, invitation, price verb senses and noun ask distinguished."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "translations",
         "title": "Translations",
-        "purpose": "Translations",
+        "purpose": "Persian glosses supplied per sense; register review remains.",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Persian glosses supplied per sense; register review remains."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "pronunciation",
         "title": "Pronunciation",
-        "purpose": "Pronunciation",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "UK /ɑːsk/ and US /æsk/ recorded.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "UK /ɑːsk/ and US /æsk/ recorded."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "word_forms_inflections",
         "title": "Word Forms & Inflections",
-        "purpose": "Word Forms & Inflections",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "Regular asks/asked/asking forms recorded.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Regular asks/asked/asking forms recorded."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "grammar_word_patterns",
         "title": "Grammar & Word Patterns",
-        "purpose": "Grammar & Word Patterns",
+        "purpose": "ask a question, ask for, ask + object + to-infinitive and price patterns documented.",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "ask a question, ask for, ask + object + to-infinitive and price patterns documented."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "examples_sentence_structure",
         "title": "Examples & Sentence Structure",
-        "purpose": "Examples & Sentence Structure",
+        "purpose": "Six original translated examples linked to all five senses.",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Six original translated examples linked to all five senses."
+          }
+        ],
         "content_refs": [
           {
             "entity_type": "example",
-            "id": "ex-en-ask-a1-0001"
+            "id": "ex-en-ask-a1-0002"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-ask-a2-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-ask-a2-0002"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-ask-b1-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-ask-b1-0002"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-ask-b2-0001"
           }
         ]
       },
       {
         "group_id": "expressions_idioms",
         "title": "Expressions & Idioms",
-        "purpose": "Expressions & Idioms",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "Ask for it/trouble, don't ask me and you may well ask identified; coverage remains.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Ask for it/trouble, don't ask me and you may well ask identified; coverage remains."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "phrasal_verbs",
         "title": "Phrasal Verbs",
-        "purpose": "Phrasal Verbs",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "Ask around and ask someone out identified; separate entities remain.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Ask around and ask someone out identified; separate entities remain."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "collocations",
         "title": "Collocations",
-        "purpose": "Collocations",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "ask a question, ask for help, ask permission and ask someone's opinion identified.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "ask a question, ask for help, ask permission and ask someone's opinion identified."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "word_formation_compounds",
         "title": "Word Formation & Compounds",
-        "purpose": "Word Formation & Compounds",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "Derivational family not researched.",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "not_researched",
+            "explanation": "Derivational family not researched."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "semantic_relations",
         "title": "Semantic Relations",
-        "purpose": "Semantic Relations",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "Question, request, invite, demand and inquire contrasted.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Question, request, invite, demand and inquire contrasted."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "homophones_confusables",
         "title": "Homophones & Confusables",
-        "purpose": "Homophones & Confusables",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "No homophone review completed.",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "not_researched",
+            "explanation": "No homophone review completed."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "usage_register",
         "title": "Usage & Register",
-        "purpose": "Usage & Register",
+        "purpose": "Noun ask marked informal; verb senses neutral.",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Noun ask marked informal; verb senses neutral."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "regional_usage",
         "title": "Regional Usage",
-        "purpose": "Regional Usage",
-        "status": "not_researched",
-        "subtopics": [],
+        "purpose": "UK/US pronunciation recorded; broader regional comparison remains.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "UK/US pronunciation recorded; broader regional comparison remains."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "domain_specific_usage",
         "title": "Domain-Specific Usage",
-        "purpose": "Domain-Specific Usage",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "Business price and fundraising noun uses identified.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Business price and fundraising noun uses identified."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "etymology_history",
         "title": "Etymology & History",
-        "purpose": "Etymology & History",
+        "purpose": "Not researched.",
         "status": "not_researched",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "not_researched",
+            "explanation": "Not researched."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "culture_sensitive_usage",
         "title": "Culture & Sensitive Usage",
-        "purpose": "Culture & Sensitive Usage",
+        "purpose": "No specific culture claim asserted.",
         "status": "not_researched",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "not_researched",
+            "explanation": "No specific culture claim asserted."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "common_mistakes",
         "title": "Common Mistakes",
-        "purpose": "Common Mistakes",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "ask for vs ask + object and ask vs demand distinctions flagged.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "ask for vs ask + object and ask vs demand distinctions flagged."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "learning_support",
         "title": "Learning Support",
-        "purpose": "Learning Support",
+        "purpose": "Persian glosses, patterns and translations drafted; exercises/audio remain.",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Persian glosses, patterns and translations drafted; exercises/audio remain."
+          }
+        ],
         "content_refs": []
       }
     ],
     "overall_notes": [
-      "20-group coverage tracker; sections not researched are not marked complete."
+      "Source-informed ask draft; not complete or approved for publication.",
+      "Cambridge sources consulted; corpus frequency, full phraseology, etymology and independent editorial review remain outstanding."
     ]
   }
 }
