@@ -32,13 +32,13 @@
     }
   },
   "primary": {
-    "text": "I meet every day.",
+    "text": "I meet my friend after work.",
     "target_language": "en",
     "translations": [
       {
         "language": "fa-IR",
-        "text": "من هر روز ملاقات کردن.",
-        "translation_style": "learner_friendly"
+        "text": "بعد از کار دوستم را می‌بینم.",
+        "translation_style": "natural"
       }
     ],
     "cefr": "A1",
