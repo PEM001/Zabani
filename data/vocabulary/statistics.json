@@ -1,22 +1,22 @@
 {
   "statistics_version": "1.0.0",
   "scope": "Generated from canonical JSON content under data/; registry and statistics files excluded.",
-  "vocabulary_entries": 25,
-  "unique_vocabulary_keys": 25,
-  "senses": 36,
+  "vocabulary_entries": 100,
+  "unique_vocabulary_keys": 100,
+  "senses": 111,
   "word_forms": 14,
   "content_entities_by_type": {
     "collocation": 12,
     "common_expression": 1,
     "common_mistake": 4,
-    "example": 70,
+    "example": 145,
     "grammar_concept": 3,
     "idiom": 2,
     "phrasal_verb": 5,
-    "vocabulary_entry": 25
+    "vocabulary_entry": 100
   },
   "examples_by_cefr": {
-    "A1": 27,
+    "A1": 102,
     "A2": 10,
     "B1": 12,
     "B2": 11,
@@ -25,28 +25,28 @@
   },
   "by_language": {
     "en": {
-      "senses": 36,
-      "vocabulary_entries": 25
+      "senses": 111,
+      "vocabulary_entries": 100
     }
   },
   "by_lifecycle_status": {
-    "draft": 25
+    "draft": 100
   },
   "by_production_status": {
-    "draft": 25
+    "draft": 100
   },
   "by_priority_tier": {
-    "unassigned": 25
+    "unassigned": 100
   },
   "coverage_by_section": {
     "educational": {
-      "in_progress": 25
+      "in_progress": 100
     },
     "publication_readiness": {
-      "not_started": 25
+      "not_started": 100
     },
     "research": {
-      "not_researched": 25
+      "not_researched": 100
     }
   },
   "note": "Counts describe repository records; they do not imply research verification or publication readiness."
