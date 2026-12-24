@@ -20,6 +20,7 @@ on:
       - "tools/validate_content.py"
       - "tools/ingest_vocabulary.py"
       - "tools/import_wiktextract.py"
+      - "tools/prepare_wiktextract_review.py"
       - "tests/**"
       - "requirements-dev.txt"
       - ".github/workflows/validate-content.yml"

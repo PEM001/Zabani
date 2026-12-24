@@ -171,6 +171,7 @@ def make_candidate(row: dict[str, Any], source_edition: str) -> dict[str, Any] |
         "source_license": SOURCE_LICENSE,
         "attribution_notice": ATTRIBUTION,
         "source_revision": row.get("revision") or row.get("revision_id"),
+        "etymology_number": row.get("etymology_number"),
         "senses": senses,
         "pronunciations": extract_pronunciations(row),
         "forms": extract_forms(row),

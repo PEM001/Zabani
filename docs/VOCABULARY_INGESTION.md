@@ -70,3 +70,19 @@ python tools/import_wiktextract.py \
 For a small smoke test, add `--word` with a known headword. The adapter does not download data, call an LLM, translate into Persian, or write canonical Zabani entries. Each output candidate carries Wiktionary source-page attribution and a CC BY-SA 4.0 license notice. Review the applicable license and attribution obligations before redistribution or canonical promotion; share-alike material must not be silently relicensed as proprietary or represented as original Zabani content.
 
 The output is a research/enrichment input, not a publication-ready dictionary entry. Definitions, examples and etymologies remain source-derived and unreviewed. Persian translations are explicitly marked missing. Audio URLs are metadata only and are not downloaded.
+
+
+## Grouping and Persian translation review queue
+
+Use `tools/prepare_wiktextract_review.py` after the source adapter:
+
+```bash
+python tools/import_wiktextract.py --input /data/enwiktionary.jsonl.gz --output build/staging/wiktextract-candidates.jsonl --limit 1000
+python tools/prepare_wiktextract_review.py --input build/staging/wiktextract-candidates.jsonl --output build/staging/wiktextract-review-packages.jsonl --summary build/staging/wiktextract-review-summary.json
+```
+
+The preparation step groups source rows by edition, normalized headword, part of speech and etymology number. That keeps polysemous senses together while avoiding automatic merging of different parts of speech or separately numbered etymologies. Senses, forms, pronunciations, examples and relation targets are deduplicated deterministically. Each sense receives a separate Persian translation task with a null translation and an explicit review requirement.
+
+The package priority metric is an editorial triage heuristic based on available source evidence (sense, example, form, pronunciation and relation coverage). It is **not** a corpus frequency score, CEFR level or learner-value claim. No ranking is represented as frequency. Source page, revision, dataset, license and attribution metadata are retained for audit.
+
+This command writes only review packages and a summary. It does not generate Persian translations, validate license compatibility, or promote records to the canonical dictionary. Translation tasks remain open until a translator supplies and a reviewer approves a sense-specific Persian rendering. Canonical promotion remains blocked pending source/license review, lexical identity review, Persian translation review and schema validation.
