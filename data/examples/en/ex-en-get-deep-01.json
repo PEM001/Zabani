@@ -1,0 +1,88 @@
+{
+  "id": "ex-en-get-deep-01",
+  "entity_type": "example",
+  "schema_version": "1.0.0",
+  "content_version": 1,
+  "lifecycle_status": "draft",
+  "created_at": "2026-12-24T14:00:00Z",
+  "updated_at": "2026-12-24T14:00:00Z",
+  "language_context": {
+    "target_language": "en",
+    "supported_explanation_languages": [
+      "fa-IR"
+    ]
+  },
+  "provenance": {
+    "created_by": "Zabani editorial",
+    "sources": [
+      {
+        "source_id": "src-cambridge-get-2026",
+        "source_type": "dictionary",
+        "title": "Cambridge Dictionary: get",
+        "author_or_publisher": "Cambridge University Press",
+        "url": "https://dictionary.cambridge.org/dictionary/english/get",
+        "accessed_at": "2026-12-24T12:15:00Z"
+      },
+      {
+        "source_id": "src-cambridge-get-grammar-2026",
+        "source_type": "dictionary",
+        "title": "Cambridge Grammar: get",
+        "author_or_publisher": "Cambridge University Press",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/get",
+        "accessed_at": "2026-12-24T12:15:00Z"
+      },
+      {
+        "source_id": "src-cambridge-get-forms-2026",
+        "source_type": "dictionary",
+        "title": "Cambridge Grammar: British and American English",
+        "author_or_publisher": "Cambridge University Press",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/tense-forms",
+        "accessed_at": "2026-12-24T12:15:00Z"
+      }
+    ],
+    "review": {
+      "review_status": "not_reviewed",
+      "notes": "Original Zabani example informed by the cited dictionary and grammar references; independent language review remains pending."
+    }
+  },
+  "coverage": {
+    "educational": {
+      "status": "in_progress"
+    },
+    "research": {
+      "status": "in_progress"
+    },
+    "publication_readiness": {
+      "status": "not_started"
+    }
+  },
+  "primary": {
+    "text": "I got a message from my manager this morning.",
+    "target_language": "en",
+    "translations": [
+      {
+        "language": "fa-IR",
+        "text": "امروز صبح از مدیرم پیامی دریافت کردم.",
+        "translation_style": "natural"
+      }
+    ],
+    "cefr": "A1",
+    "difficulty": "easy",
+    "register": [
+      "neutral"
+    ],
+    "sense_refs": [
+      {
+        "entry_id": "voc-en-get-0001",
+        "sense_id": "sen-get-002"
+      }
+    ],
+    "source_ids": [
+      "src-cambridge-get-2026",
+      "src-cambridge-get-grammar-2026",
+      "src-cambridge-get-forms-2026"
+    ]
+  },
+  "details": {},
+  "supplementary": {}
+}
