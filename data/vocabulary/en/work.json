@@ -2,7 +2,7 @@
   "id": "voc-en-work-0001",
   "entity_type": "vocabulary_entry",
   "schema_version": "1.0.0",
-  "content_version": 1,
+  "content_version": 2,
   "lifecycle_status": "draft",
   "created_at": "2026-12-24T00:00:00Z",
   "updated_at": "2026-12-24T00:00:00Z",
@@ -45,7 +45,7 @@
         "part_of_speech": [
           "verb"
         ],
-        "definition": "To do a job or activity; also, the activity someone does to earn money.",
+        "definition": "To do a job or perform an activity, especially to earn money.",
         "translations": [
           {
             "language": "fa-IR",
@@ -56,14 +56,14 @@
           "neutral"
         ],
         "countability": "not_applicable",
-        "transitivity": "unknown",
+        "transitivity": "intransitive",
         "educational_priority": "essential",
         "cefr_relevance": [
           "A1",
           "A2"
         ],
         "example_policy": {
-          "target_count": 20,
+          "target_count": 12,
           "actual_count": 1,
           "coverage_status": "in_progress",
           "distribution": {
@@ -80,14 +80,131 @@
             "entity_type": "example",
             "id": "ex-en-work-a1-0001"
           }
+        ],
+        "notes": [
+          "In this sense, work is an intransitive verb: work in a place, work for an employer, or work as a teacher. Use work on something for an activity or task."
+        ]
+      },
+      {
+        "sense_id": "sen-work-002",
+        "display_order": 2,
+        "part_of_speech": [
+          "noun"
+        ],
+        "definition": "An activity or job that a person does, especially as part of their employment; also effort spent to achieve something.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "کار؛ شغل؛ فعالیت؛ تلاش"
+          }
+        ],
+        "register": [
+          "neutral"
+        ],
+        "countability": "both",
+        "transitivity": "not_applicable",
+        "educational_priority": "essential",
+        "cefr_relevance": [
+          "A1",
+          "A2",
+          "B1"
+        ],
+        "example_policy": {
+          "target_count": 12,
+          "actual_count": 1,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 0,
+            "A2": 1,
+            "B1": 0,
+            "B2": 0,
+            "C1": 0,
+            "C2": 0
+          }
+        },
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-work-a2-0002"
+          }
+        ],
+        "notes": [
+          "Uncountable when referring generally to employment or tasks (I have work to do); countable when referring to a piece or type of artistic or literary work (a work of art)."
         ]
       }
     ]
   },
-  "details": {},
+  "details": {
+    "word_forms": [
+      {
+        "form": "work",
+        "form_type": "base",
+        "is_irregular": false
+      },
+      {
+        "form": "works",
+        "form_type": "third_person_singular",
+        "is_irregular": false
+      },
+      {
+        "form": "worked",
+        "form_type": "past",
+        "is_irregular": false
+      },
+      {
+        "form": "worked",
+        "form_type": "past_participle",
+        "is_irregular": false
+      },
+      {
+        "form": "working",
+        "form_type": "present_participle",
+        "is_irregular": false
+      }
+    ],
+    "pronunciations": [
+      {
+        "notation": "IPA",
+        "value": "/wɝːk/",
+        "locale": "en-US",
+        "accent": "General American"
+      },
+      {
+        "notation": "IPA",
+        "value": "/wɜːk/",
+        "locale": "en-GB",
+        "accent": "Standard British English"
+      }
+    ],
+    "word_behavior_patterns": [
+      {
+        "pattern": "work + place / for + employer / as + occupation",
+        "explanation": "Use the intransitive verb to describe a workplace, employer, or job.",
+        "sense_id": "sen-work-001",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-work-a1-0001"
+          }
+        ]
+      },
+      {
+        "pattern": "have work to do",
+        "explanation": "Use work as an uncountable noun for tasks or employment.",
+        "sense_id": "sen-work-002",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-work-a2-0002"
+          }
+        ]
+      }
+    ]
+  },
   "supplementary": {
     "editorial_notes": [
-      "Initial high-utility vocabulary batch. Translation is sense-specific. No corpus rank is claimed."
+      "Initial high-utility vocabulary batch. Translation is sense-specific. No corpus rank is claimed.",
+      "A separate noun sense has been added; countability differs by noun use. Research and independent review remain outstanding."
     ]
   }
 }
