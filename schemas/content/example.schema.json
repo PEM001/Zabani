@@ -96,6 +96,12 @@
             "$ref": "#/$defs/entityRef"
           }
         },
+        "expression_refs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/entityRef"
+          }
+        },
         "source_ids": {
           "type": "array",
           "items": {
