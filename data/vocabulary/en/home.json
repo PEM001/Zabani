@@ -118,7 +118,7 @@
         ],
         "countability": "countable",
         "transitivity": "not_applicable",
-        "educational_priority": "important",
+        "educational_priority": "high",
         "cefr_relevance": [
           "A2",
           "B1"
@@ -210,7 +210,7 @@
         ],
         "countability": "not_applicable",
         "transitivity": "not_applicable",
-        "educational_priority": "important",
+        "educational_priority": "high",
         "cefr_relevance": [
           "A2",
           "B1"
@@ -256,7 +256,7 @@
         ],
         "countability": "both",
         "transitivity": "not_applicable",
-        "educational_priority": "useful",
+        "educational_priority": "medium",
         "cefr_relevance": [
           "B1",
           "B2"
