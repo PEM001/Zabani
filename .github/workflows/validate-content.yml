@@ -1,5 +1,5 @@
 name: Validate content
-# Keeps generated vocabulary inventory and canonical content in sync.
+# Keeps generated vocabulary inventory, dossier coverage, and canonical content in sync.
 
 on:
   push:
