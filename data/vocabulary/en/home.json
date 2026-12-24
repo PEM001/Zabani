@@ -2,7 +2,7 @@
   "id": "voc-en-home-0001",
   "entity_type": "vocabulary_entry",
   "schema_version": "1.0.0",
-  "content_version": 1,
+  "content_version": 2,
   "lifecycle_status": "draft",
   "created_at": "2026-12-24T00:00:00Z",
   "updated_at": "2026-12-24T00:00:00Z",
@@ -14,24 +14,34 @@
   },
   "provenance": {
     "created_by": "Zabani editorial seed",
-    "sources": [],
+    "sources": [
+      {
+        "source_id": "cambridge-home-dictionary",
+        "source_type": "dictionary",
+        "title": "HOME | English meaning - Cambridge Dictionary",
+        "author_or_publisher": "Cambridge University Press & Assessment",
+        "url": "https://dictionary.cambridge.org/dictionary/english/home",
+        "accessed_at": "2026-12-24T00:00:00Z",
+        "notes": "Consulted for noun senses (dwelling, place of origin, care institution), adjective uses and adverbial movement; Cambridge Grammar Today consulted for house/home and the zero-preposition adverb pattern. Zabani examples are original."
+      }
+    ],
     "review": {
       "review_status": "not_reviewed",
-      "notes": "Original learner-oriented draft; requires dictionary/corpus verification and editorial review."
+      "notes": "Cambridge Dictionary and English Grammar Today consulted. Sense boundaries and Persian glosses need independent review; no corpus frequency or etymological claim is made."
     }
   },
   "coverage": {
     "educational": {
       "status": "in_progress",
-      "notes": "Core learner sense, Persian translation and one linked example drafted; additional senses and learning sections remain to be developed."
+      "notes": "Five senses across noun, adverb and adjective; six translated examples, IPA, forms and patterns drafted. Exercises, audio and extended learner support remain."
     },
     "research": {
-      "status": "not_researched",
-      "notes": "No external dictionary or corpus evidence attached; frequency is not asserted."
+      "status": "in_progress",
+      "notes": "Cambridge Dictionary and Cambridge Grammar Today consulted; corpus frequency, full regional comparison and etymology not researched."
     },
     "publication_readiness": {
       "status": "not_started",
-      "notes": "Draft only; not approved for publication."
+      "notes": "Editorial review and remaining dossier sections outstanding."
     }
   },
   "primary": {
@@ -45,17 +55,17 @@
         "part_of_speech": [
           "noun"
         ],
-        "definition": "A place where someone lives.",
+        "definition": "The place where a person lives, especially with their family, or the place they regard as their own.",
         "translations": [
           {
             "language": "fa-IR",
-            "text": "خانه؛ منزل"
+            "text": "خانه؛ منزل؛ محل زندگی"
           }
         ],
         "register": [
           "neutral"
         ],
-        "countability": "unknown",
+        "countability": "both",
         "transitivity": "not_applicable",
         "educational_priority": "essential",
         "cefr_relevance": [
@@ -64,10 +74,10 @@
         ],
         "example_policy": {
           "target_count": 20,
-          "actual_count": 1,
+          "actual_count": 2,
           "coverage_status": "in_progress",
           "distribution": {
-            "A1": 1,
+            "A1": 2,
             "A2": 0,
             "B1": 0,
             "B2": 0,
@@ -79,15 +89,641 @@
           {
             "entity_type": "example",
             "id": "ex-en-home-a1-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-home-a1-0002"
           }
+        ],
+        "notes": [
+          "Home emphasizes the place where someone belongs or lives; house more specifically names the building.",
+          "Home is often uncountable when referring to one's own place of residence, but countable for individual homes or care institutions."
+        ]
+      },
+      {
+        "sense_id": "sen-home-002",
+        "display_order": 2,
+        "part_of_speech": [
+          "noun"
+        ],
+        "definition": "A place where people who need care or support live, such as a nursing home or children's home.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "مرکز نگهداری؛ خانهٔ سالمندان؛ مرکز مراقبتی"
+          }
+        ],
+        "register": [
+          "neutral"
+        ],
+        "countability": "countable",
+        "transitivity": "not_applicable",
+        "educational_priority": "important",
+        "cefr_relevance": [
+          "A2",
+          "B1"
+        ],
+        "example_policy": {
+          "target_count": 8,
+          "actual_count": 1,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 0,
+            "A2": 1,
+            "B1": 0,
+            "B2": 0,
+            "C1": 0,
+            "C2": 0
+          }
+        },
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-home-a2-0001"
+          }
+        ],
+        "notes": [
+          "Common compounds include care home, nursing home and children's home; the exact institution type is specified by the modifier."
+        ]
+      },
+      {
+        "sense_id": "sen-home-003",
+        "display_order": 3,
+        "part_of_speech": [
+          "adverb"
+        ],
+        "definition": "To or toward the place where someone lives or belongs, used with verbs of movement without the preposition to.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "به خانه؛ به منزل؛ به محل زندگی"
+          }
+        ],
+        "register": [
+          "neutral"
+        ],
+        "countability": "not_applicable",
+        "transitivity": "not_applicable",
+        "educational_priority": "essential",
+        "cefr_relevance": [
+          "A1",
+          "A2"
+        ],
+        "example_policy": {
+          "target_count": 15,
+          "actual_count": 1,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 0,
+            "A2": 1,
+            "B1": 0,
+            "B2": 0,
+            "C1": 0,
+            "C2": 0
+          }
+        },
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-home-a2-0002"
+          }
+        ],
+        "notes": [
+          "Say go home, come home, get home and drive someone home, not go to home or drive to home."
+        ]
+      },
+      {
+        "sense_id": "sen-home-004",
+        "display_order": 4,
+        "part_of_speech": [
+          "adjective"
+        ],
+        "definition": "Relating to, made at, or intended for use in the place where someone lives.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "خانگی؛ مربوط به خانه؛ مخصوص استفاده در خانه"
+          }
+        ],
+        "register": [
+          "neutral"
+        ],
+        "countability": "not_applicable",
+        "transitivity": "not_applicable",
+        "educational_priority": "important",
+        "cefr_relevance": [
+          "A2",
+          "B1"
+        ],
+        "example_policy": {
+          "target_count": 8,
+          "actual_count": 1,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 0,
+            "A2": 1,
+            "B1": 0,
+            "B2": 0,
+            "C1": 0,
+            "C2": 0
+          }
+        },
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-home-a2-0003"
+          }
+        ],
+        "notes": [
+          "Usually attributive, before a noun, as in home cooking, home address and home computer."
+        ]
+      },
+      {
+        "sense_id": "sen-home-005",
+        "display_order": 5,
+        "part_of_speech": [
+          "noun"
+        ],
+        "definition": "The place or country where a person, animal, or thing originally comes from or naturally belongs.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "زادگاه؛ موطن؛ خاستگاه"
+          }
+        ],
+        "register": [
+          "neutral"
+        ],
+        "countability": "both",
+        "transitivity": "not_applicable",
+        "educational_priority": "useful",
+        "cefr_relevance": [
+          "B1",
+          "B2"
+        ],
+        "example_policy": {
+          "target_count": 8,
+          "actual_count": 1,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 0,
+            "A2": 0,
+            "B1": 1,
+            "B2": 0,
+            "C1": 0,
+            "C2": 0
+          }
+        },
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-home-b1-0001"
+          }
+        ],
+        "notes": [
+          "Often appears in the home of + person/thing pattern."
         ]
       }
     ]
   },
-  "details": {},
+  "details": {
+    "word_forms": [
+      {
+        "form": "home",
+        "form_type": "singular",
+        "is_irregular": false
+      },
+      {
+        "form": "homes",
+        "form_type": "plural",
+        "is_irregular": false
+      },
+      {
+        "form": "home's",
+        "form_type": "possessive",
+        "is_irregular": false
+      },
+      {
+        "form": "homes'",
+        "form_type": "other",
+        "is_irregular": false,
+        "notes": "Plural possessive spelling."
+      }
+    ],
+    "pronunciations": [
+      {
+        "notation": "IPA",
+        "value": "/həʊm/",
+        "locale": "en-GB",
+        "accent": "Standard British English"
+      },
+      {
+        "notation": "IPA",
+        "value": "/hoʊm/",
+        "locale": "en-US",
+        "accent": "General American"
+      }
+    ],
+    "word_behavior_patterns": [
+      {
+        "pattern": "at home",
+        "explanation": "Use at home to describe being in one's own place of residence.",
+        "sense_id": "sen-home-001",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-home-a1-0001"
+          }
+        ]
+      },
+      {
+        "pattern": "go/come/get home (without to)",
+        "explanation": "Home is an adverb after verbs of movement; do not add the preposition to.",
+        "sense_id": "sen-home-003",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-home-a2-0002"
+          }
+        ]
+      },
+      {
+        "pattern": "a care/nursing/children's home",
+        "explanation": "A countable compound noun naming a residential care institution.",
+        "sense_id": "sen-home-002",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-home-a2-0001"
+          }
+        ]
+      },
+      {
+        "pattern": "home + noun",
+        "explanation": "Home is commonly used before a noun as an adjective, e.g. home cooking or home address.",
+        "sense_id": "sen-home-004",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-home-a2-0003"
+          }
+        ]
+      },
+      {
+        "pattern": "the home of + person/thing",
+        "explanation": "Names the place or origin associated with someone or something.",
+        "sense_id": "sen-home-005",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-home-b1-0001"
+          }
+        ]
+      }
+    ],
+    "expression_refs": [],
+    "phrasal_verb_refs": [],
+    "collocation_refs": []
+  },
   "supplementary": {
     "editorial_notes": [
-      "Initial high-utility vocabulary batch. Translation is sense-specific. No corpus rank is claimed."
+      "Distinguish home from house: home foregrounds residence, belonging or domestic life; house normally denotes the physical building.",
+      "In movement constructions home functions adverbially and takes no preceding to.",
+      "Cambridge sources consulted; no corpus-frequency ranking or etymology asserted."
+    ]
+  },
+  "vocabulary_dossier": {
+    "dossier_version": "1.0.0",
+    "groups": [
+      {
+        "group_id": "identity_spelling",
+        "title": "Identity & Spelling",
+        "purpose": "Headword and standard spelling checked against Cambridge.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Headword and standard spelling checked against Cambridge."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "meanings_senses",
+        "title": "Meanings & Senses",
+        "purpose": "Five noun/adverb/adjective senses distinguished and translated.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Five noun/adverb/adjective senses distinguished and translated."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "translations",
+        "title": "Translations",
+        "purpose": "Persian glosses supplied for all five senses; contrastive review remains.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Persian glosses supplied for all five senses; contrastive review remains."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "pronunciation",
+        "title": "Pronunciation",
+        "purpose": "UK /həʊm/ and US /hoʊm/ IPA recorded; audio review remains.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "UK /həʊm/ and US /hoʊm/ IPA recorded; audio review remains."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "word_forms_inflections",
+        "title": "Word Forms & Inflections",
+        "purpose": "Regular plural and possessive forms recorded; word-family coverage remains.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Regular plural and possessive forms recorded; word-family coverage remains."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "grammar_word_patterns",
+        "title": "Grammar & Word Patterns",
+        "purpose": "At home, go home, care home, home + noun and home of patterns documented.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "At home, go home, care home, home + noun and home of patterns documented."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "examples_sentence_structure",
+        "title": "Examples & Sentence Structure",
+        "purpose": "Six translated original examples linked to senses; broader level coverage remains.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Six translated original examples linked to senses; broader level coverage remains."
+          }
+        ],
+        "content_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-home-a1-0002"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-home-a2-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-home-a2-0002"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-home-a2-0003"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-home-b1-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-home-b2-0001"
+          }
+        ]
+      },
+      {
+        "group_id": "expressions_idioms",
+        "title": "Expressions & Idioms",
+        "purpose": "Make yourself at home, feel at home and bring/take home require separate records and review.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Make yourself at home, feel at home and bring/take home require separate records and review."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "phrasal_verbs",
+        "title": "Phrasal Verbs",
+        "purpose": "No core phrasal-verb inventory completed; take home and bring home require sense-specific analysis.",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "not_researched",
+            "explanation": "No core phrasal-verb inventory completed; take home and bring home require sense-specific analysis."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "collocations",
+        "title": "Collocations",
+        "purpose": "Home address, home town, home country, home team and home cooking identified; collocation entities remain.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Home address, home town, home country, home team and home cooking identified; collocation entities remain."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "word_formation_compounds",
+        "title": "Word Formation & Compounds",
+        "purpose": "Compound families such as homework, homeless and homeowner require research.",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "not_researched",
+            "explanation": "Compound families such as homework, homeless and homeowner require research."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "semantic_relations",
+        "title": "Semantic Relations",
+        "purpose": "House, residence, dwelling, hometown and origin are related but not interchangeable.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "House, residence, dwelling, hometown and origin are related but not interchangeable."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "homophones_confusables",
+        "title": "Homophones & Confusables",
+        "purpose": "No high-priority homophone identified; home/house contrast documented.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "No high-priority homophone identified; home/house contrast documented."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "usage_register",
+        "title": "Usage & Register",
+        "purpose": "Neutral core usage recorded; figurative and institutional contexts need review.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Neutral core usage recorded; figurative and institutional contexts need review."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "regional_usage",
+        "title": "Regional Usage",
+        "purpose": "UK/US pronunciation recorded; stay home/stay at home and institutional terms need comparison.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "UK/US pronunciation recorded; stay home/stay at home and institutional terms need comparison."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "domain_specific_usage",
+        "title": "Domain-Specific Usage",
+        "purpose": "Sports home/away and care-institution uses identified; specialist review remains.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Sports home/away and care-institution uses identified; specialist review remains."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "etymology_history",
+        "title": "Etymology & History",
+        "purpose": "Not researched; no historical claims added.",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "not_researched",
+            "explanation": "Not researched; no historical claims added."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "culture_sensitive_usage",
+        "title": "Culture & Sensitive Usage",
+        "purpose": "Family, belonging and residential-care contexts need cultural review.",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "not_researched",
+            "explanation": "Family, belonging and residential-care contexts need cultural review."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "common_mistakes",
+        "title": "Common Mistakes",
+        "purpose": "Home vs house and go home vs go to home are flagged; learner-error evidence remains.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Home vs house and go home vs go to home are flagged; learner-error evidence remains."
+          }
+        ],
+        "content_refs": []
+      },
+      {
+        "group_id": "learning_support",
+        "title": "Learning Support",
+        "purpose": "Sense glosses, patterns and translations drafted; exercises, audio and spaced review remain.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Sense glosses, patterns and translations drafted; exercises, audio and spaced review remain."
+          }
+        ],
+        "content_refs": []
+      }
+    ],
+    "overall_notes": [
+      "Source-informed draft; not complete or approved for publication.",
+      "Cambridge Dictionary and Cambridge Grammar Today consulted; corpus frequency, etymology, full expression inventory and independent editorial review remain outstanding."
     ]
   }
 }

@@ -7,7 +7,7 @@
   "created_at": "2026-12-23T00:00:00Z",
   "record_counts": {
     "vocabulary_entry": 100,
-    "example": 209,
+    "example": 215,
     "idiom": 2,
     "common_expression": 1,
     "phrasal_verb": 5,
@@ -1720,6 +1720,36 @@
       "entity_type": "example",
       "id": "ex-en-go-b1-0003",
       "path": "examples/en/ex-en-go-b1-0003.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-home-a1-0002",
+      "path": "examples/en/ex-en-home-a1-0002.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-home-a2-0001",
+      "path": "examples/en/ex-en-home-a2-0001.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-home-a2-0002",
+      "path": "examples/en/ex-en-home-a2-0002.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-home-a2-0003",
+      "path": "examples/en/ex-en-home-a2-0003.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-home-b1-0001",
+      "path": "examples/en/ex-en-home-b1-0001.json"
+    },
+    {
+      "entity_type": "example",
+      "id": "ex-en-home-b2-0001",
+      "path": "examples/en/ex-en-home-b2-0001.json"
     }
   ],
   "notes": [
