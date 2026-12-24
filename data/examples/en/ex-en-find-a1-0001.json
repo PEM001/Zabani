@@ -32,13 +32,13 @@
     }
   },
   "primary": {
-    "text": "I find every day.",
+    "text": "I cannot find my keys.",
     "target_language": "en",
     "translations": [
       {
         "language": "fa-IR",
-        "text": "من هر روز پیدا کردن.",
-        "translation_style": "learner_friendly"
+        "text": "نمی‌توانم کلیدهایم را پیدا کنم.",
+        "translation_style": "natural"
       }
     ],
     "cefr": "A1",
