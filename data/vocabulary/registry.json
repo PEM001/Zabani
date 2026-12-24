@@ -416,7 +416,7 @@
       "priority_tier": "unassigned",
       "content_path": "data/vocabulary/en/day.json",
       "sense_count": 1,
-      "word_form_count": 0,
+      "word_form_count": 4,
       "coverage_status": {
         "educational": "in_progress",
         "research": "not_researched",
@@ -636,7 +636,7 @@
       "priority_tier": "unassigned",
       "content_path": "data/vocabulary/en/food.json",
       "sense_count": 1,
-      "word_form_count": 0,
+      "word_form_count": 2,
       "coverage_status": {
         "educational": "in_progress",
         "research": "not_researched",
@@ -1476,7 +1476,7 @@
       "priority_tier": "unassigned",
       "content_path": "data/vocabulary/en/school.json",
       "sense_count": 1,
-      "word_form_count": 0,
+      "word_form_count": 4,
       "coverage_status": {
         "educational": "in_progress",
         "research": "not_researched",
@@ -1716,7 +1716,7 @@
       "priority_tier": "unassigned",
       "content_path": "data/vocabulary/en/time.json",
       "sense_count": 1,
-      "word_form_count": 0,
+      "word_form_count": 4,
       "coverage_status": {
         "educational": "in_progress",
         "research": "not_researched",
