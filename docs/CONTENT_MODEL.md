@@ -83,3 +83,26 @@ Run `python tools/build_vocabulary_index.py` to regenerate both files, or
 `python tools/build_vocabulary_index.py --check` to verify that committed
 indexes match the source records. CI runs the check and fails on duplicate
 lexical identities or stale generated files.
+
+## Vocabulary dossier and section coverage
+
+Every vocabulary entry may carry a `vocabulary_dossier` validated by
+`schemas/vocabulary/vocabulary-dossier.schema.json`. The dossier contains the
+20 canonical reference groups: identity/spelling; meanings/senses; translations;
+pronunciation; word forms/inflections; grammar/word patterns; examples/sentence
+structure; expressions/idioms; phrasal verbs; collocations; word formation/
+compounds; semantic relations; homophones/confusables; usage/register; regional
+usage; domain-specific usage; etymology/history; culture/sensitive usage;
+common mistakes; and learning support.
+
+Each group has a stable ID, purpose, section status, explanatory overview,
+subtopics, content references and optional target/actual metrics. Independent
+examples, expressions, grammar concepts and research records remain separate
+entities and are referenced rather than copied into the dossier. A section
+overview is not evidence that the section is complete. Empty references and
+incomplete metrics must remain visible as gaps.
+
+The validator requires all 20 group IDs exactly once when a dossier is present.
+Example targets are tracked per sense; the main car sense targets 30 examples
+(5 at each CEFR level A1-C2), while secondary senses have separate targets.
+Targets are editorial production goals, not assertions of existing content.
