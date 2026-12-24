@@ -271,6 +271,12 @@ def main() -> int:
         checkpoint.parent.mkdir(parents=True, exist_ok=True)
     mode = "a" if args.resume else "x"
     since_checkpoint = 0
+    if checkpoint and not args.resume:
+        _write_checkpoint(checkpoint, {
+            "checkpoint_version": 1, "config": config,
+            "scanned_rows": 0, "candidate_records": 0,
+            "output_bytes": 0, "completed": False,
+        })
     try:
         with target.open(mode, encoding="utf-8") as out:
             for row in iter_rows(source):
