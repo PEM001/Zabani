@@ -32,13 +32,13 @@
     }
   },
   "primary": {
-    "text": "I open every day.",
+    "text": "Please open the window.",
     "target_language": "en",
     "translations": [
       {
         "language": "fa-IR",
-        "text": "من هر روز باز کردن.",
-        "translation_style": "learner_friendly"
+        "text": "لطفاً پنجره را باز کن.",
+        "translation_style": "natural"
       }
     ],
     "cefr": "A1",
