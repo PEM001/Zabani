@@ -32,13 +32,13 @@
     }
   },
   "primary": {
-    "text": "I have a night.",
+    "text": "I sleep well at night.",
     "target_language": "en",
     "translations": [
       {
         "language": "fa-IR",
-        "text": "من یک شب دارم.",
-        "translation_style": "learner_friendly"
+        "text": "من شب‌ها خوب می‌خوابم.",
+        "translation_style": "natural"
       }
     ],
     "cefr": "A1",
