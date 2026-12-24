@@ -2,7 +2,7 @@
   "id": "voc-en-car-0001",
   "entity_type": "vocabulary_entry",
   "schema_version": "1.0.0",
-  "content_version": 2,
+  "content_version": 3,
   "lifecycle_status": "draft",
   "created_at": "2026-12-23T00:00:00Z",
   "updated_at": "2026-12-24T00:00:00Z",
@@ -58,15 +58,51 @@
           {
             "entity_type": "example",
             "id": "ex-en-car-a1-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-car-a1-0002"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-car-a1-0003"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-car-a1-0004"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-car-a1-0005"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-car-a2-0006"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-car-a2-0007"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-car-a2-0008"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-car-a2-0009"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-car-a2-0010"
           }
         ],
         "example_policy": {
           "target_count": 30,
-          "actual_count": 1,
+          "actual_count": 10,
           "coverage_status": "in_progress",
           "distribution": {
-            "A1": 1,
-            "A2": 0,
+            "A1": 5,
+            "A2": 5,
             "B1": 0,
             "B2": 0,
             "C1": 0,
@@ -410,7 +446,7 @@
         "title": "Examples & Sentence Structure",
         "purpose": "Build sense-linked, level-graded examples with translation, token links and sentence analysis.",
         "status": "in_progress",
-        "explanation": "The road-vehicle sense has one linked pilot example and a target of 30 examples: five at each CEFR level A1–C2. The railway and elevator senses have separate targets of eight and five examples. Targets are editorial goals, not claims of completed content.",
+        "explanation": "The road-vehicle sense now has ten linked original examples: five A1 and five A2. The target remains 30, with five per CEFR level A1–C2. Railway and elevator senses still need separate examples.",
         "subtopics": [
           {
             "subtopic_id": "sense_001_examples_a1_c2",
@@ -442,6 +478,42 @@
           {
             "entity_type": "example",
             "id": "ex-en-car-a1-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-car-a1-0002"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-car-a1-0003"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-car-a1-0004"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-car-a1-0005"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-car-a2-0006"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-car-a2-0007"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-car-a2-0008"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-car-a2-0009"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-car-a2-0010"
           }
         ],
         "source_ids": [],
@@ -451,12 +523,13 @@
           "main_sense_per_cefr_target": 5
         },
         "actual_metrics": {
-          "main_sense_A1": 1,
-          "main_sense_A2": 0,
+          "main_sense_A1": 5,
+          "main_sense_A2": 5,
           "main_sense_B1": 0,
           "main_sense_B2": 0,
           "main_sense_C1": 0,
-          "main_sense_C2": 0
+          "main_sense_C2": 0,
+          "main_sense_example_actual": 10
         },
         "editorial_notes": [
           "This section is a structured editorial dossier. Empty content_refs mean no independent content record has been authored yet; do not treat the explanatory overview as a completed section."
