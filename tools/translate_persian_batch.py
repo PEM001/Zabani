@@ -81,6 +81,33 @@ def call_api(endpoint: str, api_key: str, model: str, task: dict[str, Any],
     return text.strip()
 
 
+def repair_jsonl_tail(path: Path) -> None:
+    """Drop an incomplete final JSONL record left by an interrupted append."""
+    if not path.exists() or path.stat().st_size == 0:
+        return
+    with path.open("rb+") as handle:
+        handle.seek(0, os.SEEK_END)
+        size = handle.tell()
+        handle.seek(-1, os.SEEK_END)
+        if handle.read(1) == b"\\n":
+            return
+        position = size
+        while position > 0:
+            step = min(1024 * 1024, position)
+            position -= step
+            handle.seek(position)
+            chunk = handle.read(step)
+            newline = chunk.rfind(b"\\n")
+            if newline >= 0:
+                handle.truncate(position + newline + 1)
+                handle.flush()
+                os.fsync(handle.fileno())
+                return
+        handle.truncate(0)
+        handle.flush()
+        os.fsync(handle.fileno())
+
+
 def load_database(connection: sqlite3.Connection, queue_path: Path,
                   output_path: Path) -> tuple[int, int]:
     connection.execute("CREATE TABLE tasks (task_id TEXT PRIMARY KEY, payload TEXT NOT NULL)")
@@ -155,6 +182,7 @@ def main() -> int:
     written = errors = attempted = 0
     interval = 60.0 / args.requests_per_minute
     last_request = 0.0
+    repair_jsonl_tail(output_path)
     with tempfile.TemporaryDirectory(prefix="zabani-translation-") as tmp:
         db_path = Path(tmp) / "translation.sqlite3"
         with sqlite3.connect(db_path) as connection:

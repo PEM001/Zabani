@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       max_tasks:
-        description: "Maximum new sense translations (start with 25)"
+        description: "Maximum new sense translations in this run (25 for pilot; increase after review)"
         required: true
         default: "25"
         type: string
@@ -12,6 +12,11 @@ on:
         description: "Provider request rate limit"
         required: true
         default: "10"
+        type: string
+      resume_from_run_id:
+        description: "Optional previous successful/partial pilot run ID whose draft artifact should be resumed"
+        required: false
+        default: ""
         type: string
 
 permissions:
@@ -29,6 +34,27 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Validate run limits and resume identifier
+        env:
+          MAX_TASKS: ${{ inputs.max_tasks }}
+          REQUESTS_PER_MINUTE: ${{ inputs.requests_per_minute }}
+          RESUME_FROM_RUN_ID: ${{ inputs.resume_from_run_id }}
+        run: |
+          python - <<'PY'
+          import os, re
+          try:
+              maximum = int(os.environ["MAX_TASKS"])
+              rate = float(os.environ["REQUESTS_PER_MINUTE"])
+          except ValueError:
+              raise SystemExit("max_tasks and requests_per_minute must be numeric")
+          if not 1 <= maximum <= 10000:
+              raise SystemExit("max_tasks must be between 1 and 10000 per run")
+          if not 0.1 <= rate <= 60:
+              raise SystemExit("requests_per_minute must be between 0.1 and 60")
+          run_id = os.environ["RESUME_FROM_RUN_ID"]
+          if run_id and not re.fullmatch(r"[0-9]+", run_id):
+              raise SystemExit("resume_from_run_id must be a numeric GitHub Actions run ID")
+          PY
       - name: Require API secret
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
@@ -44,28 +70,63 @@ jobs:
           run-id: 51541619297
           github-token: ${{ secrets.GITHUB_TOKEN }}
           path: build/translation-queue
-      - name: Run resumable translation pilot
+      - name: Restore draft output from an earlier pilot run
+        if: inputs.resume_from_run_id != ''
+        uses: actions/download-artifact@v4
+        with:
+          name: zabani-persian-translation-pilot-${{ inputs.resume_from_run_id }}
+          run-id: ${{ inputs.resume_from_run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: build/translation-output/recovery
+      - name: Prepare resumable output file
+        if: inputs.resume_from_run_id != ''
+        run: |
+          test -f build/translation-output/recovery/machine-drafts.jsonl
+          cp build/translation-output/recovery/machine-drafts.jsonl build/translation-output/machine-drafts.jsonl
+          rm -rf build/translation-output/recovery
+      - name: Run bounded resumable translation batch
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           ZABANI_LLM_MODEL: ${{ vars.ZABANI_LLM_MODEL || 'gpt-4.1-mini' }}
           MAX_TASKS: ${{ inputs.max_tasks }}
           REQUESTS_PER_MINUTE: ${{ inputs.requests_per_minute }}
         run: |
-          python tools/translate_persian_batch.py \
-            --queue build/translation-queue/persian-translation-tasks.jsonl \
-            --output build/translation-output/machine-drafts.jsonl \
-            --max-tasks "$MAX_TASKS" \
-            --requests-per-minute "$REQUESTS_PER_MINUTE" \
-            --checkpoint-every 5
-      - name: Validate pilot submissions
+          python tools/translate_persian_batch.py             --queue build/translation-queue/persian-translation-tasks.jsonl             --output build/translation-output/machine-drafts.jsonl             --max-tasks "$MAX_TASKS"             --requests-per-minute "$REQUESTS_PER_MINUTE"             --checkpoint-every 5
+      - name: Validate cumulative draft submissions
         if: always() && hashFiles('build/translation-output/machine-drafts.jsonl') != ''
         run: |
-          python tools/validate_persian_translations.py \
-            --queue build/translation-queue/persian-translation-tasks.jsonl \
-            --submissions build/translation-output/machine-drafts.jsonl \
-            --output build/translation-output/validated-review-drafts.jsonl \
-            --report build/translation-output/validation-report.json
-      - name: Upload review-only translation outputs
+          python tools/validate_persian_translations.py             --queue build/translation-queue/persian-translation-tasks.jsonl             --submissions build/translation-output/machine-drafts.jsonl             --output build/translation-output/validated-review-drafts.jsonl             --report build/translation-output/validation-report.json
+      - name: Write run and continuation instructions
+        if: always() && hashFiles('build/translation-output/machine-drafts.jsonl') != ''
+        env:
+          MAX_TASKS: ${{ inputs.max_tasks }}
+          REQUESTS_PER_MINUTE: ${{ inputs.requests_per_minute }}
+          RESUMED_FROM: ${{ inputs.resume_from_run_id }}
+          RUN_ID: ${{ github.run_id }}
+          MODEL: ${{ vars.ZABANI_LLM_MODEL || 'gpt-4.1-mini' }}
+        run: |
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          p = Path("build/translation-output/run-manifest.json")
+          report = json.loads(Path("build/translation-output/validation-report.json").read_text()) if Path("build/translation-output/validation-report.json").exists() else {}
+          manifest = {
+              "run_id": os.environ["RUN_ID"],
+              "resumed_from_run_id": os.environ["RESUMED_FROM"] or None,
+              "model": os.environ["MODEL"],
+              "max_new_tasks_requested": int(os.environ["MAX_TASKS"]),
+              "requests_per_minute": float(os.environ["REQUESTS_PER_MINUTE"]),
+              "cumulative_submissions": report.get("submission_rows"),
+              "cumulative_accepted_submissions": report.get("accepted_submissions"),
+              "cumulative_invalid_rows": report.get("rejected_or_invalid_rows"),
+              "canonical_promotion": "blocked",
+              "next_resume_run_id": os.environ["RUN_ID"],
+              "artifact_name": "zabani-persian-translation-pilot-" + os.environ["RUN_ID"],
+          }
+          p.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+          print(json.dumps(manifest, ensure_ascii=False))
+          PY
+      - name: Upload resumable review-only translation outputs
         if: always() && hashFiles('build/translation-output/**') != ''
         uses: actions/upload-artifact@v4
         with:

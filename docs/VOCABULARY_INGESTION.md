@@ -196,3 +196,8 @@ The Persian translation worker builds a temporary SQLite index on local disk rat
 ### Disk-backed translation submission validation
 
 The submission validator also builds a temporary SQLite index of queue task IDs and source payloads, then streams submissions directly into the validated JSONL output. It does not retain the 1.5-million-task queue or all accepted translations in RAM. Duplicate and unknown submissions are detected through indexed lookups. The report retains up to 1,000 detailed issue examples and includes the total invalid-row count plus an `issues_truncated` flag, preventing malformed large batches from exhausting memory. Structural validation still cannot judge semantic translation accuracy; every accepted row remains review data and canonical promotion stays blocked.
+
+
+### Resumable GitHub Actions translation batches
+
+The manual translation workflow accepts `max_tasks` (1–10,000), a provider rate limit and an optional `resume_from_run_id`. Each run writes a cumulative `machine-drafts.jsonl`, validates the full accumulated output and uploads it as `zabani-persian-translation-pilot-RUN_ID`. To continue, start the workflow again and set `resume_from_run_id` to the previous run's numeric ID; the workflow restores that artifact, appends only tasks not already present, and publishes a new cumulative artifact. Keep the chain of run artifacts until the work is complete because artifacts expire after 30 days. A failed or partial run can also be used as the resume source if its upload step produced an artifact. Each run is capped at 10,000 new requests to limit accidental spend; begin with a small pilot and inspect translations before increasing the cap. The workflow never promotes these drafts into canonical vocabulary.
