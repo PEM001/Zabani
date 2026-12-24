@@ -347,32 +347,13 @@
         "pattern": "come + time expression",
         "explanation": "Use come to describe an event or occasion arriving.",
         "sense_id": "sen-come-003"
-      },
-      {
-        "pattern": "come to + place",
-        "explanation": "Use to before a destination or event when describing movement towards it.",
-        "sense_id": "sen-come-001"
-      },
-      {
-        "pattern": "come from + place",
-        "explanation": "Use from to identify someone's or something's place of origin.",
-        "sense_id": "sen-come-001"
-      },
-      {
-        "pattern": "come + adjective / come true",
-        "explanation": "Some fixed combinations describe a change or result.",
-        "sense_id": "sen-come-004"
-      },
-      {
-        "pattern": "come + time expression",
-        "explanation": "Use come to describe an event or occasion arriving.",
-        "sense_id": "sen-come-003"
       }
     ]
   },
   "supplementary": {
     "editorial_notes": [
-      "Initial high-utility vocabulary batch. Translation is sense-specific. No corpus rank is claimed."
+      "Initial high-utility vocabulary batch. Translation is sense-specific. No corpus rank is claimed.",
+      "Editorial normalization: duplicate grammar-pattern records removed; original and expanded sense-linked examples retained."
     ]
   },
   "vocabulary_dossier": {
@@ -512,26 +493,6 @@
             "entity_type": "grammar_pattern",
             "id": "come-pattern-4",
             "content_version": 1
-          },
-          {
-            "entity_type": "grammar_pattern",
-            "id": "come-pattern-5",
-            "content_version": 1
-          },
-          {
-            "entity_type": "grammar_pattern",
-            "id": "come-pattern-6",
-            "content_version": 1
-          },
-          {
-            "entity_type": "grammar_pattern",
-            "id": "come-pattern-7",
-            "content_version": 1
-          },
-          {
-            "entity_type": "grammar_pattern",
-            "id": "come-pattern-8",
-            "content_version": 1
           }
         ],
         "explanation": "Initial pass completed only where supported by the current dictionary and grammar references. Further dedicated work and review are required."
@@ -550,6 +511,11 @@
           }
         ],
         "content_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-come-a1-0001",
+            "content_version": 1
+          },
           {
             "entity_type": "example",
             "id": "ex-en-come-expanded-01",
