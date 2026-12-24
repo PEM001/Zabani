@@ -189,8 +189,18 @@ def main() -> int:
     failed = False
     for path, content in expected.items():
         if args.check:
-            if not path.exists() or path.read_text(encoding="utf-8") != content:
+            actual = path.read_text(encoding="utf-8") if path.exists() else ""
+            if actual != content:
                 print(f"Out of date: {path.relative_to(ROOT)}")
+                import difflib
+                diff = difflib.unified_diff(
+                    actual.splitlines(), content.splitlines(),
+                    fromfile=f"committed/{path.relative_to(ROOT)}",
+                    tofile=f"generated/{path.relative_to(ROOT)}",
+                    lineterm=""
+                )
+                for line in diff:
+                    print(line)
                 failed = True
         else:
             path.parent.mkdir(parents=True, exist_ok=True)
