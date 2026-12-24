@@ -84,10 +84,10 @@
         ],
         "example_policy": {
           "target_count": 20,
-          "actual_count": 2,
+          "actual_count": 3,
           "coverage_status": "in_progress",
           "distribution": {
-            "A1": 1,
+            "A1": 2,
             "A2": 1,
             "B1": 0,
             "B2": 0,
@@ -96,6 +96,10 @@
           }
         },
         "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-drink-a1-0001"
+          },
           {
             "entity_type": "example",
             "id": "ex-en-drink-a1-0002"
@@ -481,6 +485,10 @@
           {
             "entity_type": "example",
             "id": "ex-en-drink-a2-0003"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-drink-a1-0001"
           }
         ]
       },
