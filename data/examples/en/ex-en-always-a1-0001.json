@@ -32,13 +32,13 @@
     }
   },
   "primary": {
-    "text": "I do it always.",
+    "text": "I always drink tea in the morning.",
     "target_language": "en",
     "translations": [
       {
         "language": "fa-IR",
-        "text": "من این کار را همیشه انجام می‌دهم.",
-        "translation_style": "learner_friendly"
+        "text": "من همیشه صبح‌ها چای می‌نوشم.",
+        "translation_style": "natural"
       }
     ],
     "cefr": "A1",
