@@ -2,7 +2,7 @@
   "id": "voc-en-drink-0001",
   "entity_type": "vocabulary_entry",
   "schema_version": "1.0.0",
-  "content_version": 1,
+  "content_version": 2,
   "lifecycle_status": "draft",
   "created_at": "2026-12-24T00:00:00Z",
   "updated_at": "2026-12-24T00:00:00Z",
@@ -13,25 +13,44 @@
     ]
   },
   "provenance": {
-    "created_by": "Zabani editorial seed",
-    "sources": [],
+    "created_by": "Zabani editorial team",
+    "sources": [
+      {
+        "source_id": "cambridge-drink-dictionary",
+        "source_type": "dictionary",
+        "title": "DRINK | English meaning - Cambridge Dictionary",
+        "author_or_publisher": "Cambridge University Press & Assessment",
+        "url": "https://dictionary.cambridge.org/dictionary/english/drink",
+        "accessed_at": "2026-12-24T00:00:00Z",
+        "notes": "Consulted for verb senses (liquid and alcohol), noun senses (liquid and alcoholic beverage), irregular forms and phraseology."
+      },
+      {
+        "source_id": "cambridge-drink-learner",
+        "source_type": "dictionary",
+        "title": "DRINK | meaning - Cambridge Learner's Dictionary",
+        "author_or_publisher": "Cambridge University Press & Assessment",
+        "url": "https://dictionary.cambridge.org/dictionary/learner-english/drink",
+        "accessed_at": "2026-12-24T00:00:00Z",
+        "notes": "Consulted for learner-level definitions, pronunciation, drank/drunk forms and common patterns."
+      }
+    ],
     "review": {
       "review_status": "not_reviewed",
-      "notes": "Draft seed; linguistic and reference verification required."
+      "notes": "Cambridge Dictionary and Learner's Dictionary consulted. Alcohol-related senses are descriptive lexical content, not recommendations; examples and translations require independent editorial review."
     }
   },
   "coverage": {
     "educational": {
       "status": "in_progress",
-      "notes": "Core sense, Persian gloss, part of speech and linked example supplied; full dossier content remains incomplete."
+      "notes": "Four verb/noun senses, irregular forms, IPA, patterns and six translated examples drafted; broader phraseology and learner support remain."
     },
     "research": {
-      "status": "not_researched",
-      "notes": "No dictionary/corpus evidence; frequency and etymology not asserted."
+      "status": "in_progress",
+      "notes": "Cambridge sources consulted; corpus frequency, full idiom/phrasal-verb inventory and etymology remain."
     },
     "publication_readiness": {
       "status": "not_started",
-      "notes": "Not reviewed or approved."
+      "notes": "Draft only; not approved for publication."
     }
   },
   "primary": {
@@ -40,23 +59,23 @@
     "entry_kind": "lexeme",
     "senses": [
       {
-        "sense_id": "sen-drink-001",
+        "sense_id": "sen-drink-verb-001",
         "display_order": 1,
         "part_of_speech": [
           "verb"
         ],
-        "definition": "A verb expressing the action of نوشیدن.",
+        "definition": "To take liquid into the mouth and swallow it.",
         "translations": [
           {
             "language": "fa-IR",
-            "text": "نوشیدن"
+            "text": "نوشیدن؛ مایعات نوشیدن"
           }
         ],
         "register": [
           "neutral"
         ],
         "countability": "not_applicable",
-        "transitivity": "unknown",
+        "transitivity": "both",
         "comparability": "not_applicable",
         "educational_priority": "essential",
         "cefr_relevance": [
@@ -65,11 +84,11 @@
         ],
         "example_policy": {
           "target_count": 20,
-          "actual_count": 1,
+          "actual_count": 2,
           "coverage_status": "in_progress",
           "distribution": {
             "A1": 1,
-            "A2": 0,
+            "A2": 1,
             "B1": 0,
             "B2": 0,
             "C1": 0,
@@ -79,16 +98,248 @@
         "example_refs": [
           {
             "entity_type": "example",
-            "id": "ex-en-drink-a1-0001"
+            "id": "ex-en-drink-a1-0002"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-drink-a2-0001"
+          }
+        ],
+        "notes": [
+          "Drink can be transitive (drink water) or intransitive (the animals came to drink).",
+          "Irregular forms: drink, drank, drunk, drinking."
+        ]
+      },
+      {
+        "sense_id": "sen-drink-verb-002",
+        "display_order": 2,
+        "part_of_speech": [
+          "verb"
+        ],
+        "definition": "To consume alcoholic beverages.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "نوشیدنی الکلی مصرف کردن؛ الکل نوشیدن"
+          }
+        ],
+        "register": [
+          "neutral"
+        ],
+        "countability": "not_applicable",
+        "transitivity": "intransitive",
+        "comparability": "not_applicable",
+        "educational_priority": "medium",
+        "cefr_relevance": [
+          "A2",
+          "B1"
+        ],
+        "example_policy": {
+          "target_count": 8,
+          "actual_count": 2,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 0,
+            "A2": 1,
+            "B1": 1,
+            "B2": 0,
+            "C1": 0,
+            "C2": 0
+          }
+        },
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-drink-a2-0002"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-drink-b1-0001"
+          }
+        ],
+        "notes": [
+          "The verb is often intransitive in this sense: drink, not drink something, when the object is understood as alcohol.",
+          "This entry describes meaning and usage without encouraging alcohol consumption."
+        ]
+      },
+      {
+        "sense_id": "sen-drink-noun-001",
+        "display_order": 3,
+        "part_of_speech": [
+          "noun"
+        ],
+        "definition": "A liquid, or an amount of liquid, that someone can drink.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "نوشیدنی؛ مقداری مایع برای نوشیدن"
+          }
+        ],
+        "register": [
+          "neutral"
+        ],
+        "countability": "both",
+        "transitivity": "not_applicable",
+        "comparability": "not_applicable",
+        "educational_priority": "essential",
+        "cefr_relevance": [
+          "A1",
+          "A2"
+        ],
+        "example_policy": {
+          "target_count": 12,
+          "actual_count": 2,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 1,
+            "A2": 0,
+            "B1": 0,
+            "B2": 1,
+            "C1": 0,
+            "C2": 0
+          }
+        },
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-drink-a1-0003"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-drink-b2-0001"
+          }
+        ],
+        "notes": [
+          "Countable for a serving or type (a drink, two drinks); uncountable for liquid in general in some contexts."
+        ]
+      },
+      {
+        "sense_id": "sen-drink-noun-002",
+        "display_order": 4,
+        "part_of_speech": [
+          "noun"
+        ],
+        "definition": "An alcoholic beverage; in plural drinks can also refer to a social occasion at which people have beverages.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "نوشیدنی الکلی؛ در جمع: دورهمی همراه نوشیدنی"
+          }
+        ],
+        "register": [
+          "neutral"
+        ],
+        "countability": "both",
+        "transitivity": "not_applicable",
+        "comparability": "not_applicable",
+        "educational_priority": "medium",
+        "cefr_relevance": [
+          "A2",
+          "B1"
+        ],
+        "example_policy": {
+          "target_count": 6,
+          "actual_count": 0,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 0,
+            "A2": 0,
+            "B1": 0,
+            "B2": 0,
+            "C1": 0,
+            "C2": 0
+          }
+        },
+        "example_refs": [],
+        "notes": [
+          "A drink may mean one alcoholic beverage; drinks may mean a social gathering. Context determines the meaning."
+        ]
+      }
+    ]
+  },
+  "details": {
+    "word_forms": [
+      {
+        "form": "drink",
+        "form_type": "base",
+        "is_irregular": false
+      },
+      {
+        "form": "drinks",
+        "form_type": "third_person_singular",
+        "is_irregular": false
+      },
+      {
+        "form": "drank",
+        "form_type": "past",
+        "is_irregular": true
+      },
+      {
+        "form": "drunk",
+        "form_type": "past_participle",
+        "is_irregular": true
+      },
+      {
+        "form": "drinking",
+        "form_type": "present_participle",
+        "is_irregular": false
+      }
+    ],
+    "pronunciations": [
+      {
+        "notation": "IPA",
+        "value": "/drɪŋk/",
+        "locale": "en-GB",
+        "accent": "Standard British English"
+      },
+      {
+        "notation": "IPA",
+        "value": "/drɪŋk/",
+        "locale": "en-US",
+        "accent": "General American"
+      }
+    ],
+    "word_behavior_patterns": [
+      {
+        "pattern": "drink + liquid",
+        "explanation": "Transitive pattern naming the liquid consumed.",
+        "sense_id": "sen-drink-verb-001",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-drink-a1-0002"
+          }
+        ]
+      },
+      {
+        "pattern": "drink (alcohol)",
+        "explanation": "Intransitive pattern when the object is understood to be alcoholic beverages.",
+        "sense_id": "sen-drink-verb-002",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-drink-a2-0002"
+          }
+        ]
+      },
+      {
+        "pattern": "a drink of + liquid",
+        "explanation": "Countable noun phrase for a serving of liquid.",
+        "sense_id": "sen-drink-noun-001",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-drink-a1-0003"
           }
         ]
       }
     ]
   },
-  "details": {},
   "supplementary": {
     "editorial_notes": [
-      "Initial core entry only; pronunciation, extended senses, collocations and research sources remain to be added."
+      "Distinguish verb drink from noun a drink; the noun can refer to a serving or type of liquid.",
+      "Drink has irregular past drank and past participle drunk; do not interchange them.",
+      "Alcohol-related meanings are included descriptively and neutrally, without promotion."
     ]
   },
   "vocabulary_dossier": {
@@ -97,171 +348,332 @@
       {
         "group_id": "identity_spelling",
         "title": "Identity & Spelling",
-        "purpose": "Identity & Spelling",
+        "purpose": "Headword and spelling verified against Cambridge.",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Headword and spelling verified against Cambridge."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "meanings_senses",
         "title": "Meanings & Senses",
-        "purpose": "Meanings & Senses",
+        "purpose": "Verb liquid/alcohol and noun liquid/alcohol senses distinguished.",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Verb liquid/alcohol and noun liquid/alcohol senses distinguished."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "translations",
         "title": "Translations",
-        "purpose": "Translations",
+        "purpose": "Persian glosses supplied per sense; context review remains.",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Persian glosses supplied per sense; context review remains."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "pronunciation",
         "title": "Pronunciation",
-        "purpose": "Pronunciation",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "IPA /drɪŋk/ recorded for UK and US.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "IPA /drɪŋk/ recorded for UK and US."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "word_forms_inflections",
         "title": "Word Forms & Inflections",
-        "purpose": "Word Forms & Inflections",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "Irregular drank/drunk and regular drinks/drinking recorded.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Irregular drank/drunk and regular drinks/drinking recorded."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "grammar_word_patterns",
         "title": "Grammar & Word Patterns",
-        "purpose": "Grammar & Word Patterns",
+        "purpose": "Transitive liquid use, intransitive alcohol use and a drink of patterns documented.",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Transitive liquid use, intransitive alcohol use and a drink of patterns documented."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "examples_sentence_structure",
         "title": "Examples & Sentence Structure",
-        "purpose": "Examples & Sentence Structure",
+        "purpose": "Six original translated examples linked to three senses; alcoholic noun sense still needs an example.",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Six original translated examples linked to three senses; alcoholic noun sense still needs an example."
+          }
+        ],
         "content_refs": [
           {
             "entity_type": "example",
-            "id": "ex-en-drink-a1-0001"
+            "id": "ex-en-drink-a1-0002"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-drink-a1-0003"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-drink-a2-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-drink-a2-0002"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-drink-b1-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-drink-b2-0001"
           }
         ]
       },
       {
         "group_id": "expressions_idioms",
         "title": "Expressions & Idioms",
-        "purpose": "Expressions & Idioms",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "Drink like a fish and drink someone under the table identified; contextual review remains.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Drink like a fish and drink someone under the table identified; contextual review remains."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "phrasal_verbs",
         "title": "Phrasal Verbs",
-        "purpose": "Phrasal Verbs",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "Drink up, drink to and drink something in identified; separate entities remain.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Drink up, drink to and drink something in identified; separate entities remain."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "collocations",
         "title": "Collocations",
-        "purpose": "Collocations",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "drink water, drink tea, soft drink and hot drink identified.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "drink water, drink tea, soft drink and hot drink identified."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "word_formation_compounds",
         "title": "Word Formation & Compounds",
-        "purpose": "Word Formation & Compounds",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "Derivational family and compounds not researched.",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "not_researched",
+            "explanation": "Derivational family and compounds not researched."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "semantic_relations",
         "title": "Semantic Relations",
-        "purpose": "Semantic Relations",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "Sip, gulp, swallow, beverage and refreshment contrasted.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Sip, gulp, swallow, beverage and refreshment contrasted."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "homophones_confusables",
         "title": "Homophones & Confusables",
-        "purpose": "Homophones & Confusables",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "No homophone review completed.",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "not_researched",
+            "explanation": "No homophone review completed."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "usage_register",
         "title": "Usage & Register",
-        "purpose": "Usage & Register",
+        "purpose": "Neutral liquid use and alcohol-related senses distinguished.",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Neutral liquid use and alcohol-related senses distinguished."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "regional_usage",
         "title": "Regional Usage",
-        "purpose": "Regional Usage",
-        "status": "not_researched",
-        "subtopics": [],
+        "purpose": "No major UK/US core contrast asserted; some noun usage variation remains.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "No major UK/US core contrast asserted; some noun usage variation remains."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "domain_specific_usage",
         "title": "Domain-Specific Usage",
-        "purpose": "Domain-Specific Usage",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "Hospitality, beverage and health contexts identified; specialist coverage remains.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Hospitality, beverage and health contexts identified; specialist coverage remains."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "etymology_history",
         "title": "Etymology & History",
-        "purpose": "Etymology & History",
+        "purpose": "Not researched.",
         "status": "not_researched",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "not_researched",
+            "explanation": "Not researched."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "culture_sensitive_usage",
         "title": "Culture & Sensitive Usage",
-        "purpose": "Culture & Sensitive Usage",
-        "status": "not_researched",
-        "subtopics": [],
+        "purpose": "Alcohol-related examples are descriptive and neutral; cultural review remains.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Alcohol-related examples are descriptive and neutral; cultural review remains."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "common_mistakes",
         "title": "Common Mistakes",
-        "purpose": "Common Mistakes",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "Drank vs drunk and noun vs verb distinction flagged.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Drank vs drunk and noun vs verb distinction flagged."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "learning_support",
         "title": "Learning Support",
-        "purpose": "Learning Support",
+        "purpose": "Persian senses, irregular forms and patterns drafted; exercises/audio remain.",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Persian senses, irregular forms and patterns drafted; exercises/audio remain."
+          }
+        ],
         "content_refs": []
       }
     ],
     "overall_notes": [
-      "20-group coverage tracker; sections not researched are not marked complete."
+      "Source-informed drink draft; not complete or approved for publication.",
+      "Cambridge Dictionary sources consulted; corpus frequency, complete phraseology, etymology and independent editorial review remain outstanding."
     ]
   }
 }

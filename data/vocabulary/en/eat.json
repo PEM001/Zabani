@@ -2,7 +2,7 @@
   "id": "voc-en-eat-0001",
   "entity_type": "vocabulary_entry",
   "schema_version": "1.0.0",
-  "content_version": 1,
+  "content_version": 2,
   "lifecycle_status": "draft",
   "created_at": "2026-12-24T00:00:00Z",
   "updated_at": "2026-12-24T00:00:00Z",
@@ -13,25 +13,44 @@
     ]
   },
   "provenance": {
-    "created_by": "Zabani editorial seed",
-    "sources": [],
+    "created_by": "Zabani editorial team",
+    "sources": [
+      {
+        "source_id": "cambridge-eat-learner",
+        "source_type": "dictionary",
+        "title": "EAT | meaning - Cambridge Learner's Dictionary",
+        "author_or_publisher": "Cambridge University Press & Assessment",
+        "url": "https://dictionary.cambridge.org/dictionary/learner-english/eat",
+        "accessed_at": "2026-12-24T00:00:00Z",
+        "notes": "Consulted for food consumption and meal usage, irregular forms ate/eaten, and core phrasal verb families."
+      },
+      {
+        "source_id": "cambridge-eat-dictionary",
+        "source_type": "dictionary",
+        "title": "EAT | English meaning - Cambridge Dictionary",
+        "author_or_publisher": "Cambridge University Press & Assessment",
+        "url": "https://dictionary.cambridge.org/dictionary/english/eat",
+        "accessed_at": "2026-12-24T00:00:00Z",
+        "notes": "Consulted for figurative damage/erosion and informal US use meaning accept or pay a cost/loss."
+      }
+    ],
     "review": {
       "review_status": "not_reviewed",
-      "notes": "Draft seed; linguistic and reference verification required."
+      "notes": "Cambridge Learner's and English Dictionaries consulted. Figurative and cost-related senses require register review; examples are original and need independent editorial review."
     }
   },
   "coverage": {
     "educational": {
       "status": "in_progress",
-      "notes": "Core sense, Persian gloss, part of speech and linked example supplied; full dossier content remains incomplete."
+      "notes": "Three verb senses, irregular forms, IPA, patterns and seven translated examples drafted; exercises, broader phraseology and audio remain."
     },
     "research": {
-      "status": "not_researched",
-      "notes": "No dictionary/corpus evidence; frequency and etymology not asserted."
+      "status": "in_progress",
+      "notes": "Cambridge sources consulted; corpus frequency, full phrasal-verb inventory and etymology remain."
     },
     "publication_readiness": {
       "status": "not_started",
-      "notes": "Not reviewed or approved."
+      "notes": "Draft only; not approved for publication."
     }
   },
   "primary": {
@@ -45,18 +64,18 @@
         "part_of_speech": [
           "verb"
         ],
-        "definition": "A verb expressing the action of خوردن.",
+        "definition": "To put food into the mouth, chew it, and swallow it; also to have a meal.",
         "translations": [
           {
             "language": "fa-IR",
-            "text": "خوردن"
+            "text": "غذا خوردن؛ خوردن؛ صرف غذا کردن"
           }
         ],
         "register": [
           "neutral"
         ],
         "countability": "not_applicable",
-        "transitivity": "unknown",
+        "transitivity": "both",
         "comparability": "not_applicable",
         "educational_priority": "essential",
         "cefr_relevance": [
@@ -65,12 +84,12 @@
         ],
         "example_policy": {
           "target_count": 20,
-          "actual_count": 1,
+          "actual_count": 5,
           "coverage_status": "in_progress",
           "distribution": {
-            "A1": 1,
-            "A2": 0,
-            "B1": 0,
+            "A1": 2,
+            "A2": 2,
+            "B1": 1,
             "B2": 0,
             "C1": 0,
             "C2": 0
@@ -79,16 +98,223 @@
         "example_refs": [
           {
             "entity_type": "example",
-            "id": "ex-en-eat-a1-0001"
+            "id": "ex-en-eat-a1-0002"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-eat-a1-0003"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-eat-a2-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-eat-a2-0002"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-eat-b1-0001"
+          }
+        ],
+        "notes": [
+          "Eat can be transitive (eat an apple) or intransitive (we usually eat at seven).",
+          "The verb has irregular forms: eat, ate, eaten, eating."
+        ]
+      },
+      {
+        "sense_id": "sen-eat-002",
+        "display_order": 2,
+        "part_of_speech": [
+          "verb"
+        ],
+        "definition": "To gradually damage, erode, or destroy something, often by chemical action or friction.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "فرسایش دادن؛ خوردن و از بین بردن تدریجی"
+          }
+        ],
+        "register": [
+          "neutral"
+        ],
+        "countability": "not_applicable",
+        "transitivity": "both",
+        "comparability": "not_applicable",
+        "educational_priority": "medium",
+        "cefr_relevance": [
+          "B2"
+        ],
+        "example_policy": {
+          "target_count": 5,
+          "actual_count": 1,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 0,
+            "A2": 0,
+            "B1": 0,
+            "B2": 1,
+            "C1": 0,
+            "C2": 0
+          }
+        },
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-eat-b2-0001"
+          }
+        ],
+        "notes": [
+          "Often appears in eat into + noun when describing gradual erosion or reduction."
+        ]
+      },
+      {
+        "sense_id": "sen-eat-003",
+        "display_order": 3,
+        "part_of_speech": [
+          "verb"
+        ],
+        "definition": "In informal US business usage, to accept and pay a cost or absorb a financial loss instead of passing it on to someone else.",
+        "translations": [
+          {
+            "language": "fa-IR",
+            "text": "هزینه یا زیان را خود تقبل کردن؛ ضرر را پذیرفتن"
+          }
+        ],
+        "register": [
+          "informal"
+        ],
+        "domains": [
+          "business",
+          "finance"
+        ],
+        "countability": "not_applicable",
+        "transitivity": "transitive",
+        "comparability": "not_applicable",
+        "educational_priority": "specialist",
+        "cefr_relevance": [
+          "B2",
+          "C1"
+        ],
+        "example_policy": {
+          "target_count": 4,
+          "actual_count": 1,
+          "coverage_status": "in_progress",
+          "distribution": {
+            "A1": 0,
+            "A2": 0,
+            "B1": 0,
+            "B2": 1,
+            "C1": 0,
+            "C2": 0
+          }
+        },
+        "example_refs": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-eat-b2-0002"
+          }
+        ],
+        "notes": [
+          "Marked US informal in Cambridge; do not confuse with the literal food sense."
+        ]
+      }
+    ]
+  },
+  "details": {
+    "word_forms": [
+      {
+        "form": "eat",
+        "form_type": "base",
+        "is_irregular": false
+      },
+      {
+        "form": "eats",
+        "form_type": "third_person_singular",
+        "is_irregular": false
+      },
+      {
+        "form": "ate",
+        "form_type": "past",
+        "is_irregular": true
+      },
+      {
+        "form": "eaten",
+        "form_type": "past_participle",
+        "is_irregular": true
+      },
+      {
+        "form": "eating",
+        "form_type": "present_participle",
+        "is_irregular": false
+      }
+    ],
+    "pronunciations": [
+      {
+        "notation": "IPA",
+        "value": "/iːt/",
+        "locale": "en-GB",
+        "accent": "Standard British English"
+      },
+      {
+        "notation": "IPA",
+        "value": "/iːt/",
+        "locale": "en-US",
+        "accent": "General American"
+      }
+    ],
+    "word_behavior_patterns": [
+      {
+        "pattern": "eat + food/object",
+        "explanation": "Transitive pattern with a direct object naming food.",
+        "sense_id": "sen-eat-001",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-eat-a2-0001"
+          }
+        ]
+      },
+      {
+        "pattern": "eat (at/in + place)",
+        "explanation": "Intransitive use to describe having a meal.",
+        "sense_id": "sen-eat-001",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-eat-a1-0003"
+          }
+        ]
+      },
+      {
+        "pattern": "eat into + noun",
+        "explanation": "Figurative pattern for gradual erosion or reduction.",
+        "sense_id": "sen-eat-002",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-eat-b2-0001"
+          }
+        ]
+      },
+      {
+        "pattern": "eat the cost/loss",
+        "explanation": "Informal US business pattern meaning absorb a cost or loss.",
+        "sense_id": "sen-eat-003",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-eat-b2-0002"
           }
         ]
       }
     ]
   },
-  "details": {},
   "supplementary": {
     "editorial_notes": [
-      "Initial core entry only; pronunciation, extended senses, collocations and research sources remain to be added."
+      "Distinguish transitive eat something from intransitive eat (a meal).",
+      "The figurative eat into sense and the US informal cost sense are separate from food consumption.",
+      "No corpus frequency ranking or etymological claim is asserted."
     ]
   },
   "vocabulary_dossier": {
@@ -97,171 +323,336 @@
       {
         "group_id": "identity_spelling",
         "title": "Identity & Spelling",
-        "purpose": "Identity & Spelling",
+        "purpose": "Headword and spelling verified against Cambridge.",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Headword and spelling verified against Cambridge."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "meanings_senses",
         "title": "Meanings & Senses",
-        "purpose": "Meanings & Senses",
+        "purpose": "Food consumption/meal, gradual erosion and informal US cost absorption distinguished.",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Food consumption/meal, gradual erosion and informal US cost absorption distinguished."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "translations",
         "title": "Translations",
-        "purpose": "Translations",
+        "purpose": "Persian glosses supplied per sense; review remains.",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Persian glosses supplied per sense; review remains."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "pronunciation",
         "title": "Pronunciation",
-        "purpose": "Pronunciation",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "IPA /iːt/ recorded for UK and US.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "IPA /iːt/ recorded for UK and US."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "word_forms_inflections",
         "title": "Word Forms & Inflections",
-        "purpose": "Word Forms & Inflections",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "Irregular ate/eaten and regular eats/eating recorded.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Irregular ate/eaten and regular eats/eating recorded."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "grammar_word_patterns",
         "title": "Grammar & Word Patterns",
-        "purpose": "Grammar & Word Patterns",
+        "purpose": "Transitive/intransitive, eat at/in, eat into and eat the cost patterns documented.",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Transitive/intransitive, eat at/in, eat into and eat the cost patterns documented."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "examples_sentence_structure",
         "title": "Examples & Sentence Structure",
-        "purpose": "Examples & Sentence Structure",
+        "purpose": "Seven original translated examples linked to all three senses.",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Seven original translated examples linked to all three senses."
+          }
+        ],
         "content_refs": [
           {
             "entity_type": "example",
-            "id": "ex-en-eat-a1-0001"
+            "id": "ex-en-eat-a1-0002"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-eat-a1-0003"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-eat-a2-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-eat-a2-0002"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-eat-b1-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-eat-b2-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-eat-b2-0002"
           }
         ]
       },
       {
         "group_id": "expressions_idioms",
         "title": "Expressions & Idioms",
-        "purpose": "Expressions & Idioms",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "Eat like a horse, eat your words and eat humble pie identified; coverage remains.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Eat like a horse, eat your words and eat humble pie identified; coverage remains."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "phrasal_verbs",
         "title": "Phrasal Verbs",
-        "purpose": "Phrasal Verbs",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "Eat out, eat in, eat up, eat away at and eat into identified; separate entities remain.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Eat out, eat in, eat up, eat away at and eat into identified; separate entities remain."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "collocations",
         "title": "Collocations",
-        "purpose": "Collocations",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "eat breakfast, eat lunch, eat meat and eat slowly identified.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "eat breakfast, eat lunch, eat meat and eat slowly identified."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "word_formation_compounds",
         "title": "Word Formation & Compounds",
-        "purpose": "Word Formation & Compounds",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "Derivational family and compounds not researched.",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "not_researched",
+            "explanation": "Derivational family and compounds not researched."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "semantic_relations",
         "title": "Semantic Relations",
-        "purpose": "Semantic Relations",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "Consume, have, swallow, devour and erode contrasted.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Consume, have, swallow, devour and erode contrasted."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "homophones_confusables",
         "title": "Homophones & Confusables",
-        "purpose": "Homophones & Confusables",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "No homophone review completed.",
+        "status": "not_researched",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "not_researched",
+            "explanation": "No homophone review completed."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "usage_register",
         "title": "Usage & Register",
-        "purpose": "Usage & Register",
+        "purpose": "US informal business sense labelled; core food sense neutral.",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "US informal business sense labelled; core food sense neutral."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "regional_usage",
         "title": "Regional Usage",
-        "purpose": "Regional Usage",
-        "status": "not_researched",
-        "subtopics": [],
+        "purpose": "US informal cost sense noted; broader regional comparison remains.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "US informal cost sense noted; broader regional comparison remains."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "domain_specific_usage",
         "title": "Domain-Specific Usage",
-        "purpose": "Domain-Specific Usage",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "Business/finance cost absorption and physical erosion contexts identified.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Business/finance cost absorption and physical erosion contexts identified."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "etymology_history",
         "title": "Etymology & History",
-        "purpose": "Etymology & History",
+        "purpose": "Not researched.",
         "status": "not_researched",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "not_researched",
+            "explanation": "Not researched."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "culture_sensitive_usage",
         "title": "Culture & Sensitive Usage",
-        "purpose": "Culture & Sensitive Usage",
+        "purpose": "No specific culture claim asserted; review remains.",
         "status": "not_researched",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "not_researched",
+            "explanation": "No specific culture claim asserted; review remains."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "common_mistakes",
         "title": "Common Mistakes",
-        "purpose": "Common Mistakes",
-        "status": "not_started",
-        "subtopics": [],
+        "purpose": "Eat/ate/eaten forms and eat vs have a meal patterns flagged.",
+        "status": "in_progress",
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Eat/ate/eaten forms and eat vs have a meal patterns flagged."
+          }
+        ],
         "content_refs": []
       },
       {
         "group_id": "learning_support",
         "title": "Learning Support",
-        "purpose": "Learning Support",
+        "purpose": "Persian senses, irregular forms and patterns drafted; exercises/audio remain.",
         "status": "in_progress",
-        "subtopics": [],
+        "subtopics": [
+          {
+            "subtopic_id": "editorial_coverage",
+            "title": "Evidence and learner coverage",
+            "status": "in_progress",
+            "explanation": "Persian senses, irregular forms and patterns drafted; exercises/audio remain."
+          }
+        ],
         "content_refs": []
       }
     ],
     "overall_notes": [
-      "20-group coverage tracker; sections not researched are not marked complete."
+      "Source-informed eat draft; not complete or approved for publication.",
+      "Cambridge Dictionary sources consulted; corpus frequency, complete phraseology, etymology and independent editorial review remain outstanding."
     ]
   }
 }
