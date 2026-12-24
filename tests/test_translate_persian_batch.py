@@ -12,7 +12,7 @@ module = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(module)
 
 
-class TranslationWorkerTests(unittest.TestCase):
+# Recovery coverage: an interrupted final JSONL line must never poison the next resume.\nclass TranslationWorkerTests(unittest.TestCase):
     def task(self, task_id="sense-1"):
         return {"task_id": task_id, "headword": "bank", "part_of_speech": "noun",
                 "sense_index": 1, "source_glosses": ["financial institution"],
