@@ -2,7 +2,7 @@
   "id": "voc-en-car-0001",
   "entity_type": "vocabulary_entry",
   "schema_version": "1.0.0",
-  "content_version": 9,
+  "content_version": 10,
   "lifecycle_status": "draft",
   "created_at": "2026-12-23T00:00:00Z",
   "updated_at": "2026-12-24T00:00:00Z",
@@ -543,7 +543,7 @@
         "title": "Grammar & Word Patterns",
         "purpose": "Explain countability, determiners, number, prepositions, noun modifiers and syntactic patterns.",
         "status": "in_progress",
-        "explanation": "Car is a countable noun in the listed senses. Common patterns include a car, the car, by car, car park, car door and car journey; article use differs between noun phrases and transport expressions.",
+        "explanation": "Three independent grammar lessons now explain countable-noun article choice, regular plural formation, and the contrast between by car (means of transport) and in the car (location). Each lesson includes Persian explanation and links to relevant examples and common mistakes.",
         "subtopics": [
           {
             "subtopic_id": "countability",
@@ -571,7 +571,20 @@
             "status": "in_progress"
           }
         ],
-        "content_refs": [],
+        "content_refs": [
+          {
+            "entity_type": "grammar_concept",
+            "id": "gram-en-car-countable-0001"
+          },
+          {
+            "entity_type": "grammar_concept",
+            "id": "gram-en-car-plural-0001"
+          },
+          {
+            "entity_type": "grammar_concept",
+            "id": "gram-en-car-transport-0001"
+          }
+        ],
         "source_ids": [],
         "editorial_notes": [
           "This section is a structured editorial dossier. Empty content_refs mean no independent content record has been authored yet; do not treat the explanatory overview as a completed section."
