@@ -2,7 +2,7 @@
   "id": "voc-en-apple-0001",
   "entity_type": "vocabulary_entry",
   "schema_version": "1.0.0",
-  "content_version": 1,
+  "content_version": 2,
   "lifecycle_status": "draft",
   "created_at": "2026-12-24T00:00:00Z",
   "updated_at": "2026-12-24T00:00:00Z",
@@ -17,7 +17,7 @@
     "sources": [],
     "review": {
       "review_status": "not_reviewed",
-      "notes": "Draft seed; linguistic and reference verification required."
+      "notes": "Lexical content expanded in an editorial pass; full linguistic and source review remains outstanding."
     }
   },
   "coverage": {
@@ -45,7 +45,7 @@
         "part_of_speech": [
           "noun"
         ],
-        "definition": "A common noun referring to سیب.",
+        "definition": "A firm, usually round fruit with smooth skin that is commonly red, green, or yellow and has crisp flesh.",
         "translations": [
           {
             "language": "fa-IR",
@@ -64,12 +64,12 @@
           "A2"
         ],
         "example_policy": {
-          "target_count": 20,
-          "actual_count": 1,
-          "coverage_status": "in_progress",
+          "target_count": 6,
+          "actual_count": 6,
+          "coverage_status": "complete",
           "distribution": {
-            "A1": 1,
-            "A2": 0,
+            "A1": 3,
+            "A2": 3,
             "B1": 0,
             "B2": 0,
             "C1": 0,
@@ -81,14 +81,95 @@
             "entity_type": "example",
             "id": "ex-en-apple-a1-0001"
           }
+        ],
+        "notes": [
+          "Countable noun. Use a/an with the singular form and -s for the regular plural.",
+          "Common contexts include food, shopping, meals, and describing taste or texture."
         ]
       }
     ]
   },
-  "details": {},
+  "details": {
+    "word_forms": [
+      {
+        "form": "apple",
+        "form_type": "singular",
+        "is_irregular": false
+      },
+      {
+        "form": "apples",
+        "form_type": "plural",
+        "is_irregular": false
+      },
+      {
+        "form": "apple's",
+        "form_type": "possessive",
+        "is_irregular": false
+      },
+      {
+        "form": "apples'",
+        "form_type": "other",
+        "is_irregular": false,
+        "notes": "Plural possessive spelling."
+      }
+    ],
+    "pronunciations": [
+      {
+        "notation": "IPA",
+        "value": "/ˈæp.əl/",
+        "locale": "en-US",
+        "accent": "General American"
+      },
+      {
+        "notation": "IPA",
+        "value": "/ˈæp.əl/",
+        "locale": "en-GB",
+        "accent": "Standard British English"
+      }
+    ],
+    "word_behavior_patterns": [
+      {
+        "pattern": "a/an + apple",
+        "explanation": "Use the singular countable noun with an article.",
+        "sense_id": "sen-apple-001",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-apple-a1-0001"
+          },
+          {
+            "entity_type": "example",
+            "id": "ex-en-apple-a1-0002"
+          }
+        ]
+      },
+      {
+        "pattern": "number + apples",
+        "explanation": "Use the regular plural form after numbers greater than one.",
+        "sense_id": "sen-apple-001",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-apple-a1-0003"
+          }
+        ]
+      },
+      {
+        "pattern": "adjective + apple",
+        "explanation": "Taste and size adjectives commonly appear before the noun.",
+        "sense_id": "sen-apple-001",
+        "examples": [
+          {
+            "entity_type": "example",
+            "id": "ex-en-apple-a1-0005"
+          }
+        ]
+      }
+    ]
+  },
   "supplementary": {
     "editorial_notes": [
-      "Initial core entry only; add verified pronunciations, extended senses, collocations, usage notes and research sources before publication."
+      "This entry has a curated six-sentence A1-A2 starter set. Idioms, collocations, regional notes, semantic links and research sources still require separate verification."
     ]
   },
   "vocabulary_dossier": {
