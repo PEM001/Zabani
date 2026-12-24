@@ -32,13 +32,13 @@
     }
   },
   "primary": {
-    "text": "I finish every day.",
+    "text": "I finish my work at five.",
     "target_language": "en",
     "translations": [
       {
         "language": "fa-IR",
-        "text": "من هر روز تمام کردن.",
-        "translation_style": "learner_friendly"
+        "text": "من ساعت پنج کارم را تمام می‌کنم.",
+        "translation_style": "natural"
       }
     ],
     "cefr": "A1",
